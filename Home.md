@@ -1,0 +1,28 @@
+# Сервисы TM1
+[`}b.chore.execution.check`](}b.chore.execution.check)  
+# Объекты TM1
+[`}b.dim.attr.create`](}b.dim.attr.create)  
+[`}b.dim.attr.delete`](}b.dim.attr.delete)  
+[`}b.dim.attr.importfromfile`](}b.dim.attr.importfromfile)  
+[`}b.dim.attr.swapalias`](}b.dim.attr.swapalias)  
+[`}b.dim.clone`](}b.dim.clone)  
+[`}b.dim.delete`](}b.dim.delete)  
+# Исключения
+[`}b.hier.clone`](}b.hier.clone)  
+[`}b.hier.consol.delete`](}b.hier.consol.delete)  
+[`}b.hier.consol.flat.create`](}b.hier.consol.flat.create)  
+[`}b.hier.create`](}b.hier.create)  
+[`}b.hier.create.fromattribute`](}b.hier.create.fromattribute)  
+[`}b.hier.create.fromrollup`](}b.hier.create.fromrollup)  
+[`}b.hier.create.fromrollup.aliasswap`](}b.hier.create.fromrollup.aliasswap)  
+[`}b.hier.create.fromsubset`](}b.hier.create.fromsubset)  
+[`}b.hier.delete`](}b.hier.delete)  
+[`}b.hier.element.create`](}b.hier.element.create)  
+[`}b.hier.element.delete`](}b.hier.element.delete)  
+[`}b.hier.element.move`](}b.hier.element.move)  
+[`}b.hier.elements.validate`](}b.hier.elements.validate)  
+[`}b.hier.emptyconsols.delete`](}b.hier.emptyconsols.delete)  
+:point_right:[`}b.hier.export`](}b.hier.export)  
+[`}b.hier.export.script`](}b.hier.export.script)  
+:point_right:[`}b.hier.import`](}b.hier.import)  
+
