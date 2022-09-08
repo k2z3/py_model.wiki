@@ -9,10 +9,12 @@ This part of the documentation covers all the classes of TM1py.
 
 ## TM1 Services
 ## AnnotationService
-<em class="property">class `<code class="descclassname">TM1py.</code>__AnnotationService__(`rest: TM1py.Services.RestService.RestService`)
+class TM1py.AnnotationService(`rest: TM1py.Services.RestService.RestService`)
+
 **Service to handle Object Updates for TM1 CellAnnotations**
 ## AnnotationService.create
-__create__(`annotation: TM1py.Objects.Annotation.Annotation`, `**kwargs`) → requests.models.Response
+create(`annotation: TM1py.Objects.Annotation.Annotation`, `**kwargs`) → requests.models.Response
+
 **create an Annotation**
 ## Parameters:
 |Parameter|Description|
@@ -20,7 +22,8 @@ __create__(`annotation: TM1py.Objects.Annotation.Annotation`, `**kwargs`) → re
 |`annotation`|instance of TM1py.Annotation|
 
 ## AnnotationService.create_many
-__create_many__(`annotations: Iterable[TM1py.Objects.Annotation.Annotation], **kwargs`) → requests.models.Response
+create_many(`annotations: Iterable[TM1py.Objects.Annotation.Annotation], **kwargs`) → requests.models.Response
+
 **create an Annotation**
 ## Parameters:
 |Parameter|Description|
@@ -28,7 +31,8 @@ __create_many__(`annotations: Iterable[TM1py.Objects.Annotation.Annotation], **k
 |`annotations`|instances of TM1py.Annotation|
 
 ## AnnotationService.delete
-__delete__(`annotation_id: str`, `**kwargs`) → requests.models.Response
+delete(`annotation_id: str`, `**kwargs`) → requests.models.Response
+
 **delete Annotation**
 ## Parameters:
 |Parameter|Description|
@@ -36,7 +40,8 @@ __delete__(`annotation_id: str`, `**kwargs`) → requests.models.Response
 |`annotation_id`|string, the id of the annotation|
 
 ## AnnotationService.get
-__get__(`annotation_id: str`, `**kwargs`) → TM1py.Objects.Annotation.Annotation
+get(`annotation_id: str`, `**kwargs`) → TM1py.Objects.Annotation.Annotation
+
 **get an annotation from any cube through its unique id**
 ## Parameters:
 |Parameter|Description|
@@ -44,7 +49,8 @@ __get__(`annotation_id: str`, `**kwargs`) → TM1py.Objects.Annotation.Annotatio
 |`annotation_id`|String, the id of the annotation|
 
 ## AnnotationService.get_all
-__get_all__(`cube_name: str`, `**kwargs`) → List[TM1py.Objects.Annotation.Annotation]
+get_all(`cube_name: str`, `**kwargs`) → List[TM1py.Objects.Annotation.Annotation]
+
 **get all annotations from given cube as a List.**
 ## Parameters:
 |Parameter|Description|
@@ -52,9 +58,10 @@ __get_all__(`cube_name: str`, `**kwargs`) → List[TM1py.Objects.Annotation.Anno
 |`cube_name`||
 
 ## AnnotationService.update
-__update__(`annotation: TM1py.Objects.Annotation.Annotation`, `**kwargs`) → requests.models.Response
-<dd><p>update Annotation.
-updateable attributes: commentValue</p>
+update(`annotation: TM1py.Objects.Annotation.Annotation`, `**kwargs`) → requests.models.Response
+
+**update Annotation.**
+updateable attributes: commentValue  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -62,10 +69,12 @@ updateable attributes: commentValue</p>
 
 
 ## ApplicationService
-<em class="property">class `<code class="descclassname">TM1py.</code>__ApplicationService__(`tm1_rest: &lt;module 'TM1py.Services.RestService' from '/home/docs/checkouts/readthedocs.org/user_builds/tm1py/checkouts/latest/TM1py/Services/RestService.py'&gt;`)
+class TM1py.ApplicationService(`tm1_rest: module 'TM1py.Services.RestService' from '/home/docs/checkouts/readthedocs.org/user_builds/tm1py/checkouts/latest/TM1py/Services/RestService.py'`)
+
 **Service to Read and Write TM1 Applications**
 ## ApplicationService.create
-__create__(`application: Union[TM1py.Objects.Application.Application, TM1py.Objects.Application.DocumentApplication], private: bool = False, **kwargs`) → requests.models.Response
+create(`application: Union[TM1py.Objects.Application.Application, TM1py.Objects.Application.DocumentApplication], private: bool = False, **kwargs`) → requests.models.Response
+
 **Create Planning Analytics application**
 ## Parameters:
 |Parameter|Description|
@@ -76,7 +85,8 @@ __create__(`application: Union[TM1py.Objects.Application.Application, TM1py.Obje
 
 
 ## ApplicationService.create_document_from_file
-__create_document_from_file__(`path_to_file: str`, `application_path: str`, `application_name: str`, `private: bool = False`, `**kwargs`) → requests.models.Response
+create_document_from_file(`path_to_file: str`, `application_path: str`, `application_name: str`, `private: bool = False`, `**kwargs`) → requests.models.Response
+
 **Create DocumentApplication in TM1 from local file**
 ## Parameters:
 |Parameter|Description|
@@ -89,7 +99,8 @@ __create_document_from_file__(`path_to_file: str`, `application_path: str`, `app
 
 
 ## ApplicationService.delete
-__delete__(`path: str, application_type: Union[str, TM1py.Objects.Application.ApplicationTypes], application_name: str, private: bool = False, **kwargs`) → requests.models.Response
+delete(`path: str, application_type: Union[str, TM1py.Objects.Application.ApplicationTypes], application_name: str, private: bool = False, **kwargs`) → requests.models.Response
+
 **Delete Planning Analytics application reference**
 ## Parameters:
 |Parameter|Description|
@@ -102,7 +113,8 @@ __delete__(`path: str, application_type: Union[str, TM1py.Objects.Application.Ap
 
 
 ## ApplicationService.exists
-__exists__(`path: str, application_type: Union[str, TM1py.Objects.Application.ApplicationTypes], name: str, private: bool = False, **kwargs`) → bool
+exists(`path: str, application_type: Union[str, TM1py.Objects.Application.ApplicationTypes], name: str, private: bool = False, **kwargs`) → bool
+
 **Check if application exists**
 ## Parameters:
 |Parameter|Description|
@@ -115,7 +127,8 @@ __exists__(`path: str, application_type: Union[str, TM1py.Objects.Application.Ap
 
 
 ## ApplicationService.get
-__get__(`path: str, application_type: Union[str, TM1py.Objects.Application.ApplicationTypes], name: str, private: bool = False, **kwargs`) → TM1py.Objects.Application.Application
+get(`path: str, application_type: Union[str, TM1py.Objects.Application.ApplicationTypes], name: str, private: bool = False, **kwargs`) → TM1py.Objects.Application.Application
+
 **Retrieve Planning Analytics Application**
 ## Parameters:
 |Parameter|Description|
@@ -128,7 +141,8 @@ __get__(`path: str, application_type: Union[str, TM1py.Objects.Application.Appli
 
 
 ## ApplicationService.get_document
-__get_document__(`path: str`, `name: str`, `private: bool = False`, `**kwargs`) → TM1py.Objects.Application.DocumentApplication
+get_document(`path: str`, `name: str`, `private: bool = False`, `**kwargs`) → TM1py.Objects.Application.DocumentApplication
+
 **Get Excel Application from TM1 Server in binary format. Can be dumped to file.**
 ## Parameters:
 |Parameter|Description|
@@ -140,9 +154,11 @@ __get_document__(`path: str`, `name: str`, `private: bool = False`, `**kwargs`) 
 Return DocumentApplication
 
 ## ApplicationService.rename
-__rename__(`path: str, application_type: Union[str, TM1py.Objects.Application.ApplicationTypes], application_name: str, new_application_name: str, private: bool = False, **kwargs`)
+rename(`path: str, application_type: Union[str, TM1py.Objects.Application.ApplicationTypes], application_name: str, new_application_name: str, private: bool = False, **kwargs`)
+
 ## ApplicationService.update
-__update__(`application: Union[TM1py.Objects.Application.Application, TM1py.Objects.Application.DocumentApplication], private: bool = False, **kwargs`) → requests.models.Response
+update(`application: Union[TM1py.Objects.Application.Application, TM1py.Objects.Application.DocumentApplication], private: bool = False, **kwargs`) → requests.models.Response
+
 **Update Planning Analytics application**
 ## Parameters:
 |Parameter|Description|
@@ -153,7 +169,8 @@ __update__(`application: Union[TM1py.Objects.Application.Application, TM1py.Obje
 
 
 ## ApplicationService.update_document_from_file
-__update_document_from_file__(`path_to_file: str`, `application_path: str`, `application_name: str`, `private: bool = False`, `**kwargs`) → requests.models.Response
+update_document_from_file(`path_to_file: str`, `application_path: str`, `application_name: str`, `private: bool = False`, `**kwargs`) → requests.models.Response
+
 **Update DocumentApplication in TM1 from local file**
 ## Parameters:
 |Parameter|Description|
@@ -166,7 +183,8 @@ __update_document_from_file__(`path_to_file: str`, `application_path: str`, `app
 
 
 ## ApplicationService.update_or_create_document_from_file
-__update_or_create_document_from_file__(`path: str`, `name: str`, `path_to_file: str`, `private: bool = False`, `**kwargs`) → requests.models.Response
+update_or_create_document_from_file(`path: str`, `name: str`, `path_to_file: str`, `private: bool = False`, `**kwargs`) → requests.models.Response
+
 **Update or create application from file**
 ## Parameters:
 |Parameter|Description|
@@ -180,10 +198,12 @@ Response
 
 
 ## CellService
-<em class="property">class `<code class="descclassname">TM1py.</code>__CellService__(`tm1_rest: TM1py.Services.RestService.RestService`)
+class TM1py.CellService(`tm1_rest: TM1py.Services.RestService.RestService`)
+
 **Service to handle Read and Write operations to TM1 cubes**
 ## CellService.activate_transactionlog
-__activate_transactionlog__(`*args`, `**kwargs`) → requests.models.Response
+activate_transactionlog(`*args`, `**kwargs`) → requests.models.Response
+
 **Activate Transactionlog for one or many cubes**
 ## Parameters:
 |Parameter|Description|
@@ -191,11 +211,13 @@ __activate_transactionlog__(`*args`, `**kwargs`) → requests.models.Response
 |`args`|one or many cube names|
 ## Returns:</th><td class="field-body">
 ## CellService.begin_changeset
-__begin_changeset__() → str
+begin_changeset() → str
+
 **begin a change set**
 ## Returns:</th><td class="field-body">Change set ID
 ## CellService.check_cell_feeders
-__check_cell_feeders__(`cube_name: str, elements: Union[Iterable[T_co], str], dimensions: Iterable[str] = None, sandbox_name: str = None, **kwargs`) → Dict[KT, VT]
+check_cell_feeders(`cube_name: str, elements: Union[Iterable[T_co], str], dimensions: Iterable[str] = None, sandbox_name: str = None, **kwargs`) → Dict[KT, VT]
+
 **Check feeders**
 ## Parameters:
 |Parameter|Description|
@@ -215,21 +237,23 @@ __check_cell_feeders__(`cube_name: str, elements: Union[Iterable[T_co], str], di
 Iterable [Element1, Element2, Element3]
 :param dimensions: optional. Dimension names in their natural order. Will speed up the execution!
 :param sandbox_name: str
-:return: fed cell descriptor</p>
+Returns:
+fed cell descriptor  
 
 ## CellService.clear
-__clear__(`cube: str`, `**kwargs`)
+clear(`cube: str`, `**kwargs`)
+
 **Takes the cube name and keyword argument pairs of dimensions and MDX expressions:**
 <p><a href="#id1"><span class="problematic" id="id2">``</a>`
-tm1.cells.clear(</p>
+tm1.cells.clear(  
 <blockquote>
 <div>cube=”Sales”,
 salesregion=”{[Sales Region].[Australia],[Sales Region].[New Zealand]}”,
 product=”{[Product].[ABC]}”,
 time=”{[Time].[2022].Children}”)</blockquote>
-<p><a href="#id3"><span class="problematic" id="id4">``</a><a href="#id5"><span class="problematic" id="id6">`</a></p>
+<p><a href="#id3"><span class="problematic" id="id4">``</a><a href="#id5"><span class="problematic" id="id6">`</a>  
 <p>Make sure that the keyword argument names (e.g. product) map with the dimension names (e.g. Product) in the cube.
-Spaces in the dimension name (e.g., “Sales Region”) must be omitted in the keyword (e.g. “salesregion”)</p>
+Spaces in the dimension name (e.g., “Sales Region”) must be omitted in the keyword (e.g. “salesregion”)  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -239,17 +263,20 @@ Spaces in the dimension name (e.g., “Sales Region”) must be omitted in the k
 
 
 ## CellService.clear_spread
-__clear_spread__(`cube: str, unique_element_names: Iterable[str], sandbox_name: str = None, **kwargs`) → requests.models.Response
-<dd><p>Execute clear spread
+clear_spread(`cube: str, unique_element_names: Iterable[str], sandbox_name: str = None, **kwargs`) → requests.models.Response
+
+**Execute clear spread**
 :param cube: name of the cube
 :param unique_element_names: target cell coordinates as unique element names (e.g. [“[d1].[c1]”,”[d2].[e3]”])
 :param sandbox_name: str
-:return:</p>
+Returns:
+ 
 
 ## CellService.clear_with_mdx
-__clear_with_mdx__(`cube: str`, `mdx: str`, `sandbox_name: str = None`, `**kwargs`)
-<dd><p>clear a slice in a cube based on an MDX query.
-Function requires admin permissions, since TM1py uses an unbound TI with a <cite>ViewZeroOut</cite> statement.</p>
+clear_with_mdx(`cube: str`, `mdx: str`, `sandbox_name: str = None`, `**kwargs`)
+
+**clear a slice in a cube based on an MDX query.**
+Function requires admin permissions, since TM1py uses an unbound TI with a <cite>ViewZeroOut</cite> statement.  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -261,7 +288,8 @@ Function requires admin permissions, since TM1py uses an unbound TI with a <cite
 
 
 ## CellService.create_cellset
-__create_cellset__(`mdx: str`, `sandbox_name: str = None`, `**kwargs`) → str
+create_cellset(`mdx: str`, `sandbox_name: str = None`, `**kwargs`) → str
+
 **Execute MDX in order to create cellset at server. return the cellset-id**
 ## Parameters:
 |Parameter|Description|
@@ -272,7 +300,8 @@ __create_cellset__(`mdx: str`, `sandbox_name: str = None`, `**kwargs`) → str
 
 
 ## CellService.create_cellset_from_view
-__create_cellset_from_view__(`cube_name: str`, `view_name: str`, `private: bool`, `sandbox_name: str = None`, `**kwargs`) → str
+create_cellset_from_view(`cube_name: str`, `view_name: str`, `private: bool`, `sandbox_name: str = None`, `**kwargs`) → str
+
 **create cellset from a cube view. return the cellset-id**
 ## Parameters:
 |Parameter|Description|
@@ -286,7 +315,8 @@ __create_cellset_from_view__(`cube_name: str`, `view_name: str`, `private: bool`
 
 
 ## CellService.deactivate_transactionlog
-__deactivate_transactionlog__(`*args`, `**kwargs`) → requests.models.Response
+deactivate_transactionlog(`*args`, `**kwargs`) → requests.models.Response
+
 **Deactivate Transactionlog for one or many cubes**
 ## Parameters:
 |Parameter|Description|
@@ -294,7 +324,8 @@ __deactivate_transactionlog__(`*args`, `**kwargs`) → requests.models.Response
 |`args`|one or many cube names|
 ## Returns:</th><td class="field-body">
 ## CellService.delete_cellset
-__delete_cellset__(`cellset_id: str`, `sandbox_name: str = None`, `**kwargs`) → requests.models.Response
+delete_cellset(`cellset_id: str`, `sandbox_name: str = None`, `**kwargs`) → requests.models.Response
+
 **Delete a cellset**
 ## Parameters:
 |Parameter|Description|
@@ -305,13 +336,16 @@ __delete_cellset__(`cellset_id: str`, `sandbox_name: str = None`, `**kwargs`) �
 
 
 ## CellService.drop_non_updateable_cells
-__drop_non_updateable_cells__(`cells: Dict[KT, VT], cube_name: str, dimensions: List[str]`)
+drop_non_updateable_cells(`cells: Dict[KT, VT], cube_name: str, dimensions: List[str]`)
+
 ## CellService.end_changeset
-__end_changeset__(`change_set: str`) → requests.models.Response
+end_changeset(`change_set: str`) → requests.models.Response
+
 **end a change set**
 ## Returns:</th><td class="field-body">Change set ID
 ## CellService.execute_mdx
-__execute_mdx__(`mdx: str`, `cell_properties: List[str] = None`, `top: int = None`, `skip_contexts: bool = False`, `skip: int = None`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `element_unique_names: bool = True`, `skip_cell_properties: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict
+execute_mdx(`mdx: str`, `cell_properties: List[str] = None`, `top: int = None`, `skip_contexts: bool = False`, `skip: int = None`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `element_unique_names: bool = True`, `skip_cell_properties: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict
+
 **Execute MDX and return the cells with their properties**
 ## Parameters:
 |Parameter|Description|
@@ -332,9 +366,10 @@ __execute_mdx__(`mdx: str`, `cell_properties: List[str] = None`, `top: int = Non
 content in sweet concise structure.
 
 ## CellService.execute_mdx_cellcount
-__execute_mdx_cellcount__(`mdx: str`, `sandbox_name: str = None`, `**kwargs`) → int
-<dd><p>Execute MDX in order to understand how many cells are in a cellset.
-Only return number of cells in the cellset. FAST!</p>
+execute_mdx_cellcount(`mdx: str`, `sandbox_name: str = None`, `**kwargs`) → int
+
+**Execute MDX in order to understand how many cells are in a cellset.**
+Only return number of cells in the cellset. FAST!  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -344,7 +379,8 @@ Only return number of cells in the cellset. FAST!</p>
 Number of Cells in the CellSet
 
 ## CellService.execute_mdx_csv
-__execute_mdx_csv__(`mdx: str`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `csv_dialect: Optional[csv.Dialect] = None`, `line_separator: str = '\r\n'`, `value_separator: str = '`, `'`, `sandbox_name: str = None`, `include_attributes: bool = False`, `use_iterative_json: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → str
+execute_mdx_csv(`mdx: str`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `csv_dialect: Optional[csv.Dialect] = None`, `line_separator: str = '\r\n'`, `value_separator: str = '`, `'`, `sandbox_name: str = None`, `include_attributes: bool = False`, `use_iterative_json: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → str
+
 **Optimized for performance. Get csv string of coordinates and values.**
 ## Parameters:
 |Parameter|Description|
@@ -364,13 +400,15 @@ If not provided dialect is created based on line_separator and value_separator a
 |`use_iterative_json`|use iterative json parsing to reduce memory consumption significantly.|
 <p>Comes at a cost of 3-5% performance.
 :param use_compact_json: bool
-:return: String</p>
+Returns:
+String  
 
 ## CellService.execute_mdx_dataframe
-__execute_mdx_dataframe__(`mdx: str`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `include_attributes: bool = False`, `use_iterative_json: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → pandas.core.frame.DataFrame
+execute_mdx_dataframe(`mdx: str`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `include_attributes: bool = False`, `use_iterative_json: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → pandas.core.frame.DataFrame
+
 **Optimized for performance. Get Pandas DataFrame from MDX Query.**
 <p>Takes all arguments from the pandas.read_csv method:
-<a class="reference external" href="https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html">https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html</a></p>
+<a class="reference external" href="https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html">https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html</a>  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -385,10 +423,12 @@ __execute_mdx_dataframe__(`mdx: str`, `top: int = None`, `skip: int = None`, `sk
 |`use_iterative_json`|use iterative json parsing to reduce memory consumption significantly.|
 <p>Comes at a cost of 3-5% performance.
 :param use_compact_json: bool
-:return: Pandas Dataframe</p>
+Returns:
+Pandas Dataframe  
 
 ## CellService.execute_mdx_dataframe_pivot
-__execute_mdx_dataframe_pivot__(`mdx: str`, `dropna: bool = False`, `fill_value: bool = None`, `sandbox_name: str = None`) → pandas.core.frame.DataFrame
+execute_mdx_dataframe_pivot(`mdx: str`, `dropna: bool = False`, `fill_value: bool = None`, `sandbox_name: str = None`) → pandas.core.frame.DataFrame
+
 **Execute MDX Query to get a pandas pivot data frame in the shape as specified in the Query**
 ## Parameters:
 |Parameter|Description|
@@ -401,9 +441,10 @@ __execute_mdx_dataframe_pivot__(`mdx: str`, `dropna: bool = False`, `fill_value:
 
 
 ## CellService.execute_mdx_dataframe_shaped
-__execute_mdx_dataframe_shaped__(`mdx: str`, `sandbox_name: str = None`, `display_attribute: bool = False`, `**kwargs`) → pandas.core.frame.DataFrame
-<dd><p>Retrieves data from cube in the shape of the query.
-Dimensions on rows can be stacked. One dimension must be placed on columns. Title selections are ignored.</p>
+execute_mdx_dataframe_shaped(`mdx: str`, `sandbox_name: str = None`, `display_attribute: bool = False`, `**kwargs`) → pandas.core.frame.DataFrame
+
+**Retrieves data from cube in the shape of the query.**
+Dimensions on rows can be stacked. One dimension must be placed on columns. Title selections are ignored.  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -415,8 +456,9 @@ Dimensions on rows can be stacked. One dimension must be placed on columns. Titl
 
 
 ## CellService.execute_mdx_elements_value_dict
-__execute_mdx_elements_value_dict__(`mdx: str`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `element_separator: str = '|'`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveDict
-<dd><p>Optimized for performance. Get Dict from MDX Query.
+execute_mdx_elements_value_dict(`mdx: str`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `element_separator: str = '|'`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveDict
+
+**Optimized for performance. Get Dict from MDX Query.**
 :param mdx: Valid MDX Query
 :param top: Int, number of cells to return (counting from top)
 :param skip: Int, number of cells to skip (counting from top)
@@ -425,10 +467,12 @@ __execute_mdx_elements_value_dict__(`mdx: str`, `top: int = None`, `skip: int = 
 :param skip_rule_derived_cells: skip rule derived cells in cellset
 :param element_separator: separator for the dimension element combination
 :param sandbox_name: str
-:return: CaseAndSpaceInsensitiveDict {‘2020|Jan|Sales’: 2000, ‘2020|Feb|Sales’: 3000}</p>
+Returns:
+CaseAndSpaceInsensitiveDict {‘2020|Jan|Sales’: 2000, ‘2020|Feb|Sales’: 3000}  
 
 ## CellService.execute_mdx_raw
-__execute_mdx_raw__(`mdx: str`, `cell_properties: Iterable[str] = None`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `top: int = None`, `skip_contexts: bool = False`, `skip: int = None`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `include_hierarchies: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → Dict[KT, VT]
+execute_mdx_raw(`mdx: str`, `cell_properties: Iterable[str] = None`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `top: int = None`, `skip_contexts: bool = False`, `skip: int = None`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `include_hierarchies: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → Dict[KT, VT]
+
 **Execute MDX and return the raw data from TM1**
 ## Parameters:
 |Parameter|Description|
@@ -450,7 +494,8 @@ __execute_mdx_raw__(`mdx: str`, `cell_properties: Iterable[str] = None`, `elem_p
 Raw format from TM1.
 
 ## CellService.execute_mdx_rows_and_values
-__execute_mdx_rows_and_values__(`mdx: str`, `element_unique_names: bool = True`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict
+execute_mdx_rows_and_values(`mdx: str`, `element_unique_names: bool = True`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict
+
 **Execute MDX and retrieve row element names and values in a case and space insensitive dictionary**
 ## Parameters:
 |Parameter|Description|
@@ -463,7 +508,8 @@ __execute_mdx_rows_and_values__(`mdx: str`, `element_unique_names: bool = True`,
 
 
 ## CellService.execute_mdx_rows_and_values_string_set
-__execute_mdx_rows_and_values_string_set__(`mdx: str`, `exclude_empty_cells: bool = True`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet
+execute_mdx_rows_and_values_string_set(`mdx: str`, `exclude_empty_cells: bool = True`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet
+
 **Retrieve row element names and <strong>string</strong> cell values in a case and space insensitive set**
 ## Parameters:
 |Parameter|Description|
@@ -475,11 +521,12 @@ __execute_mdx_rows_and_values_string_set__(`mdx: str`, `exclude_empty_cells: boo
 
 
 ## CellService.execute_mdx_ui_array
-__execute_mdx_ui_array__(`mdx: str`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `value_precision: int = 2`, `top: int = None`, `skip: int = None`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `**kwargs`)
-<dd><p>Useful for grids or charting libraries that want an array of cell values per row.
+execute_mdx_ui_array(`mdx: str`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `value_precision: int = 2`, `top: int = None`, `skip: int = None`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `**kwargs`)
+
+**Useful for grids or charting libraries that want an array of cell values per row.**
 Returns 3-dimensional cell structure for tabbed grids or multiple charts.
 Rows and pages are dicts, addressable by their name. Proper order of rows can be obtained in headers[1]
-Example ‘cells’ return format:</p>
+Example ‘cells’ return format:  
 <blockquote>
 <div><dl class="docutils">
 <dt>‘cells’: {</dt>
@@ -511,7 +558,7 @@ Example ‘cells’ return format:</p>
 </dl>
 </dd>
 </dl>
-<p>},</p>
+<p>},  
 </blockquote>
 ## Parameters:
 |Parameter|Description|
@@ -528,11 +575,12 @@ Example ‘cells’ return format:</p>
 dict :{ titles: [], headers: [axis][], cells:{ Page0:{ Row0:{ [row values], Row1: [], …}, …}, …}}
 
 ## CellService.execute_mdx_ui_dygraph
-__execute_mdx_ui_dygraph__(`mdx: str`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `value_precision: int = 2`, `top: int = None`, `skip: int = None`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `**kwargs`) → Dict[KT, VT]
-<dd><p>Execute MDX get dygraph dictionary
+execute_mdx_ui_dygraph(`mdx: str`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `value_precision: int = 2`, `top: int = None`, `skip: int = None`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `**kwargs`) → Dict[KT, VT]
+
+**Execute MDX get dygraph dictionary**
 Useful for grids or charting libraries that want an array of cell values per column
 Returns 3-dimensional cell structure for tabbed grids or multiple charts
-Example ‘cells’ return format:</p>
+Example ‘cells’ return format:  
 <blockquote>
 <div><dl class="docutils">
 <dt>‘cells’: {</dt>
@@ -550,7 +598,7 @@ Example ‘cells’ return format:</p>
 </dl>
 </dd>
 </dl>
-<p>},</p>
+<p>},  
 </blockquote>
 ## Parameters:
 |Parameter|Description|
@@ -567,9 +615,10 @@ Example ‘cells’ return format:</p>
 dict: { titles: [], headers: [axis][], cells: { Page0: [ [column name, column values], [], … ], …}}
 
 ## CellService.execute_mdx_values
-__execute_mdx_values__(`mdx: str`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `**kwargs`) → List[Union[str, float]]
-<dd><p>Optimized for performance. Query only raw cell values.
-Coordinates are omitted !</p>
+execute_mdx_values(`mdx: str`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `**kwargs`) → List[Union[str, float]]
+
+**Optimized for performance. Query only raw cell values.**
+Coordinates are omitted !  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -583,9 +632,11 @@ Coordinates are omitted !</p>
 List of cell values
 
 ## CellService.execute_unbound_process
-__execute_unbound_process__(`process: TM1py.Objects.Process.Process`, `**kwargs`) → Tuple[bool, str, str]
+execute_unbound_process(`process: TM1py.Objects.Process.Process`, `**kwargs`) → Tuple[bool, str, str]
+
 ## CellService.execute_view
-__execute_view__(`cube_name: str`, `view_name: str`, `private: bool = False`, `cell_properties: Iterable[str] = None`, `top: int = None`, `skip_contexts: bool = False`, `skip: int = None`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `element_unique_names: bool = True`, `skip_cell_properties: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict
+execute_view(`cube_name: str`, `view_name: str`, `private: bool = False`, `cell_properties: Iterable[str] = None`, `top: int = None`, `skip_contexts: bool = False`, `skip: int = None`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `element_unique_names: bool = True`, `skip_cell_properties: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict
+
 <dd><dl class="docutils">
 <dt>get view content as dictionary with sweet and concise structure.</dt>
 <dd>Works on NativeView and MDXView !</dd>
@@ -612,9 +663,10 @@ __execute_view__(`cube_name: str`, `view_name: str`, `private: bool = False`, `c
 Dictionary : {([dim1].[elem1], [dim2][elem6]): {‘Value’:3127.312, ‘Ordinal’:12}   ….  }
 
 ## CellService.execute_view_cellcount
-__execute_view_cellcount__(`cube_name: str`, `view_name: str`, `private: bool = False`, `sandbox_name: str = None`, `**kwargs`) → int
-<dd><p>Execute cube view in order to understand how many cells are in a cellset.
-Only return number of cells in the cellset. FAST!</p>
+execute_view_cellcount(`cube_name: str`, `view_name: str`, `private: bool = False`, `sandbox_name: str = None`, `**kwargs`) → int
+
+**Execute cube view in order to understand how many cells are in a cellset.**
+Only return number of cells in the cellset. FAST!  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -626,7 +678,8 @@ Only return number of cells in the cellset. FAST!</p>
 
 
 ## CellService.execute_view_csv
-__execute_view_csv__(`cube_name: str`, `view_name: str`, `private: bool = False`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `csv_dialect: Optional[csv.Dialect] = None`, `line_separator: str = '\r\n'`, `value_separator: str = '`, `'`, `sandbox_name: str = None`, `use_iterative_json: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → str
+execute_view_csv(`cube_name: str`, `view_name: str`, `private: bool = False`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `csv_dialect: Optional[csv.Dialect] = None`, `line_separator: str = '\r\n'`, `value_separator: str = '`, `'`, `sandbox_name: str = None`, `use_iterative_json: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → str
+
 **Optimized for performance. Get csv string of coordinates and values.**
 ## Parameters:
 |Parameter|Description|
@@ -647,15 +700,17 @@ If not provided dialect is created based on line_separator and value_separator a
 |`use_iterative_json`|use iterative json parsing to reduce memory consumption significantly.|
 <p>Comes at a cost of 3-5% performance.
 :param use_compact_json: bool
-:return: String</p>
+Returns:
+String  
 
 ## CellService.execute_view_dataframe
-__execute_view_dataframe__(`cube_name: str`, `view_name: str`, `private: bool = False`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `use_iterative_json: bool = False`, `**kwargs`) → pandas.core.frame.DataFrame
-<dd><p>Optimized for performance. Get Pandas DataFrame from an existing Cube View
+execute_view_dataframe(`cube_name: str`, `view_name: str`, `private: bool = False`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `use_iterative_json: bool = False`, `**kwargs`) → pandas.core.frame.DataFrame
+
+**Optimized for performance. Get Pandas DataFrame from an existing Cube View**
 Context dimensions are omitted in the resulting Dataframe !
-Cells with Zero/null are omitted !</p>
+Cells with Zero/null are omitted !  
 <p>Takes all arguments from the pandas.read_csv method:
-<a class="reference external" href="https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html">https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html</a></p>
+<a class="reference external" href="https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html">https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html</a>  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -670,10 +725,12 @@ Cells with Zero/null are omitted !</p>
 |`sandbox_name`|str|
 |`use_iterative_json`|use iterative json parsing to reduce memory consumption significantly.|
 <p>Comes at a cost of 3-5% performance.
-:return: Pandas Dataframe</p>
+Returns:
+Pandas Dataframe  
 
 ## CellService.execute_view_dataframe_pivot
-__execute_view_dataframe_pivot__(`cube_name: str`, `view_name: str`, `private: bool = False`, `dropna: bool = False`, `fill_value: bool = None`, `sandbox_name: str = None`, `**kwargs`) → pandas.core.frame.DataFrame
+execute_view_dataframe_pivot(`cube_name: str`, `view_name: str`, `private: bool = False`, `dropna: bool = False`, `fill_value: bool = None`, `sandbox_name: str = None`, `**kwargs`) → pandas.core.frame.DataFrame
+
 **Execute a cube view to get a pandas pivot dataframe, in the shape of the cube view**
 ## Parameters:
 |Parameter|Description|
@@ -688,9 +745,10 @@ __execute_view_dataframe_pivot__(`cube_name: str`, `view_name: str`, `private: b
 
 
 ## CellService.execute_view_dataframe_shaped
-__execute_view_dataframe_shaped__(`cube_name: str`, `view_name: str`, `private: bool = False`, `sandbox_name: str = None`, `**kwargs`) → pandas.core.frame.DataFrame
-<dd><p>Retrieves data from cube in the shape of the query.
-Dimensions on rows can be stacked. One dimension must be placed on columns. Title selections are ignored.</p>
+execute_view_dataframe_shaped(`cube_name: str`, `view_name: str`, `private: bool = False`, `sandbox_name: str = None`, `**kwargs`) → pandas.core.frame.DataFrame
+
+**Retrieves data from cube in the shape of the query.**
+Dimensions on rows can be stacked. One dimension must be placed on columns. Title selections are ignored.  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -703,10 +761,11 @@ Dimensions on rows can be stacked. One dimension must be placed on columns. Titl
 
 
 ## CellService.execute_view_elements_value_dict
-__execute_view_elements_value_dict__(`cube_name: str`, `view_name: str`, `private: bool = False`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `element_separator: str = '|'`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveDict
-<dd><p>Optimized for performance. Get a Dict(tuple, value) from an existing Cube View
+execute_view_elements_value_dict(`cube_name: str`, `view_name: str`, `private: bool = False`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `element_separator: str = '|'`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveDict
+
+**Optimized for performance. Get a Dict(tuple, value) from an existing Cube View**
 Context dimensions are omitted in the resulting Dataframe !
-Cells with Zero/null are omitted by default, but still configurable!</p>
+Cells with Zero/null are omitted by default, but still configurable!  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -724,7 +783,8 @@ Cells with Zero/null are omitted by default, but still configurable!</p>
 CaseAndSpaceInsensitiveDict {‘2020|Jan|Sales’: 2000, ‘2020|Feb|Sales’: 3000}
 
 ## CellService.execute_view_raw
-__execute_view_raw__(`cube_name: str`, `view_name: str`, `private: bool = False`, `cell_properties: Iterable[str] = None`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `top: int = None`, `skip_contexts: bool = False`, `skip: int = None`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `**kwargs`) → Dict[KT, VT]
+execute_view_raw(`cube_name: str`, `view_name: str`, `private: bool = False`, `cell_properties: Iterable[str] = None`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `top: int = None`, `skip_contexts: bool = False`, `skip: int = None`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `**kwargs`) → Dict[KT, VT]
+
 **Execute a cube view and return the raw data from TM1**
 ## Parameters:
 |Parameter|Description|
@@ -747,7 +807,8 @@ __execute_view_raw__(`cube_name: str`, `view_name: str`, `private: bool = False`
 Raw format from TM1.
 
 ## CellService.execute_view_rows_and_values
-__execute_view_rows_and_values__(`cube_name: str`, `view_name: str`, `private: bool = False`, `element_unique_names: bool = True`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict
+execute_view_rows_and_values(`cube_name: str`, `view_name: str`, `private: bool = False`, `element_unique_names: bool = True`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict
+
 **Execute cube view and retrieve row element names and values in a case and space insensitive dictionary**
 ## Parameters:
 |Parameter|Description|
@@ -762,7 +823,8 @@ __execute_view_rows_and_values__(`cube_name: str`, `view_name: str`, `private: b
 
 
 ## CellService.execute_view_rows_and_values_string_set
-__execute_view_rows_and_values_string_set__(`cube_name: str`, `view_name: str`, `private: bool = False`, `exclude_empty_cells: bool = True`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet
+execute_view_rows_and_values_string_set(`cube_name: str`, `view_name: str`, `private: bool = False`, `exclude_empty_cells: bool = True`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet
+
 **Retrieve row element names and <strong>string</strong> cell values in a case and space insensitive set**
 ## Parameters:
 |Parameter|Description|
@@ -776,11 +838,12 @@ __execute_view_rows_and_values_string_set__(`cube_name: str`, `view_name: str`, 
 
 
 ## CellService.execute_view_ui_array
-__execute_view_ui_array__(`cube_name: str`, `view_name: str`, `private: bool = False`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `value_precision: int = 2`, `top: int = None`, `skip: int = None`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `**kwargs`)
-<dd><p>Useful for grids or charting libraries that want an array of cell values per row.
+execute_view_ui_array(`cube_name: str`, `view_name: str`, `private: bool = False`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `value_precision: int = 2`, `top: int = None`, `skip: int = None`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `**kwargs`)
+
+**Useful for grids or charting libraries that want an array of cell values per row.**
 Returns 3-dimensional cell structure for tabbed grids or multiple charts.
 Rows and pages are dicts, addressable by their name. Proper order of rows can be obtained in headers[1]
-Example ‘cells’ return format:</p>
+Example ‘cells’ return format:  
 <blockquote>
 <div><dl class="docutils">
 <dt>‘cells’: {</dt>
@@ -812,7 +875,7 @@ Example ‘cells’ return format:</p>
 </dl>
 </dd>
 </dl>
-<p>},</p>
+<p>},  
 </blockquote>
 ## Parameters:
 |Parameter|Description|
@@ -831,11 +894,12 @@ Example ‘cells’ return format:</p>
 dict :{ titles: [], headers: [axis][], cells:{ Page0:{ Row0: {[row values], Row1: [], …}, …}, …}}
 
 ## CellService.execute_view_ui_dygraph
-__execute_view_ui_dygraph__(`cube_name: str`, `view_name: str`, `private: bool = False`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `value_precision: int = 2`, `top: int = None`, `skip: int = None`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `**kwargs`)
-<dd><p>Useful for grids or charting libraries that want an array of cell values per row.
+execute_view_ui_dygraph(`cube_name: str`, `view_name: str`, `private: bool = False`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `value_precision: int = 2`, `top: int = None`, `skip: int = None`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `**kwargs`)
+
+**Useful for grids or charting libraries that want an array of cell values per row.**
 Returns 3-dimensional cell structure for tabbed grids or multiple charts.
 Rows and pages are dicts, addressable by their name. Proper order of rows can be obtained in headers[1]
-Example ‘cells’ return format:</p>
+Example ‘cells’ return format:  
 <blockquote>
 <div><dl class="docutils">
 <dt>‘cells’: {</dt>
@@ -867,7 +931,7 @@ Example ‘cells’ return format:</p>
 </dl>
 </dd>
 </dl>
-<p>},</p>
+<p>},  
 </blockquote>
 ## Parameters:
 |Parameter|Description|
@@ -886,7 +950,8 @@ Example ‘cells’ return format:</p>
 
 
 ## CellService.execute_view_values
-__execute_view_values__(`cube_name: str`, `view_name: str`, `private: bool = False`, `sandbox_name: str = None`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → List[Union[str, float]]
+execute_view_values(`cube_name: str`, `view_name: str`, `private: bool = False`, `sandbox_name: str = None`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → List[Union[str, float]]
+
 **Execute view and retrieve only the cell values**
 ## Parameters:
 |Parameter|Description|
@@ -904,7 +969,8 @@ __execute_view_values__(`cube_name: str`, `view_name: str`, `private: bool = Fal
 
 
 ## CellService.extract_cellset
-__extract_cellset__(`cellset_id: str`, `cell_properties: Iterable[str] = None`, `top: int = None`, `skip: int = None`, `delete_cellset: bool = True`, `skip_contexts: bool = False`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `element_unique_names: bool = True`, `skip_cell_properties: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict
+extract_cellset(`cellset_id: str`, `cell_properties: Iterable[str] = None`, `top: int = None`, `skip: int = None`, `delete_cellset: bool = True`, `skip_contexts: bool = False`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `element_unique_names: bool = True`, `skip_cell_properties: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict
+
 **Execute cellset and return the cells with their properties**
 ## Parameters:
 |Parameter|Description|
@@ -926,7 +992,8 @@ __extract_cellset__(`cellset_id: str`, `cell_properties: Iterable[str] = None`, 
 Content in sweet concise strcuture.
 
 ## CellService.extract_cellset_cellcount
-__extract_cellset_cellcount__(`cellset_id: str`, `sandbox_name: str = None`, `**kwargs`) → int
+extract_cellset_cellcount(`cellset_id: str`, `sandbox_name: str = None`, `**kwargs`) → int
+
 **Retrieve number of cells in the cellset**
 ## Parameters:
 |Parameter|Description|
@@ -938,9 +1005,11 @@ __extract_cellset_cellcount__(`cellset_id: str`, `sandbox_name: str = None`, `**
 
 
 ## CellService.extract_cellset_cells_raw
-__extract_cellset_cells_raw__(`cellset_id: str`, `cell_properties: Iterable[str] = None`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `**kwargs`)
+extract_cellset_cells_raw(`cellset_id: str`, `cell_properties: Iterable[str] = None`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `**kwargs`)
+
 ## CellService.extract_cellset_composition
-__extract_cellset_composition__(`cellset_id: str`, `sandbox_name: str = None`, `**kwargs`)
+extract_cellset_composition(`cellset_id: str`, `sandbox_name: str = None`, `**kwargs`)
+
 **Retrieve composition of dimensions on the axes in the cellset**
 ## Parameters:
 |Parameter|Description|
@@ -952,7 +1021,8 @@ __extract_cellset_composition__(`cellset_id: str`, `sandbox_name: str = None`, `
 
 
 ## CellService.extract_cellset_csv
-__extract_cellset_csv__(`cellset_id: str`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `csv_dialect: Optional[csv.Dialect] = None`, `line_separator: str = '\r\n'`, `value_separator: str = '`, `'`, `sandbox_name: str = None`, `include_attributes: bool = False`, `use_compact_json: bool = False`, `include_headers: bool = True`, `**kwargs`) → str
+extract_cellset_csv(`cellset_id: str`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `csv_dialect: Optional[csv.Dialect] = None`, `line_separator: str = '\r\n'`, `value_separator: str = '`, `'`, `sandbox_name: str = None`, `include_attributes: bool = False`, `use_compact_json: bool = False`, `include_headers: bool = True`, `**kwargs`) → str
+
 **Execute cellset and return only the ‘Content’, in csv format**
 ## Parameters:
 |Parameter|Description|
@@ -971,10 +1041,12 @@ If not provided dialect is created based on line_separator and value_separator a
 :param include_attributes: include attribute columns
 :param use_compact_json: bool
 :param include_headers: bool
-:return: Raw format from TM1.</p>
+Returns:
+Raw format from TM1.  
 
 ## CellService.extract_cellset_csv_iter_json
-__extract_cellset_csv_iter_json__(`cellset_id: str`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `csv_dialect: Optional[csv.Dialect] = None`, `line_separator: str = '\r\n'`, `value_separator: str = '`, `'`, `sandbox_name: str = None`, `include_attributes: bool = False`, `**kwargs`) → str
+extract_cellset_csv_iter_json(`cellset_id: str`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `csv_dialect: Optional[csv.Dialect] = None`, `line_separator: str = '\r\n'`, `value_separator: str = '`, `'`, `sandbox_name: str = None`, `include_attributes: bool = False`, `**kwargs`) → str
+
 **Execute cellset and return only the ‘Content’, in csv format**
 ## Parameters:
 |Parameter|Description|
@@ -991,10 +1063,12 @@ If not provided dialect is created based on line_separator and value_separator a
 <p>:param value_separator
 :param sandbox_name: str
 :param include_attributes: boolean
-:return: Raw format from TM1.</p>
+Returns:
+Raw format from TM1.  
 
 ## CellService.extract_cellset_dataframe
-__extract_cellset_dataframe__(`cellset_id: str`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `include_attributes: bool = False`, `use_iterative_json: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → pandas.core.frame.DataFrame
+extract_cellset_dataframe(`cellset_id: str`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `include_attributes: bool = False`, `use_iterative_json: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → pandas.core.frame.DataFrame
+
 **Build pandas data frame from cellset_id**
 ## Parameters:
 |Parameter|Description|
@@ -1011,10 +1085,12 @@ __extract_cellset_dataframe__(`cellset_id: str`, `top: int = None`, `skip: int =
 <p>Comes at a cost of 3-5% performance.
 :param use_compact_json: bool
 :param kwargs:
-:return:</p>
+Returns:
+ 
 
 ## CellService.extract_cellset_dataframe_pivot
-__extract_cellset_dataframe_pivot__(`cellset_id: str`, `dropna: bool = False`, `fill_value: bool = False`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `**kwargs`) → pandas.core.frame.DataFrame
+extract_cellset_dataframe_pivot(`cellset_id: str`, `dropna: bool = False`, `fill_value: bool = False`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `**kwargs`) → pandas.core.frame.DataFrame
+
 **Extract a pivot table (pandas dataframe) from a cellset in TM1**
 ## Parameters:
 |Parameter|Description|
@@ -1029,17 +1105,20 @@ __extract_cellset_dataframe_pivot__(`cellset_id: str`, `dropna: bool = False`, `
 
 
 ## CellService.extract_cellset_dataframe_shaped
-__extract_cellset_dataframe_shaped__(`cellset_id: str`, `sandbox_name: str = None`, `display_attribute: bool = False`, `**kwargs`) → pandas.core.frame.DataFrame
-<dd><p>Retrieves data from cellset in the shape of the query.
-Dimensions on rows can be stacked. One dimension must be placed on columns. Title selections are ignored.</p>
+extract_cellset_dataframe_shaped(`cellset_id: str`, `sandbox_name: str = None`, `display_attribute: bool = False`, `**kwargs`) → pandas.core.frame.DataFrame
+
+**Retrieves data from cellset in the shape of the query.**
+Dimensions on rows can be stacked. One dimension must be placed on columns. Title selections are ignored.  
 <p>:param cellset_id
 :param sandbox_name: str
-:param display_attribute: bool, show element name or first attribute from MDX PROPERTIES clause</p>
+:param display_attribute: bool, show element name or first attribute from MDX PROPERTIES clause  
 
 ## CellService.extract_cellset_metadata_raw
-__extract_cellset_metadata_raw__(`cellset_id: str`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `top: int = None`, `skip: int = None`, `skip_contexts: bool = False`, `include_hierarchies: bool = False`, `sandbox_name: str = None`, `**kwargs`)
+extract_cellset_metadata_raw(`cellset_id: str`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `top: int = None`, `skip: int = None`, `skip_contexts: bool = False`, `include_hierarchies: bool = False`, `sandbox_name: str = None`, `**kwargs`)
+
 ## CellService.extract_cellset_raw
-__extract_cellset_raw__(`cellset_id: str`, `cell_properties: Iterable[str] = None`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `top: int = None`, `skip: int = None`, `skip_contexts: bool = False`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `include_hierarchies: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → Dict[KT, VT]
+extract_cellset_raw(`cellset_id: str`, `cell_properties: Iterable[str] = None`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `top: int = None`, `skip: int = None`, `skip_contexts: bool = False`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `include_hierarchies: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → Dict[KT, VT]
+
 **Extract full cellset data and return the raw data from TM1**
 ## Parameters:
 |Parameter|Description|
@@ -1061,7 +1140,8 @@ __extract_cellset_raw__(`cellset_id: str`, `cell_properties: Iterable[str] = Non
 Raw format from TM1.
 
 ## CellService.extract_cellset_raw_response
-__extract_cellset_raw_response__(`cellset_id: str`, `cell_properties: Iterable[str] = None`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `top: int = None`, `skip: int = None`, `skip_contexts: bool = False`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `include_hierarchies: bool = False`, `**kwargs`) → requests.models.Response
+extract_cellset_raw_response(`cellset_id: str`, `cell_properties: Iterable[str] = None`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `top: int = None`, `skip: int = None`, `skip_contexts: bool = False`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `include_hierarchies: bool = False`, `**kwargs`) → requests.models.Response
+
 **Extract full cellset data and return the raw data from TM1**
 ## Parameters:
 |Parameter|Description|
@@ -1082,7 +1162,8 @@ __extract_cellset_raw_response__(`cellset_id: str`, `cell_properties: Iterable[s
 Raw format from TM1.
 
 ## CellService.extract_cellset_rows_and_values
-__extract_cellset_rows_and_values__(`cellset_id: str`, `element_unique_names: bool = True`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict
+extract_cellset_rows_and_values(`cellset_id: str`, `element_unique_names: bool = True`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict
+
 **Retrieve row element names and values in a case and space insensitive dictionary**
 ## Parameters:
 |Parameter|Description|
@@ -1095,7 +1176,8 @@ __extract_cellset_rows_and_values__(`cellset_id: str`, `element_unique_names: bo
 
 
 ## CellService.extract_cellset_values
-__extract_cellset_values__(`cellset_id: str`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `**kwargs`) → List[Union[str, float]]
+extract_cellset_values(`cellset_id: str`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `**kwargs`) → List[Union[str, float]]
+
 **Extract cellset data and return only the cells and values**
 ## Parameters:
 |Parameter|Description|
@@ -1110,9 +1192,11 @@ __extract_cellset_values__(`cellset_id: str`, `sandbox_name: str = None`, `use_c
 Raw format from TM1.
 
 ## CellService.generate_enable_sandbox_ti
-__generate_enable_sandbox_ti__(`sandbox_name`)
+generate_enable_sandbox_ti(`sandbox_name`)
+
 ## CellService.get_cellset_cells_count
-__get_cellset_cells_count__(`mdx: str`) → int
+get_cellset_cells_count(`mdx: str`) → int
+
 **Execute MDX in order to understand how many cells are in a cellset**
 ## Parameters:
 |Parameter|Description|
@@ -1120,9 +1204,11 @@ __get_cellset_cells_count__(`mdx: str`) → int
 |`mdx`|MDX Query, as string|
 ## Returns:</th><td class="field-body">Number of Cells in the CellSet
 ## CellService.get_cube_service
-__get_cube_service__()
+get_cube_service()
+
 ## CellService.get_dimension_names_for_writing
-__get_dimension_names_for_writing__(`cube_name: str`, `**kwargs`) → List[str]
+get_dimension_names_for_writing(`cube_name: str`, `**kwargs`) → List[str]
+
 **Get dimensions of a cube. Skip sandbox dimension**
 ## Parameters:
 |Parameter|Description|
@@ -1133,13 +1219,17 @@ __get_dimension_names_for_writing__(`cube_name: str`, `**kwargs`) → List[str]
 
 
 ## CellService.get_element_service
-__get_element_service__()
+get_element_service()
+
 ## CellService.get_elements_from_all_measure_hierarchies
-__get_elements_from_all_measure_hierarchies__(`cube_name: str`) → Dict[str, str]
+get_elements_from_all_measure_hierarchies(`cube_name: str`) → Dict[str, str]
+
 ## CellService.get_error_log_file_content
-__get_error_log_file_content__(`file_name: str`, `**kwargs`) → str
+get_error_log_file_content(`file_name: str`, `**kwargs`) → str
+
 ## CellService.get_value
-__get_value__(`cube_name: str`, `element_string: str`, `dimensions: List[str] = None`, `sandbox_name: str = None`, `**kwargs`) → Union[str, float]
+get_value(`cube_name: str`, `element_string: str`, `dimensions: List[str] = None`, `sandbox_name: str = None`, `**kwargs`) → Union[str, float]
+
 **Element_String describes the Dimension-Hierarchy-Element arrangement**
 ## Parameters:
 |Parameter|Description|
@@ -1156,9 +1246,11 @@ __get_value__(`cube_name: str`, `element_string: str`, `dimensions: List[str] = 
 
 
 ## CellService.get_view_content
-__get_view_content__(`cube_name: str`, `view_name: str`, `cell_properties: Iterable[str] = None`, `private: bool = False`, `top: int = None`)
+get_view_content(`cube_name: str`, `view_name: str`, `cell_properties: Iterable[str] = None`, `private: bool = False`, `top: int = None`)
+
 ## CellService.relative_proportional_spread
-__relative_proportional_spread__(`value: float, cube: str, unique_element_names: Iterable[str], reference_unique_element_names: Iterable[str], reference_cube: str = None, sandbox_name: str = None, **kwargs`) → requests.models.Response
+relative_proportional_spread(`value: float, cube: str, unique_element_names: Iterable[str], reference_unique_element_names: Iterable[str], reference_cube: str = None, sandbox_name: str = None, **kwargs`) → requests.models.Response
+
 **Execute relative proportional spread**
 ## Parameters:
 |Parameter|Description|
@@ -1173,9 +1265,11 @@ __relative_proportional_spread__(`value: float, cube: str, unique_element_names:
 
 
 ## CellService.sandbox_exists
-__sandbox_exists__(`sandbox_name`) → bool
+sandbox_exists(`sandbox_name`) → bool
+
 ## CellService.trace_cell_calculation
-__trace_cell_calculation__(`cube_name: str, elements: Union[Iterable[T_co], str], dimensions: Iterable[str] = None, sandbox_name: str = None, depth: int = 1, **kwargs`) → Dict[KT, VT]
+trace_cell_calculation(`cube_name: str, elements: Union[Iterable[T_co], str], dimensions: Iterable[str] = None, sandbox_name: str = None, depth: int = 1, **kwargs`) → Dict[KT, VT]
+
 **Trace cell calculation at specified coordinates**
 ## Parameters:
 |Parameter|Description|
@@ -1196,10 +1290,12 @@ Iterable [Element1, Element2, Element3]
 :param dimensions: optional. Dimension names in their natural order. Will speed up the execution!
 :param sandbox_name: str
 :param depth: optional. Depth of the component trace that will be returned. Deeper traces take longer
-:return: trace json string</p>
+Returns:
+trace json string  
 
 ## CellService.trace_cell_feeders
-__trace_cell_feeders__(`cube_name: str, elements: Union[Iterable[T_co], str], dimensions: Iterable[str] = None, sandbox_name: str = None, **kwargs`) → Dict[KT, VT]
+trace_cell_feeders(`cube_name: str, elements: Union[Iterable[T_co], str], dimensions: Iterable[str] = None, sandbox_name: str = None, **kwargs`) → Dict[KT, VT]
+
 **Trace feeders from a cell**
 ## Parameters:
 |Parameter|Description|
@@ -1219,18 +1315,22 @@ __trace_cell_feeders__(`cube_name: str, elements: Union[Iterable[T_co], str], di
 Iterable [Element1, Element2, Element3]
 :param dimensions: optional. Dimension names in their natural order. Will speed up the execution!
 :param sandbox_name: str
-:return: feeder trace</p>
+Returns:
+feeder trace  
 
 ## CellService.transaction_log_is_active
-__transaction_log_is_active__(`cube_name: str`) → bool
+transaction_log_is_active(`cube_name: str`) → bool
+
 ## CellService.undo_changeset
-__undo_changeset__(`changeset: str`) → requests.models.Response
+undo_changeset(`changeset: str`) → requests.models.Response
+
 **undo a changeset. Similar to rolling back transactions.**
 ## Returns:</th><td class="field-body">Change set ID
 ## CellService.update_cellset
-__update_cellset__(`cellset_id: str, values: Iterable[T_co], sandbox_name: str = None, changeset: str = None, **kwargs`) → requests.models.Response
+update_cellset(`cellset_id: str, values: Iterable[T_co], sandbox_name: str = None, changeset: str = None, **kwargs`) → requests.models.Response
+
 **Write values into cellset**
-<p>Number of values must match the number of cells in the cellset</p>
+<p>Number of values must match the number of cells in the cellset  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1242,12 +1342,13 @@ __update_cellset__(`cellset_id: str, values: Iterable[T_co], sandbox_name: str =
 
 
 ## CellService.write
-__write__(`cube_name: str, cellset_as_dict: Dict[KT, VT], dimensions: Iterable[str] = None, increment: bool = False, deactivate_transaction_log: bool = False, reactivate_transaction_log: bool = False, sandbox_name: str = None, use_ti=False, use_changeset: bool = False, precision: int = None, skip_non_updateable: bool = False, measure_dimension_elements: Dict[KT, VT] = None, **kwargs`) → Optional[str]
+write(`cube_name: str, cellset_as_dict: Dict[KT, VT], dimensions: Iterable[str] = None, increment: bool = False, deactivate_transaction_log: bool = False, reactivate_transaction_log: bool = False, sandbox_name: str = None, use_ti=False, use_changeset: bool = False, precision: int = None, skip_non_updateable: bool = False, measure_dimension_elements: Dict[KT, VT] = None, **kwargs`) → Optional[str]
+
 **Write values to a cube**
 <p>Same signature as <cite>write_values</cite> method, but faster since it uses <cite>write_values_through_cellset</cite>
-behind the scenes.</p>
+behind the scenes.  
 <p>Supports incrementing cell values through optional <cite>increment</cite> argument
-Spreading through spreading shortcuts is not supported!</p>
+Spreading through spreading shortcuts is not supported!  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1266,10 +1367,12 @@ Spreading through spreading shortcuts is not supported!</p>
 :param measure_dimension_elements: dictionary of measure elements and their types to improve
 performance when <cite>use_ti</cite> is <cite>True</cite>.
 When all written values are numeric you can pass a default dict with default key ‘Numeric’
-:return: changeset or None</p>
+Returns:
+changeset or None  
 
 ## CellService.write_async
-__write_async__(`cube_name: str, cells: Dict[KT, VT], slice_size: int, max_workers: int, dimensions: Iterable[str] = None, increment: bool = False, deactivate_transaction_log: bool = False, reactivate_transaction_log: bool = False, sandbox_name: str = None, precision: int = None, measure_dimension_elements: Dict[KT, VT] = None, **kwargs`) → Optional[str]
+write_async(`cube_name: str, cells: Dict[KT, VT], slice_size: int, max_workers: int, dimensions: Iterable[str] = None, increment: bool = False, deactivate_transaction_log: bool = False, reactivate_transaction_log: bool = False, sandbox_name: str = None, precision: int = None, measure_dimension_elements: Dict[KT, VT] = None, **kwargs`) → Optional[str]
+
 **Write asynchronously**
 ## Parameters:
 |Parameter|Description|
@@ -1288,11 +1391,13 @@ __write_async__(`cube_name: str, cells: Dict[KT, VT], slice_size: int, max_worke
 :param measure_dimension_elements: dictionary of measure elements and their types to improve
 performance when <cite>use_ti</cite> is <cite>True</cite>.
 :param kwargs:
-:return:</p>
+Returns:
+ 
 
 ## CellService.write_dataframe
-__write_dataframe__(`cube_name: str`, `data: pandas.core.frame.DataFrame`, `dimensions: Iterable[str] = None`, `increment: bool = False`, `deactivate_transaction_log: bool = False`, `reactivate_transaction_log: bool = False`, `sandbox_name: str = None`, `use_ti: bool = False`, `use_changeset: bool = False`, `precision: int = None`, `skip_non_updateable: bool = False`, `measure_dimension_elements: Dict[KT`, `VT] = None`, `sum_numeric_duplicates: bool = True`, `**kwargs`) → str
-<dd><p>Function expects same shape as <cite>execute_mdx_dataframe</cite> returns.
+write_dataframe(`cube_name: str`, `data: pandas.core.frame.DataFrame`, `dimensions: Iterable[str] = None`, `increment: bool = False`, `deactivate_transaction_log: bool = False`, `reactivate_transaction_log: bool = False`, `sandbox_name: str = None`, `use_ti: bool = False`, `use_changeset: bool = False`, `precision: int = None`, `skip_non_updateable: bool = False`, `measure_dimension_elements: Dict[KT`, `VT] = None`, `sum_numeric_duplicates: bool = True`, `**kwargs`) → str
+
+**Function expects same shape as <cite>execute_mdx_dataframe</cite> returns.**
 Column order must match dimensions in the target cube with an additional column for the values.
 Column names are not relevant.
 :param cube_name:
@@ -1311,12 +1416,14 @@ Necessary when dealing with large numbers to avoid “number too long” TI synt
 performance when <cite>use_ti</cite> is <cite>True</cite>.
 When all written values are numeric you can pass a default dict with default key ‘Numeric’
 :sum_numeric_duplicates: Aggregate numerical values for duplicated intersections
-:return: changeset or None</p>
+Returns:
+changeset or None  
 
 ## CellService.write_dataframe_async
-__write_dataframe_async__(`cube_name: str`, `data: pandas.core.frame.DataFrame`, `slice_size_of_dataframe: int`, `max_workers: int`, `dimensions: Iterable[str] = None`, `increment: bool = False`, `sandbox_name: str = None`, `deactivate_transaction_log: bool = False`, `reactivate_transaction_log: bool = False`, `**kwargs`)
-<dd><p>Write DataFrame into a cube using unbound TI processes in a multi-threading way. Requires admin permissions.
-For a DataFrame with &gt; 1,000,000 rows, this function will at least save half of runtime compared with <cite>write_dataframe</cite> function.
+write_dataframe_async(`cube_name: str`, `data: pandas.core.frame.DataFrame`, `slice_size_of_dataframe: int`, `max_workers: int`, `dimensions: Iterable[str] = None`, `increment: bool = False`, `sandbox_name: str = None`, `deactivate_transaction_log: bool = False`, `reactivate_transaction_log: bool = False`, `**kwargs`)
+
+**Write DataFrame into a cube using unbound TI processes in a multi-threading way. Requires admin permissions.**
+For a DataFrame with  1,000,000 rows, this function will at least save half of runtime compared with <cite>write_dataframe</cite> function.
 Column order must match dimensions in the target cube with an additional column for the values.
 Column names are not relevant.
 :param cube_name:
@@ -1328,13 +1435,16 @@ Column names are not relevant.
 :param sandbox_name: name of the sandbox or None
 :param deactivate_transaction_log:
 :param reactivate_transaction_log:
-:return: the Future’s result or raise exception.</p>
+Returns:
+the Future’s result or raise exception.  
 
 ## CellService.write_through_cellset
-__write_through_cellset__(`cube_name: str, cellset_as_dict: Dict[KT, VT], dimensions: Iterable[str] = None, increment: bool = False, deactivate_transaction_log: bool = False, reactivate_transaction_log: bool = False, sandbox_name: str = None, use_changeset: bool = False, skip_non_updateable: bool = False, **kwargs`) → str
+write_through_cellset(`cube_name: str, cellset_as_dict: Dict[KT, VT], dimensions: Iterable[str] = None, increment: bool = False, deactivate_transaction_log: bool = False, reactivate_transaction_log: bool = False, sandbox_name: str = None, use_changeset: bool = False, skip_non_updateable: bool = False, **kwargs`) → str
+
 ## CellService.write_through_unbound_process
-__write_through_unbound_process__(`cube_name: str, cellset_as_dict: Dict[KT, VT], increment: bool = False, sandbox_name: str = None, precision: int = None, skip_non_updateable: bool = False, measure_dimension_elements: Dict[KT, VT] = None, is_attribute_cube: bool = None, **kwargs`)
-<dd><p>Writes data back to TM1 via an unbound TI process
+write_through_unbound_process(`cube_name: str, cellset_as_dict: Dict[KT, VT], increment: bool = False, sandbox_name: str = None, precision: int = None, skip_non_updateable: bool = False, measure_dimension_elements: Dict[KT, VT] = None, is_attribute_cube: bool = None, **kwargs`)
+
+**Writes data back to TM1 via an unbound TI process**
 :param cube_name: str
 :param cellset_as_dict:
 :param increment: increment or update cell values
@@ -1345,10 +1455,12 @@ __write_through_unbound_process__(`cube_name: str, cellset_as_dict: Dict[KT, VT]
 When all written values are numeric you can pass a defaultdict with default key: ‘Numeric’
 :param is_attribute_cube bool or None
 :param kwargs:
-:return: Success: bool, Messages: list, ChangeSet: None</p>
+Returns:
+Success: bool, Messages: list, ChangeSet: None  
 
 ## CellService.write_value
-__write_value__(`value: Union[str, float], cube_name: str, element_tuple: Iterable[T_co], dimensions: Iterable[str] = None, sandbox_name: str = None, **kwargs`) → requests.models.Response
+write_value(`value: Union[str, float], cube_name: str, element_tuple: Iterable[T_co], dimensions: Iterable[str] = None, sandbox_name: str = None, **kwargs`) → requests.models.Response
+
 **Write value into cube at specified coordinates**
 ## Parameters:
 |Parameter|Description|
@@ -1362,10 +1474,11 @@ __write_value__(`value: Union[str, float], cube_name: str, element_tuple: Iterab
 response
 
 ## CellService.write_values
-__write_values__(`cube_name: str, cellset_as_dict: Dict[KT, VT], dimensions: Iterable[str] = None, sandbox_name: str = None, changeset: str = None, **kwargs`) → str
+write_values(`cube_name: str, cellset_as_dict: Dict[KT, VT], dimensions: Iterable[str] = None, sandbox_name: str = None, changeset: str = None, **kwargs`) → str
+
 **Write values to a cube**
-<p>For cellsets with &gt; 1000 cells look into <cite>write</cite> or <cite>write_values_through_cellset</cite>
-Supports spreading shortcuts</p>
+<p>For cellsets with  1000 cells look into <cite>write</cite> or <cite>write_values_through_cellset</cite>
+Supports spreading shortcuts  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1378,23 +1491,24 @@ Supports spreading shortcuts</p>
 Response
 
 ## CellService.write_values_through_cellset
-__write_values_through_cellset__(`mdx: str, values: Iterable[T_co], increment: bool = False, sandbox_name: str = None, **kwargs`) → str
+write_values_through_cellset(`mdx: str, values: Iterable[T_co], increment: bool = False, sandbox_name: str = None, **kwargs`) → str
+
 **Significantly faster than write_values function**
 <p>Cellset gets created according to MDX Expression. For instance:
 [[61, 29 ,13],
 [42, 54, 15],
-[17, 28, 81]]</p>
+[17, 28, 81]]  
 <p>Each value in the cellset can be addressed through its position: The ordinal integer value.
 Ordinal-enumeration goes from top to bottom from left to right
-Number 61 has Ordinal 0, 29 has Ordinal 1, etc.</p>
+Number 61 has Ordinal 0, 29 has Ordinal 1, etc.  
 <p>The order of the iterable determines the insertion point in the cellset.
 For instance:
-[91, 85, 72, 68, 51, 42, 35, 28, 11]</p>
+[91, 85, 72, 68, 51, 42, 35, 28, 11]  
 <p>would lead to:
 [[91, 85 ,72],
 [68, 51, 42],
-[35, 28, 11]]</p>
-<p>When writing large datasets into TM1 Cubes it can be convenient to call this function asynchronously.</p>
+[35, 28, 11]]  
+<p>When writing large datasets into TM1 Cubes it can be convenient to call this function asynchronously.  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1407,40 +1521,52 @@ changeset: str
 
 
 ## ChoreService
-<em class="property">class `<code class="descclassname">TM1py.</code>__ChoreService__(`rest: TM1py.Services.RestService.RestService`)
+class TM1py.ChoreService(`rest: TM1py.Services.RestService.RestService`)
+
 **Service to handle Object Updates for TM1 Chores**
 ## ChoreService.activate
-__activate__(`chore_name: str`, `**kwargs`) → requests.models.Response
-<dd><p>activate chore on TM1 Server
+activate(`chore_name: str`, `**kwargs`) → requests.models.Response
+
+**activate chore on TM1 Server**
 :param chore_name:
-:return: response</p>
+Returns:
+response  
 
 ## ChoreService.create
-__create__(`chore: TM1py.Objects.Chore.Chore`, `**kwargs`) → requests.models.Response
-<dd><p>create a chore
+create(`chore: TM1py.Objects.Chore.Chore`, `**kwargs`) → requests.models.Response
+
+**create a chore**
 :param chore: instance of TM1py.Chore
-:return:</p>
+Returns:
+ 
 
 ## ChoreService.deactivate
-__deactivate__(`chore_name: str`, `**kwargs`) → requests.models.Response
-<dd><p>deactivate chore on TM1 Server
+deactivate(`chore_name: str`, `**kwargs`) → requests.models.Response
+
+**deactivate chore on TM1 Server**
 :param chore_name:
-:return: response</p>
+Returns:
+response  
 
 ## ChoreService.delete
-__delete__(`chore_name: str`, `**kwargs`) → requests.models.Response
-<dd><p>delete chore in TM1
+delete(`chore_name: str`, `**kwargs`) → requests.models.Response
+
+**delete chore in TM1**
 :param chore_name:
-:return: response</p>
+Returns:
+response  
 
 ## ChoreService.execute_chore
-__execute_chore__(`chore_name: str`, `**kwargs`) → requests.models.Response
-<dd><p>Ask TM1 Server to execute a chore
+execute_chore(`chore_name: str`, `**kwargs`) → requests.models.Response
+
+**Ask TM1 Server to execute a chore**
 :param chore_name: String, name of the chore to be executed
-:return: the response</p>
+Returns:
+the response  
 
 ## ChoreService.exists
-__exists__(`chore_name: str`, `**kwargs`) → bool
+exists(`chore_name: str`, `**kwargs`) → bool
+
 **Check if Chore exists**
 ## Parameters:
 |Parameter|Description|
@@ -1448,23 +1574,30 @@ __exists__(`chore_name: str`, `**kwargs`) → bool
 |`chore_name`||
 ## Returns:</th><td class="field-body">
 ## ChoreService.get
-__get__(`chore_name: str`, `**kwargs`) → TM1py.Objects.Chore.Chore
-<dd><p>Get a chore from the TM1 Server
+get(`chore_name: str`, `**kwargs`) → TM1py.Objects.Chore.Chore
+
+**Get a chore from the TM1 Server**
 :param chore_name:
-:return: instance of TM1py.Chore</p>
+Returns:
+instance of TM1py.Chore  
 
 ## ChoreService.get_all
-__get_all__(`**kwargs`) → List[TM1py.Objects.Chore.Chore]
-<dd><p>get a List of all Chores
-:return: List of TM1py.Chore</p>
+get_all(`**kwargs`) → List[TM1py.Objects.Chore.Chore]
+
+**get a List of all Chores**
+Returns:
+List of TM1py.Chore  
 
 ## ChoreService.get_all_names
-__get_all_names__(`**kwargs`) → List[str]
-<dd><p>get a List of all Chores
-:return: List of TM1py.Chore</p>
+get_all_names(`**kwargs`) → List[str]
+
+**get a List of all Chores**
+Returns:
+List of TM1py.Chore  
 
 ## ChoreService.search_for_parameter_value
-__search_for_parameter_value__(`parameter_value: str`, `**kwargs`) → List[TM1py.Objects.Chore.Chore]
+search_for_parameter_value(`parameter_value: str`, `**kwargs`) → List[TM1py.Objects.Chore.Chore]
+
 <dd><dl class="docutils">
 <dt>Return chore details for any/all chores that have a specified value set in the chore parameter settings</dt>
 <dd><a href="#id7"><span class="problematic" id="id8">*</a>this will NOT check the process parameter default, rather the defined parameter value saved in the chore</dd>
@@ -1475,7 +1608,8 @@ __search_for_parameter_value__(`parameter_value: str`, `**kwargs`) → List[TM1p
 |`parameter_value`|string, will search wildcard for string in parameter value using Contains(string)|
 
 ## ChoreService.search_for_process_name
-__search_for_process_name__(`process_name: str`, `**kwargs`) → List[TM1py.Objects.Chore.Chore]
+search_for_process_name(`process_name: str`, `**kwargs`) → List[TM1py.Objects.Chore.Chore]
+
 **Return chore details for any/all chores that contain specified process name in tasks**
 ## Parameters:
 |Parameter|Description|
@@ -1483,24 +1617,30 @@ __search_for_process_name__(`process_name: str`, `**kwargs`) → List[TM1py.Obje
 |`process_name`|string, a valid ti process name; spaces will be elimniated|
 
 ## ChoreService.set_local_start_time
-__set_local_start_time__(`chore_name: str`, `date_time: datetime.datetime`, `**kwargs`) → requests.models.Response
-<dd><p>Makes Server crash if chore is activated (10.2.2 FP6) :)
+set_local_start_time(`chore_name: str`, `date_time: datetime.datetime`, `**kwargs`) → requests.models.Response
+
+**Makes Server crash if chore is activated (10.2.2 FP6) :)**
 :param chore_name:
 :param date_time:
-:return:</p>
+Returns:
+ 
 
 ## ChoreService.update
-__update__(`chore: TM1py.Objects.Chore.Chore`, `**kwargs`)
-<dd><p>update chore on TM1 Server
+update(`chore: TM1py.Objects.Chore.Chore`, `**kwargs`)
+
+**update chore on TM1 Server**
 does not update: DST Sensitivity!
 :param chore:
-:return:</p>
+Returns:
+ 
 
 ## ChoreService.update_or_create
-__update_or_create__(`chore: TM1py.Objects.Chore.Chore`, `**kwargs`) → requests.models.Response
+update_or_create(`chore: TM1py.Objects.Chore.Chore`, `**kwargs`) → requests.models.Response
+
 <dl class="staticmethod">
 ## ChoreService.zfill_two
-<em class="property">static `__zfill_two__(`number: int`) → str
+static `zfill_two(`number: int`) → str
+
 **Pad an int with zeros on the left two create two digit string**
 ## Parameters:
 |Parameter|Description|
@@ -1509,10 +1649,12 @@ __update_or_create__(`chore: TM1py.Objects.Chore.Chore`, `**kwargs`) → request
 ## Returns:</th><td class="field-body">
 
 ## CubeService
-<em class="property">class `<code class="descclassname">TM1py.</code>__CubeService__(`rest: TM1py.Services.RestService.RestService`)
+class TM1py.CubeService(`rest: TM1py.Services.RestService.RestService`)
+
 **Service to handle Object Updates for TM1 Cubes**
 ## CubeService.check_rules
-__check_rules__(`cube_name: str`, `**kwargs`) → requests.models.Response
+check_rules(`cube_name: str`, `**kwargs`) → requests.models.Response
+
 **Check rules syntax for existing cube on TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -1520,7 +1662,8 @@ __check_rules__(`cube_name: str`, `**kwargs`) → requests.models.Response
 |`cube_name`|name of a cube|
 ## Returns:</th><td class="field-body">response
 ## CubeService.create
-__create__(`cube: TM1py.Objects.Cube.Cube`, `**kwargs`) → requests.models.Response
+create(`cube: TM1py.Objects.Cube.Cube`, `**kwargs`) → requests.models.Response
+
 **create new cube on TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -1528,7 +1671,8 @@ __create__(`cube: TM1py.Objects.Cube.Cube`, `**kwargs`) → requests.models.Resp
 |`cube`|instance of TM1py.Cube|
 ## Returns:</th><td class="field-body">response
 ## CubeService.delete
-__delete__(`cube_name: str`, `**kwargs`) → requests.models.Response
+delete(`cube_name: str`, `**kwargs`) → requests.models.Response
+
 **Delete a cube in TM1**
 ## Parameters:
 |Parameter|Description|
@@ -1536,7 +1680,8 @@ __delete__(`cube_name: str`, `**kwargs`) → requests.models.Response
 |`cube_name`||
 ## Returns:</th><td class="field-body">response
 ## CubeService.exists
-__exists__(`cube_name: str`, `**kwargs`) → bool
+exists(`cube_name: str`, `**kwargs`) → bool
+
 **Check if a cube exists. Return boolean.**
 ## Parameters:
 |Parameter|Description|
@@ -1544,7 +1689,8 @@ __exists__(`cube_name: str`, `**kwargs`) → bool
 |`cube_name`||
 ## Returns:</th><td class="field-body">Boolean
 ## CubeService.get
-__get__(`cube_name: str`, `**kwargs`) → TM1py.Objects.Cube.Cube
+get(`cube_name: str`, `**kwargs`) → TM1py.Objects.Cube.Cube
+
 **get cube from TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -1552,29 +1698,36 @@ __get__(`cube_name: str`, `**kwargs`) → TM1py.Objects.Cube.Cube
 |`cube_name`||
 ## Returns:</th><td class="field-body">instance of TM1py.Cube
 ## CubeService.get_all
-__get_all__(`**kwargs`) → List[TM1py.Objects.Cube.Cube]
+get_all(`**kwargs`) → List[TM1py.Objects.Cube.Cube]
+
 **get all cubes from TM1 Server as TM1py.Cube instances**
 ## Returns:</th><td class="field-body">List of TM1py.Cube instances
 ## CubeService.get_all_names
-__get_all_names__(`skip_control_cubes: bool = False`, `**kwargs`) → List[str]
+get_all_names(`skip_control_cubes: bool = False`, `**kwargs`) → List[str]
+
 **Ask TM1 Server for list of all cube names**
 ## Returns:</th><td class="field-body">List of Strings
 ## CubeService.get_all_names_with_rules
-__get_all_names_with_rules__(`skip_control_cubes: bool = False`, `**kwargs`) → List[str]
+get_all_names_with_rules(`skip_control_cubes: bool = False`, `**kwargs`) → List[str]
+
 **Ask TM1 Server for list of all cube names that have rules**
 ## Returns:</th><td class="field-body">List of Strings
 ## CubeService.get_all_names_without_rules
-__get_all_names_without_rules__(`skip_control_cubes: bool = False`, `**kwargs`) → List[str]
-<dd><p>Ask TM1 Server for list of all cube names that do not have rules
+get_all_names_without_rules(`skip_control_cubes: bool = False`, `**kwargs`) → List[str]
+
+**Ask TM1 Server for list of all cube names that do not have rules**
 :skip_control_cubes: bool, True will exclude control cubes from list
-:return: List of Strings</p>
+Returns:
+List of Strings  
 
 ## CubeService.get_control_cubes
-__get_control_cubes__(`**kwargs`) → List[TM1py.Objects.Cube.Cube]
+get_control_cubes(`**kwargs`) → List[TM1py.Objects.Cube.Cube]
+
 **Get all Cubes with } prefix from TM1 Server as TM1py.Cube instances**
 ## Returns:</th><td class="field-body">List of TM1py.Cube instances
 ## CubeService.get_dimension_names
-__get_dimension_names__(`cube_name: str`, `skip_sandbox_dimension: bool = True`, `**kwargs`) → List[str]
+get_dimension_names(`cube_name: str`, `skip_sandbox_dimension: bool = True`, `**kwargs`) → List[str]
+
 **get name of the dimensions of a cube in their correct order**
 ## Parameters:
 |Parameter|Description|
@@ -1585,22 +1738,27 @@ __get_dimension_names__(`cube_name: str`, `skip_sandbox_dimension: bool = True`,
 List : [dim1, dim2, dim3, etc.]
 
 ## CubeService.get_last_data_update
-__get_last_data_update__(`cube_name: str`, `**kwargs`) → str
+get_last_data_update(`cube_name: str`, `**kwargs`) → str
+
 ## CubeService.get_measure_dimension
-__get_measure_dimension__(`cube_name: str`, `**kwargs`) → str
+get_measure_dimension(`cube_name: str`, `**kwargs`) → str
+
 ## CubeService.get_model_cubes
-__get_model_cubes__(`**kwargs`) → List[TM1py.Objects.Cube.Cube]
+get_model_cubes(`**kwargs`) → List[TM1py.Objects.Cube.Cube]
+
 **Get all Cubes without } prefix from TM1 Server as TM1py.Cube instances**
 ## Returns:</th><td class="field-body">List of TM1py.Cube instances
 ## CubeService.get_number_of_cubes
-__get_number_of_cubes__(`skip_control_cubes: bool = False`, `**kwargs`) → int
+get_number_of_cubes(`skip_control_cubes: bool = False`, `**kwargs`) → int
+
 **Ask TM1 Server for count of cubes**
 ## Returns:</th><td class="field-body">int, count
 ## CubeService.get_random_intersection
-__get_random_intersection__(`cube_name: str`, `unique_names: bool = False`) → List[str]
-<dd><p>Get a random Intersection in a cube
+get_random_intersection(`cube_name: str`, `unique_names: bool = False`) → List[str]
+
+**Get a random Intersection in a cube**
 used mostly for regression testing.
-Not optimized, in terms of performance. Function Loads ALL elements for EACH dim…</p>
+Not optimized, in terms of performance. Function Loads ALL elements for EACH dim…  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1610,7 +1768,8 @@ Not optimized, in terms of performance. Function Loads ALL elements for EACH dim
 List of elements
 
 ## CubeService.get_storage_dimension_order
-__get_storage_dimension_order__(`cube_name: str`, `**kwargs`) → List[str]
+get_storage_dimension_order(`cube_name: str`, `**kwargs`) → List[str]
+
 **Get the storage dimension order of a cube**
 ## Parameters:
 |Parameter|Description|
@@ -1618,7 +1777,8 @@ __get_storage_dimension_order__(`cube_name: str`, `**kwargs`) → List[str]
 |`cube_name`||
 ## Returns:</th><td class="field-body">List of dimension names
 ## CubeService.load
-__load__(`cube_name: str`, `**kwargs`) → requests.models.Response
+load(`cube_name: str`, `**kwargs`) → requests.models.Response
+
 **Load the cube into memory on the server**
 ## Parameters:
 |Parameter|Description|
@@ -1626,7 +1786,8 @@ __load__(`cube_name: str`, `**kwargs`) → requests.models.Response
 |`cube_name`||
 ## Returns:</th><td class="field-body">
 ## CubeService.lock
-__lock__(`cube_name: str`, `**kwargs`) → requests.models.Response
+lock(`cube_name: str`, `**kwargs`) → requests.models.Response
+
 **Locks the cube to prevent any users from modifying it**
 ## Parameters:
 |Parameter|Description|
@@ -1634,7 +1795,8 @@ __lock__(`cube_name: str`, `**kwargs`) → requests.models.Response
 |`cube_name`||
 ## Returns:</th><td class="field-body">
 ## CubeService.search_for_dimension
-__search_for_dimension__(`dimension_name: str`, `skip_control_cubes: bool = False`, `**kwargs`) → List[str]
+search_for_dimension(`dimension_name: str`, `skip_control_cubes: bool = False`, `**kwargs`) → List[str]
+
 **Ask TM1 Server for list of cube names that contain specific dimension**
 ## Parameters:
 |Parameter|Description|
@@ -1643,7 +1805,8 @@ __search_for_dimension__(`dimension_name: str`, `skip_control_cubes: bool = Fals
 |`skip_control_cubes`|bool, True will exclude control cubes from result|
 
 ## CubeService.search_for_dimension_substring
-__search_for_dimension_substring__(`substring: str`, `skip_control_cubes: bool = False`, `**kwargs`) → Dict[str, List[str]]
+search_for_dimension_substring(`substring: str`, `skip_control_cubes: bool = False`, `**kwargs`) → Dict[str, List[str]]
+
 **Ask TM1 Server for a dictinary of cube names with the dimension whose name contains the substring**
 ## Parameters:
 |Parameter|Description|
@@ -1652,7 +1815,8 @@ __search_for_dimension_substring__(`substring: str`, `skip_control_cubes: bool =
 |`skip_control_cubes`|bool, True will exclude control cubes from result|
 
 ## CubeService.search_for_rule_substring
-__search_for_rule_substring__(`substring: str`, `skip_control_cubes: bool = False`, `case_insensitive=True`, `space_insensitive=True`, `**kwargs`) → List[TM1py.Objects.Cube.Cube]
+search_for_rule_substring(`substring: str`, `skip_control_cubes: bool = False`, `case_insensitive=True`, `space_insensitive=True`, `**kwargs`) → List[TM1py.Objects.Cube.Cube]
+
 **get all cubes from TM1 Server as TM1py.Cube instances where rules for given cube contain specified substring**
 ## Parameters:
 |Parameter|Description|
@@ -1665,7 +1829,8 @@ __search_for_rule_substring__(`substring: str`, `skip_control_cubes: bool = Fals
 List of TM1py.Cube instances
 
 ## CubeService.unload
-__unload__(`cube_name: str`, `**kwargs`) → requests.models.Response
+unload(`cube_name: str`, `**kwargs`) → requests.models.Response
+
 **Unload the cube from memory**
 ## Parameters:
 |Parameter|Description|
@@ -1673,7 +1838,8 @@ __unload__(`cube_name: str`, `**kwargs`) → requests.models.Response
 |`cube_name`||
 ## Returns:</th><td class="field-body">
 ## CubeService.unlock
-__unlock__(`cube_name: str`, `**kwargs`) → requests.models.Response
+unlock(`cube_name: str`, `**kwargs`) → requests.models.Response
+
 **Unlocks the cube to allow modifications**
 ## Parameters:
 |Parameter|Description|
@@ -1681,7 +1847,8 @@ __unlock__(`cube_name: str`, `**kwargs`) → requests.models.Response
 |`cube_name`||
 ## Returns:</th><td class="field-body">
 ## CubeService.update
-__update__(`cube: TM1py.Objects.Cube.Cube`, `**kwargs`) → requests.models.Response
+update(`cube: TM1py.Objects.Cube.Cube`, `**kwargs`) → requests.models.Response
+
 **Update existing cube on TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -1689,7 +1856,8 @@ __update__(`cube: TM1py.Objects.Cube.Cube`, `**kwargs`) → requests.models.Resp
 |`cube`|instance of TM1py.Cube|
 ## Returns:</th><td class="field-body">response
 ## CubeService.update_or_create
-__update_or_create__(`cube: TM1py.Objects.Cube.Cube`, `**kwargs`) → requests.models.Response
+update_or_create(`cube: TM1py.Objects.Cube.Cube`, `**kwargs`) → requests.models.Response
+
 **update if exists else create**
 ## Parameters:
 |Parameter|Description|
@@ -1697,7 +1865,8 @@ __update_or_create__(`cube: TM1py.Objects.Cube.Cube`, `**kwargs`) → requests.m
 |`cube`||
 ## Returns:</th><td class="field-body">
 ## CubeService.update_storage_dimension_order
-__update_storage_dimension_order__(`cube_name: str, dimension_names: Iterable[str]`) → float
+update_storage_dimension_order(`cube_name: str, dimension_names: Iterable[str]`) → float
+
 **Update the storage dimension order of a cube**
 ## Parameters:
 |Parameter|Description|
@@ -1709,10 +1878,12 @@ Float: -23.076489699337078 (percent change in memory usage)
 
 
 ## DimensionService
-<em class="property">class `<code class="descclassname">TM1py.</code>__DimensionService__(`rest: TM1py.Services.RestService.RestService`)
+class TM1py.DimensionService(`rest: TM1py.Services.RestService.RestService`)
+
 **Service to handle Object Updates for TM1 Dimensions**
 ## DimensionService.create
-__create__(`dimension: TM1py.Objects.Dimension.Dimension`, `**kwargs`) → requests.models.Response
+create(`dimension: TM1py.Objects.Dimension.Dimension`, `**kwargs`) → requests.models.Response
+
 **Create a dimension**
 ## Parameters:
 |Parameter|Description|
@@ -1720,12 +1891,15 @@ __create__(`dimension: TM1py.Objects.Dimension.Dimension`, `**kwargs`) → reque
 |`dimension`|instance of TM1py.Dimension|
 ## Returns:</th><td class="field-body">response
 ## DimensionService.create_element_attributes_through_ti
-__create_element_attributes_through_ti__(`dimension: TM1py.Objects.Dimension.Dimension`, `**kwargs`)
-<dd><p>:param dimension. Instance of TM1py.Objects.Dimension class
-:return:</p>
+create_element_attributes_through_ti(`dimension: TM1py.Objects.Dimension.Dimension`, `**kwargs`)
+
+**:param dimension. Instance of TM1py.Objects.Dimension class**
+Returns:
+ 
 
 ## DimensionService.delete
-__delete__(`dimension_name: str`, `**kwargs`) → requests.models.Response
+delete(`dimension_name: str`, `**kwargs`) → requests.models.Response
+
 **Delete a dimension**
 ## Parameters:
 |Parameter|Description|
@@ -1733,9 +1907,10 @@ __delete__(`dimension_name: str`, `**kwargs`) → requests.models.Response
 |`dimension_name`|Name of the dimension|
 ## Returns:</th><td class="field-body">
 ## DimensionService.execute_mdx
-__execute_mdx__(`dimension_name: str`, `mdx: str`, `**kwargs`) → List[T]
-<dd><p>Execute MDX against Dimension. 
-Requires }ElementAttributes_ Cube of the dimension to exist !</p>
+execute_mdx(`dimension_name: str`, `mdx: str`, `**kwargs`) → List[T]
+
+**Execute MDX against Dimension. **
+Requires }ElementAttributes_ Cube of the dimension to exist !  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1745,11 +1920,13 @@ Requires }ElementAttributes_ Cube of the dimension to exist !</p>
 List of Element names
 
 ## DimensionService.exists
-__exists__(`dimension_name: str`, `**kwargs`) → bool
+exists(`dimension_name: str`, `**kwargs`) → bool
+
 **Check if dimension exists**
 ## Returns:</th><td class="field-body">
 ## DimensionService.get
-__get__(`dimension_name: str`, `**kwargs`) → TM1py.Objects.Dimension.Dimension
+get(`dimension_name: str`, `**kwargs`) → TM1py.Objects.Dimension.Dimension
+
 **Get a Dimension**
 ## Parameters:
 |Parameter|Description|
@@ -1757,15 +1934,18 @@ __get__(`dimension_name: str`, `**kwargs`) → TM1py.Objects.Dimension.Dimension
 |`dimension_name`||
 ## Returns:</th><td class="field-body">
 ## DimensionService.get_all_names
-__get_all_names__(`skip_control_dims: bool = False`, `**kwargs`) → List[str]
+get_all_names(`skip_control_dims: bool = False`, `**kwargs`) → List[str]
+
 **Ask TM1 Server for list of all dimension names**
 ## Returns:</th><td class="field-body">List of Strings
 ## DimensionService.get_number_of_dimensions
-__get_number_of_dimensions__(`skip_control_dims: bool = False`, `**kwargs`) → int
+get_number_of_dimensions(`skip_control_dims: bool = False`, `**kwargs`) → int
+
 **Ask TM1 Server for number of dimensions**
 ## Returns:</th><td class="field-body">Number of dimensions
 ## DimensionService.update
-__update__(`dimension: TM1py.Objects.Dimension.Dimension`, `**kwargs`)
+update(`dimension: TM1py.Objects.Dimension.Dimension`, `**kwargs`)
+
 **Update an existing dimension**
 ## Parameters:
 |Parameter|Description|
@@ -1773,7 +1953,8 @@ __update__(`dimension: TM1py.Objects.Dimension.Dimension`, `**kwargs`)
 |`dimension`|instance of TM1py.Dimension|
 ## Returns:</th><td class="field-body">None
 ## DimensionService.update_or_create
-__update_or_create__(`dimension: TM1py.Objects.Dimension.Dimension`, `**kwargs`)
+update_or_create(`dimension: TM1py.Objects.Dimension.Dimension`, `**kwargs`)
+
 **update if exists else create**
 ## Parameters:
 |Parameter|Description|
@@ -1782,10 +1963,12 @@ __update_or_create__(`dimension: TM1py.Objects.Dimension.Dimension`, `**kwargs`)
 ## Returns:</th><td class="field-body">
 
 ## ElementService
-<em class="property">class `<code class="descclassname">TM1py.</code>__ElementService__(`rest: TM1py.Services.RestService.RestService`)
+class TM1py.ElementService(`rest: TM1py.Services.RestService.RestService`)
+
 **Service to handle Object Updates for TM1 Dimension (resp. Hierarchy) Elements**
 ## ElementService.add_edges
-__add_edges__(`dimension_name: str, hierarchy_name: str = None, edges: Dict[Tuple[str, str], int] = None, **kwargs`) → requests.models.Response
+add_edges(`dimension_name: str, hierarchy_name: str = None, edges: Dict[Tuple[str, str], int] = None, **kwargs`) → requests.models.Response
+
 **Add Edges to hierarchy. Fails if one edge already exists.**
 ## Parameters:
 |Parameter|Description|
@@ -1797,7 +1980,8 @@ __add_edges__(`dimension_name: str, hierarchy_name: str = None, edges: Dict[Tupl
 
 
 ## ElementService.add_element_attributes
-__add_element_attributes__(`dimension_name: str, hierarchy_name: str, element_attributes: List[TM1py.Objects.ElementAttribute.ElementAttribute], **kwargs`)
+add_element_attributes(`dimension_name: str, hierarchy_name: str, element_attributes: List[TM1py.Objects.ElementAttribute.ElementAttribute], **kwargs`)
+
 **Add element attributes to hierarchy. Fails if one element attribute already exists.**
 ## Parameters:
 |Parameter|Description|
@@ -1809,7 +1993,8 @@ __add_element_attributes__(`dimension_name: str, hierarchy_name: str, element_at
 
 
 ## ElementService.add_elements
-__add_elements__(`dimension_name: str, hierarchy_name: str, elements: List[TM1py.Objects.Element.Element], **kwargs`)
+add_elements(`dimension_name: str, hierarchy_name: str, elements: List[TM1py.Objects.Element.Element], **kwargs`)
+
 **Add elements to hierarchy. Fails if one element already exists.**
 ## Parameters:
 |Parameter|Description|
@@ -1821,11 +2006,14 @@ __add_elements__(`dimension_name: str, hierarchy_name: str, elements: List[TM1py
 
 
 ## ElementService.attribute_cube_exists
-__attribute_cube_exists__(`dimension_name: str`, `**kwargs`) → bool
+attribute_cube_exists(`dimension_name: str`, `**kwargs`) → bool
+
 ## ElementService.create
-__create__(`dimension_name: str`, `hierarchy_name: str`, `element: TM1py.Objects.Element.Element`, `**kwargs`) → requests.models.Response
+create(`dimension_name: str`, `hierarchy_name: str`, `element: TM1py.Objects.Element.Element`, `**kwargs`) → requests.models.Response
+
 ## ElementService.create_element_attribute
-__create_element_attribute__(`dimension_name: str`, `hierarchy_name: str`, `element_attribute: TM1py.Objects.ElementAttribute.ElementAttribute`, `**kwargs`) → requests.models.Response
+create_element_attribute(`dimension_name: str`, `hierarchy_name: str`, `element_attribute: TM1py.Objects.ElementAttribute.ElementAttribute`, `**kwargs`) → requests.models.Response
+
 **like AttrInsert**
 ## Parameters:
 |Parameter|Description|
@@ -1837,9 +2025,11 @@ __create_element_attribute__(`dimension_name: str`, `hierarchy_name: str`, `elem
 
 
 ## ElementService.delete
-__delete__(`dimension_name: str`, `hierarchy_name: str`, `element_name: str`, `**kwargs`) → requests.models.Response
+delete(`dimension_name: str`, `hierarchy_name: str`, `element_name: str`, `**kwargs`) → requests.models.Response
+
 ## ElementService.delete_element_attribute
-__delete_element_attribute__(`dimension_name: str`, `hierarchy_name: str`, `element_attribute: str`, `**kwargs`) → requests.models.Response
+delete_element_attribute(`dimension_name: str`, `hierarchy_name: str`, `element_attribute: str`, `**kwargs`) → requests.models.Response
+
 **like AttrDelete**
 ## Parameters:
 |Parameter|Description|
@@ -1851,32 +2041,35 @@ __delete_element_attribute__(`dimension_name: str`, `hierarchy_name: str`, `elem
 
 
 ## ElementService.element_is_ancestor
-__element_is_ancestor__(`dimension_name: str`, `hierarchy_name: str`, `ancestor_name: str`, `element_name: str`, `method: str = None`) → bool
+element_is_ancestor(`dimension_name: str`, `hierarchy_name: str`, `ancestor_name: str`, `element_name: str`, `method: str = None`) → bool
+
 **Element is Ancestor**
 <p>:Note, unlike the related function in TM1 (<cite>ELISANC</cite> or <cite>ElementIsAncestor</cite>), this function will return False
-if an invalid element is passed; but will raise an exception if an invalid dimension, or hierarchy is passed</p>
+if an invalid element is passed; but will raise an exception if an invalid dimension, or hierarchy is passed  
 <p>For <cite>method</cite> you can pass 3 three values
 value <cite>TI</cite> performs best, but requires admin permissions
 Value ‘TM1DrillDownMember’ performs well when element is a leaf.
-Value ‘Descendants’ performs well when <cite>ancestor_name</cite> and <cite>element_name</cite> are Consolidations.</p>
+Value ‘Descendants’ performs well when <cite>ancestor_name</cite> and <cite>element_name</cite> are Consolidations.  
 <p>If no value is passed, function defaults to ‘TI’ for user with admin permissions
-and ‘TM1DrillDownMember’ for users without admin permissions</p>
+and ‘TM1DrillDownMember’ for users without admin permissions  
 
 ## ElementService.element_is_parent
-__element_is_parent__(`dimension_name: str`, `hierarchy_name: str`, `parent_name: str`, `element_name: str`) → bool
-<dd><p>Element is Parent
+element_is_parent(`dimension_name: str`, `hierarchy_name: str`, `parent_name: str`, `element_name: str`) → bool
+
+**Element is Parent**
 :Note, unlike the related function in TM1 (ELISPAR or ElementIsParent), this function will return False
 :if an invalid element is passed;
-:but will raise an exception if an invalid dimension, or hierarchy is passed</p>
+:but will raise an exception if an invalid dimension, or hierarchy is passed  
 
 ## ElementService.execute_set_mdx
-__execute_set_mdx__(`mdx: str`, `top_records: Optional[int] = None`, `member_properties: Optional[Iterable[str]] = ('Name'`, `'Weight')`, `parent_properties: Optional[Iterable[str]] = ('Name'`, `'UniqueName')`, `element_properties: Optional[Iterable[str]] = ('Type'`, `'Level')`, `**kwargs`) → List[T]
-<dd><p>:method to execute an MDX statement against a dimension
+execute_set_mdx(`mdx: str`, `top_records: Optional[int] = None`, `member_properties: Optional[Iterable[str]] = ('Name'`, `'Weight')`, `parent_properties: Optional[Iterable[str]] = ('Name'`, `'UniqueName')`, `element_properties: Optional[Iterable[str]] = ('Type'`, `'Level')`, `**kwargs`) → List[T]
+
+**:method to execute an MDX statement against a dimension**
 :param mdx: valid dimension mdx statement
 :param top_records: number of records to return, default: all elements no limit
 :param member_properties: list of member properties (e.g., Name, UniqueName, Type, Weight, Attributes/Color)
 to return, will always return the Name property
-:param parent_properties: list of parent properties (e.g., Name, UniqueName, Type, Weight, Attributes/Color)</p>
+:param parent_properties: list of parent properties (e.g., Name, UniqueName, Type, Weight, Attributes/Color)  
 <blockquote>
 <div>to return, can be None or empty</blockquote>
 ## Parameters:
@@ -1884,14 +2077,18 @@ to return, will always return the Name property
 |---|---|
 |`element_properties`|list of element properties (e.g., Name, UniqueName, Type, Level, Index,|
 <p>Attributes/Color) to return, can be empty
-:return: dictionary of members, unique names, weights, types, and parents</p>
+Returns:
+dictionary of members, unique names, weights, types, and parents  
 
 ## ElementService.exists
-__exists__(`dimension_name: str`, `hierarchy_name: str`, `element_name: str`, `**kwargs`) → bool
+exists(`dimension_name: str`, `hierarchy_name: str`, `element_name: str`, `**kwargs`) → bool
+
 ## ElementService.get
-__get__(`dimension_name: str`, `hierarchy_name: str`, `element_name: str`, `**kwargs`) → TM1py.Objects.Element.Element
+get(`dimension_name: str`, `hierarchy_name: str`, `element_name: str`, `**kwargs`) → TM1py.Objects.Element.Element
+
 ## ElementService.get_alias_element_attributes
-__get_alias_element_attributes__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+get_alias_element_attributes(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+
 <dd>## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1901,7 +2098,8 @@ __get_alias_element_attributes__(`dimension_name: str`, `hierarchy_name: str`, `
 
 
 ## ElementService.get_all_element_identifiers
-__get_all_element_identifiers__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet
+get_all_element_identifiers(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet
+
 **Get all element names and alias values in a hierarchy**
 ## Parameters:
 |Parameter|Description|
@@ -1912,7 +2110,8 @@ __get_all_element_identifiers__(`dimension_name: str`, `hierarchy_name: str`, `*
 
 
 ## ElementService.get_all_leaf_element_identifiers
-__get_all_leaf_element_identifiers__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet
+get_all_leaf_element_identifiers(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet
+
 **Get all element names and alias values for leaf elements in a hierarchy**
 ## Parameters:
 |Parameter|Description|
@@ -1923,7 +2122,8 @@ __get_all_leaf_element_identifiers__(`dimension_name: str`, `hierarchy_name: str
 
 
 ## ElementService.get_attribute_of_elements
-__get_attribute_of_elements__(`dimension_name: str`, `hierarchy_name: str`, `attribute: str`, `elements: Union[str`, `List[str]] = None`, `exclude_empty_cells: bool = True`, `element_unique_names: bool = False`) → dict
+get_attribute_of_elements(`dimension_name: str`, `hierarchy_name: str`, `attribute: str`, `elements: Union[str`, `List[str]] = None`, `exclude_empty_cells: bool = True`, `element_unique_names: bool = False`) → dict
+
 <dd><blockquote>
 <div>Get element name and attribute value for a set of elements in a hierarchy</blockquote>
 ## Parameters:
@@ -1939,13 +2139,17 @@ __get_attribute_of_elements__(`dimension_name: str`, `hierarchy_name: str`, `att
 Dict {‘01’:’Jan’, ‘02’:’Feb’}
 
 ## ElementService.get_consolidated_element_names
-__get_consolidated_element_names__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+get_consolidated_element_names(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+
 ## ElementService.get_consolidated_elements
-__get_consolidated_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[TM1py.Objects.Element.Element]
+get_consolidated_elements(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[TM1py.Objects.Element.Element]
+
 ## ElementService.get_edges
-__get_edges__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → Dict[Tuple[str, str], int]
+get_edges(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → Dict[Tuple[str, str], int]
+
 ## ElementService.get_element_attribute_names
-__get_element_attribute_names__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+get_element_attribute_names(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+
 **Get element attributes from hierarchy**
 ## Parameters:
 |Parameter|Description|
@@ -1956,7 +2160,8 @@ __get_element_attribute_names__(`dimension_name: str`, `hierarchy_name: str`, `*
 
 
 ## ElementService.get_element_attributes
-__get_element_attributes__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[TM1py.Objects.ElementAttribute.ElementAttribute]
+get_element_attributes(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[TM1py.Objects.ElementAttribute.ElementAttribute]
+
 **Get element attributes from hierarchy**
 ## Parameters:
 |Parameter|Description|
@@ -1967,7 +2172,8 @@ __get_element_attributes__(`dimension_name: str`, `hierarchy_name: str`, `**kwar
 
 
 ## ElementService.get_element_identifiers
-__get_element_identifiers__(`dimension_name: str, hierarchy_name: str, elements: Union[str, List[str]], **kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet
+get_element_identifiers(`dimension_name: str, hierarchy_name: str, elements: Union[str, List[str]], **kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet
+
 **Get all element names and alias values for a set of elements in a hierarchy**
 ## Parameters:
 |Parameter|Description|
@@ -1979,7 +2185,8 @@ __get_element_identifiers__(`dimension_name: str, hierarchy_name: str, elements:
 
 
 ## ElementService.get_element_names
-__get_element_names__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+get_element_names(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+
 **Get all element names**
 ## Parameters:
 |Parameter|Description|
@@ -1990,15 +2197,20 @@ __get_element_names__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) 
 Generator of element-names
 
 ## ElementService.get_element_principal_name
-__get_element_principal_name__(`dimension_name: str`, `hierarchy_name: str`, `element_name: str`, `**kwargs`) → str
+get_element_principal_name(`dimension_name: str`, `hierarchy_name: str`, `element_name: str`, `**kwargs`) → str
+
 ## ElementService.get_element_types
-__get_element_types__(`dimension_name: str`, `hierarchy_name: str`, `skip_consolidations: bool = False`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveDict
+get_element_types(`dimension_name: str`, `hierarchy_name: str`, `skip_consolidations: bool = False`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveDict
+
 ## ElementService.get_element_types_from_all_hierarchies
-__get_element_types_from_all_hierarchies__(`dimension_name: str`, `skip_consolidations: bool = False`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveDict
+get_element_types_from_all_hierarchies(`dimension_name: str`, `skip_consolidations: bool = False`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveDict
+
 ## ElementService.get_elements
-__get_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[TM1py.Objects.Element.Element]
+get_elements(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[TM1py.Objects.Element.Element]
+
 ## ElementService.get_elements_by_level
-__get_elements_by_level__(`dimension_name: str`, `hierarchy_name: str`, `level: int`, `**kwargs`) → List[str]
+get_elements_by_level(`dimension_name: str`, `hierarchy_name: str`, `level: int`, `**kwargs`) → List[str]
+
 **Get all element names by level in a hierarchy**
 ## Parameters:
 |Parameter|Description|
@@ -2010,7 +2222,8 @@ __get_elements_by_level__(`dimension_name: str`, `hierarchy_name: str`, `level: 
 List of element names
 
 ## ElementService.get_elements_filtered_by_attribute
-__get_elements_filtered_by_attribute__(`dimension_name: str, hierarchy_name: str, attribute_name: str, attribute_value: Union[str, float], **kwargs`) → List[str]
+get_elements_filtered_by_attribute(`dimension_name: str, hierarchy_name: str, attribute_name: str, attribute_value: Union[str, float], **kwargs`) → List[str]
+
 **Get all elements from a hierarchy with given attribute value**
 ## Parameters:
 |Parameter|Description|
@@ -2023,7 +2236,8 @@ __get_elements_filtered_by_attribute__(`dimension_name: str, hierarchy_name: str
 List of element names
 
 ## ElementService.get_elements_filtered_by_wildcard
-__get_elements_filtered_by_wildcard__(`dimension_name: str`, `hierarchy_name: str`, `wildcard: str`, `level: int = None`, `**kwargs`) → List[str]
+get_elements_filtered_by_wildcard(`dimension_name: str`, `hierarchy_name: str`, `wildcard: str`, `level: int = None`, `**kwargs`) → List[str]
+
 **Get all element names filtered by wildcard (CaseAndSpaceInsensitive) and level in a hierarchy**
 ## Parameters:
 |Parameter|Description|
@@ -2036,11 +2250,14 @@ __get_elements_filtered_by_wildcard__(`dimension_name: str`, `hierarchy_name: st
 List of element names
 
 ## ElementService.get_leaf_element_names
-__get_leaf_element_names__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+get_leaf_element_names(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+
 ## ElementService.get_leaf_elements
-__get_leaf_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[TM1py.Objects.Element.Element]
+get_leaf_elements(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[TM1py.Objects.Element.Element]
+
 ## ElementService.get_leaves_under_consolidation
-__get_leaves_under_consolidation__(`dimension_name: str`, `hierarchy_name: str`, `consolidation: str`, `max_depth: int = None`, `**kwargs`) → List[str]
+get_leaves_under_consolidation(`dimension_name: str`, `hierarchy_name: str`, `consolidation: str`, `max_depth: int = None`, `**kwargs`) → List[str]
+
 **Get all leaves under a consolidated element**
 ## Parameters:
 |Parameter|Description|
@@ -2053,11 +2270,14 @@ __get_leaves_under_consolidation__(`dimension_name: str`, `hierarchy_name: str`,
 
 
 ## ElementService.get_level_names
-__get_level_names__(`dimension_name: str`, `hierarchy_name: str`, `descending: bool = True`, `**kwargs`) → List[str]
+get_level_names(`dimension_name: str`, `hierarchy_name: str`, `descending: bool = True`, `**kwargs`) → List[str]
+
 ## ElementService.get_levels_count
-__get_levels_count__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → int
+get_levels_count(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → int
+
 ## ElementService.get_members_under_consolidation
-__get_members_under_consolidation__(`dimension_name: str`, `hierarchy_name: str`, `consolidation: str`, `max_depth: int = None`, `leaves_only: bool = False`, `**kwargs`) → List[str]
+get_members_under_consolidation(`dimension_name: str`, `hierarchy_name: str`, `consolidation: str`, `max_depth: int = None`, `leaves_only: bool = False`, `**kwargs`) → List[str]
+
 **Get all members under a consolidated element**
 ## Parameters:
 |Parameter|Description|
@@ -2071,33 +2291,47 @@ __get_members_under_consolidation__(`dimension_name: str`, `hierarchy_name: str`
 
 
 ## ElementService.get_number_of_consolidated_elements
-__get_number_of_consolidated_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → int
+get_number_of_consolidated_elements(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → int
+
 ## ElementService.get_number_of_elements
-__get_number_of_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → int
+get_number_of_elements(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → int
+
 ## ElementService.get_number_of_leaf_elements
-__get_number_of_leaf_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → int
+get_number_of_leaf_elements(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → int
+
 ## ElementService.get_number_of_numeric_elements
-__get_number_of_numeric_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → int
+get_number_of_numeric_elements(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → int
+
 ## ElementService.get_number_of_string_elements
-__get_number_of_string_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → int
+get_number_of_string_elements(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → int
+
 ## ElementService.get_numeric_element_names
-__get_numeric_element_names__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+get_numeric_element_names(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+
 ## ElementService.get_numeric_elements
-__get_numeric_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[TM1py.Objects.Element.Element]
+get_numeric_elements(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[TM1py.Objects.Element.Element]
+
 ## ElementService.get_parents
-__get_parents__(`dimension_name: str`, `hierarchy_name: str`, `element_name: str`, `**kwargs`) → List[str]
+get_parents(`dimension_name: str`, `hierarchy_name: str`, `element_name: str`, `**kwargs`) → List[str]
+
 ## ElementService.get_parents_of_all_elements
-__get_parents_of_all_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → Dict[str, List[str]]
+get_parents_of_all_elements(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → Dict[str, List[str]]
+
 ## ElementService.get_process_service
-__get_process_service__()
+get_process_service()
+
 ## ElementService.get_string_element_names
-__get_string_element_names__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+get_string_element_names(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+
 ## ElementService.get_string_elements
-__get_string_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[TM1py.Objects.Element.Element]
+get_string_elements(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[TM1py.Objects.Element.Element]
+
 ## ElementService.hierarchy_exists
-__hierarchy_exists__(`dimension_name`, `hierarchy_name`)
+hierarchy_exists(`dimension_name`, `hierarchy_name`)
+
 ## ElementService.remove_edge
-__remove_edge__(`dimension_name: str`, `hierarchy_name: str`, `parent: str`, `component: str`, `**kwargs`) → requests.models.Response
+remove_edge(`dimension_name: str`, `hierarchy_name: str`, `parent: str`, `component: str`, `**kwargs`) → requests.models.Response
+
 **Remove one edge from hierarchy. Fails if parent or child element doesn’t exist.**
 ## Parameters:
 |Parameter|Description|
@@ -2110,26 +2344,31 @@ __remove_edge__(`dimension_name: str`, `hierarchy_name: str`, `parent: str`, `co
 
 
 ## ElementService.update
-__update__(`dimension_name: str`, `hierarchy_name: str`, `element: TM1py.Objects.Element.Element`, `**kwargs`) → requests.models.Response
+update(`dimension_name: str`, `hierarchy_name: str`, `element: TM1py.Objects.Element.Element`, `**kwargs`) → requests.models.Response
+
 
 ## GitService
-<em class="property">class `<code class="descclassname">TM1py.</code>__GitService__(`rest: TM1py.Services.RestService.RestService`)
+class TM1py.GitService(`rest: TM1py.Services.RestService.RestService`)
+
 **Service to interact with GIT**
-<dl class="attribute">
 ## GitService.COMMON_PARAMETERS
-__COMMON_PARAMETERS__<em class="property"> = {'author': 'Author', 'branch': 'Branch', 'config': 'Config', 'email': 'Email', 'force': 'Force', 'message': 'Message', 'new_branch': 'NewBranch', 'passphrase': 'Passphrase', 'password': 'Password', 'private_key': 'PrivateKey', 'public_key': 'PublicKey', 'username': 'Username'}`
+COMMON_PARAMETERS = {'author': 'Author', 'branch': 'Branch', 'config': 'Config', 'email': 'Email', 'force': 'Force', 'message': 'Message', 'new_branch': 'NewBranch', 'passphrase': 'Passphrase', 'password': 'Password', 'private_key': 'PrivateKey', 'public_key': 'PublicKey', 'username': 'Username'}`
+
 ## GitService.git_execute_plan
-__git_execute_plan__(`plan_id: str`, `**kwargs`) → requests.models.Response
-<dd><p>Executes a plan based on the planid
-:param plan_id: GitPlan id</p>
+git_execute_plan(`plan_id: str`, `**kwargs`) → requests.models.Response
+
+**Executes a plan based on the planid**
+:param plan_id: GitPlan id  
 
 ## GitService.git_get_plans
-__git_get_plans__(`**kwargs`) → List[TM1py.Objects.GitPlan.GitPlan]
+git_get_plans(`**kwargs`) → List[TM1py.Objects.GitPlan.GitPlan]
+
 **Gets a list of currently available GIT plans**
 
 ## GitService.git_init
-__git_init__(`git_url: str`, `deployment: str`, `username: str = None`, `password: str = None`, `public_key: str = None`, `private_key: str = None`, `passphrase: str = None`, `force: bool = None`, `config: dict = None`, `**kwargs`) → TM1py.Objects.Git.Git
-<dd><p>Initialize GIT service, returns Git object
+git_init(`git_url: str`, `deployment: str`, `username: str = None`, `password: str = None`, `public_key: str = None`, `private_key: str = None`, `passphrase: str = None`, `force: bool = None`, `config: dict = None`, `**kwargs`) → TM1py.Objects.Git.Git
+
+**Initialize GIT service, returns Git object**
 :param git_url: file or http(s) path to GIT repository
 :param deployment: name of selected deployment group
 :param username: GIT username
@@ -2138,11 +2377,12 @@ __git_init__(`git_url: str`, `deployment: str`, `username: str = None`, `passwor
 :param private_key: SSH private key, available from PAA V2.0.9.4
 :param passphrase: Passphrase for decrypting private key, if set
 :param force: reset git context on True
-:param config: Dictionary containing git configuration parameters</p>
+:param config: Dictionary containing git configuration parameters  
 
 ## GitService.git_pull
-__git_pull__(`branch: str`, `force: bool = None`, `execute: bool = None`, `username: str = None`, `password: str = None`, `public_key: str = None`, `private_key: str = None`, `passphrase: str = None`, `**kwargs`) → requests.models.Response
-<dd><p>Creates a gitpull plan, returns response
+git_pull(`branch: str`, `force: bool = None`, `execute: bool = None`, `username: str = None`, `password: str = None`, `public_key: str = None`, `private_key: str = None`, `passphrase: str = None`, `**kwargs`) → requests.models.Response
+
+**Creates a gitpull plan, returns response**
 :param branch: The name of source branch
 :param force: A flag passed in for evaluating preconditions
 :param execute: Executes the plan right away if True
@@ -2150,11 +2390,12 @@ __git_pull__(`branch: str`, `force: bool = None`, `execute: bool = None`, `usern
 :param password: GIT password
 :param public_key: SSH public key, available from PAA V2.0.9.4
 :param private_key: SSH private key, available from PAA V2.0.9.4
-:param passphrase: Passphrase for decrypting private key, if set</p>
+:param passphrase: Passphrase for decrypting private key, if set  
 
 ## GitService.git_push
-__git_push__(`message: str`, `author: str`, `email: str`, `branch: str = None`, `new_branch: str = None`, `force: bool = False`, `username: str = None`, `password: str = None`, `public_key: str = None`, `private_key: str = None`, `passphrase: str = None`, `execute: bool = None`, `**kwargs`) → requests.models.Response
-<dd><p>Creates a gitpush plan, returns response
+git_push(`message: str`, `author: str`, `email: str`, `branch: str = None`, `new_branch: str = None`, `force: bool = False`, `username: str = None`, `password: str = None`, `public_key: str = None`, `private_key: str = None`, `passphrase: str = None`, `execute: bool = None`, `**kwargs`) → requests.models.Response
+
+**Creates a gitpush plan, returns response**
 :param message: Commit message
 :param author: Name of commit author
 :param email: Email of commit author
@@ -2168,19 +2409,21 @@ pushes to the branch specified in “Branch”
 :param public_key: SSH public key, available from PAA V2.0.9.4
 :param private_key: SSH private key, available from PAA V2.0.9.4
 :param passphrase: Passphrase for decrypting private key, if set
-:param execute: Executes the plan right away if True</p>
+:param execute: Executes the plan right away if True  
 
 ## GitService.git_status
-__git_status__(`username: str = None`, `password: str = None`, `public_key: str = None`, `private_key: str = None`, `passphrase: str = None`, `**kwargs`) → TM1py.Objects.Git.Git
-<dd><p>Get GIT status, returns Git object
+git_status(`username: str = None`, `password: str = None`, `public_key: str = None`, `private_key: str = None`, `passphrase: str = None`, `**kwargs`) → TM1py.Objects.Git.Git
+
+**Get GIT status, returns Git object**
 :param username: GIT username
 :param password: GIT password
 :param public_key: SSH public key, available from PAA V2.0.9.4
 :param private_key: SSH private key, available from PAA V2.0.9.4
-:param passphrase: Passphrase for decrypting private key, if set</p>
+:param passphrase: Passphrase for decrypting private key, if set  
 
 ## GitService.git_uninit
-__git_uninit__(`force: bool = False`, `**kwargs`)
+git_uninit(`force: bool = False`, `**kwargs`)
+
 **Unitialize GIT service**
 ## Parameters:
 |Parameter|Description|
@@ -2188,22 +2431,27 @@ __git_uninit__(`force: bool = False`, `**kwargs`)
 |`force`|clean up git context when True|
 
 ## GitService.tm1project_delete
-__tm1project_delete__()
+tm1project_delete()
+
 ## GitService.tm1project_get
-__tm1project_get__() → TM1py.Objects.GitProject.TM1Project
+tm1project_get() → TM1py.Objects.GitProject.TM1Project
+
 **_summary_**
 
 ## GitService.tm1project_put
-__tm1project_put__(`tm1_project: TM1py.Objects.GitProject.TM1Project`) → requests.models.Response
+tm1project_put(`tm1_project: TM1py.Objects.GitProject.TM1Project`) → requests.models.Response
+
 
 ## HierarchyService
-<em class="property">class `<code class="descclassname">TM1py.</code>__HierarchyService__(`rest: TM1py.Services.RestService.RestService`)
+class TM1py.HierarchyService(`rest: TM1py.Services.RestService.RestService`)
+
 **Service to handle Object Updates for TM1 Hierarchies**
-<dl class="attribute">
 ## HierarchyService.EDGES_WORKAROUND_VERSIONS
-__EDGES_WORKAROUND_VERSIONS__<em class="property"> = ('11.0.002', '11.0.003', '11.1.000')`
+EDGES_WORKAROUND_VERSIONS = ('11.0.002', '11.0.003', '11.1.000')`
+
 ## HierarchyService.add_edges
-__add_edges__(`dimension_name: str, hierarchy_name: str = None, edges: Dict[Tuple[str, str], int] = None, **kwargs`) → requests.models.Response
+add_edges(`dimension_name: str, hierarchy_name: str = None, edges: Dict[Tuple[str, str], int] = None, **kwargs`) → requests.models.Response
+
 **Add Edges to hierarchy. Fails if one edge already exists.**
 ## Parameters:
 |Parameter|Description|
@@ -2215,7 +2463,8 @@ __add_edges__(`dimension_name: str, hierarchy_name: str = None, edges: Dict[Tupl
 
 
 ## HierarchyService.add_element_attributes
-__add_element_attributes__(`dimension_name: str, hierarchy_name: str, element_attributes: List[TM1py.Objects.ElementAttribute.ElementAttribute], **kwargs`)
+add_element_attributes(`dimension_name: str, hierarchy_name: str, element_attributes: List[TM1py.Objects.ElementAttribute.ElementAttribute], **kwargs`)
+
 **Add element attributes to hierarchy. Fails if one element attribute already exists.**
 ## Parameters:
 |Parameter|Description|
@@ -2227,7 +2476,8 @@ __add_element_attributes__(`dimension_name: str, hierarchy_name: str, element_at
 
 
 ## HierarchyService.add_elements
-__add_elements__(`dimension_name: str, hierarchy_name: str, elements: List[TM1py.Objects.Element.Element], **kwargs`)
+add_elements(`dimension_name: str, hierarchy_name: str, elements: List[TM1py.Objects.Element.Element], **kwargs`)
+
 **Add elements to hierarchy. Fails if one element already exists.**
 ## Parameters:
 |Parameter|Description|
@@ -2239,7 +2489,8 @@ __add_elements__(`dimension_name: str, hierarchy_name: str, elements: List[TM1py
 
 
 ## HierarchyService.create
-__create__(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`)
+create(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`)
+
 **Create a hierarchy in an existing dimension**
 ## Parameters:
 |Parameter|Description|
@@ -2247,9 +2498,11 @@ __create__(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`)
 |`hierarchy`||
 ## Returns:</th><td class="field-body">
 ## HierarchyService.delete
-__delete__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → requests.models.Response
+delete(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → requests.models.Response
+
 ## HierarchyService.exists
-__exists__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → bool
+exists(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → bool
+
 <dd>## Parameters:
 |Parameter|Description|
 |---|---|
@@ -2259,7 +2512,8 @@ __exists__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → bool
 
 
 ## HierarchyService.get
-__get__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → TM1py.Objects.Hierarchy.Hierarchy
+get(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → TM1py.Objects.Hierarchy.Hierarchy
+
 **get hierarchy**
 ## Parameters:
 |Parameter|Description|
@@ -2270,7 +2524,8 @@ __get__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → TM1py.Obje
 
 
 ## HierarchyService.get_all_names
-__get_all_names__(`dimension_name: str`, `**kwargs`) → List[str]
+get_all_names(`dimension_name: str`, `**kwargs`) → List[str]
+
 **get all names of existing Hierarchies in a dimension**
 ## Parameters:
 |Parameter|Description|
@@ -2278,9 +2533,10 @@ __get_all_names__(`dimension_name: str`, `**kwargs`) → List[str]
 |`dimension_name`||
 ## Returns:</th><td class="field-body">
 ## HierarchyService.get_default_member
-__get_default_member__(`dimension_name: str`, `hierarchy_name: str = None`, `**kwargs`) → Optional[str]
-<dd><p>Get the defined default_member for a Hierarchy.
-Will return the element with index 1, if default member is not specified explicitly in }HierarchyProperty Cube</p>
+get_default_member(`dimension_name: str`, `hierarchy_name: str = None`, `**kwargs`) → Optional[str]
+
+**Get the defined default_member for a Hierarchy.**
+Will return the element with index 1, if default member is not specified explicitly in }HierarchyProperty Cube  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -2290,9 +2546,11 @@ Will return the element with index 1, if default member is not specified explici
 String, name of Member
 
 ## HierarchyService.get_hierarchy_summary
-__get_hierarchy_summary__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → Dict[str, int]
+get_hierarchy_summary(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → Dict[str, int]
+
 ## HierarchyService.is_balanced
-__is_balanced__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`)
+is_balanced(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`)
+
 **Check if hierarchy is balanced**
 ## Parameters:
 |Parameter|Description|
@@ -2303,9 +2561,11 @@ __is_balanced__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`)
 
 
 ## HierarchyService.remove_all_edges
-__remove_all_edges__(`dimension_name: str`, `hierarchy_name: str = None`, `**kwargs`) → requests.models.Response
+remove_all_edges(`dimension_name: str`, `hierarchy_name: str = None`, `**kwargs`) → requests.models.Response
+
 ## HierarchyService.remove_edges_under_consolidation
-__remove_edges_under_consolidation__(`dimension_name: str`, `hierarchy_name: str`, `consolidation_element: str`, `**kwargs`) → List[requests.models.Response]
+remove_edges_under_consolidation(`dimension_name: str`, `hierarchy_name: str`, `consolidation_element: str`, `**kwargs`) → List[requests.models.Response]
+
 <dd>## Parameters:
 |Parameter|Description|
 |---|---|
@@ -2316,21 +2576,23 @@ __remove_edges_under_consolidation__(`dimension_name: str`, `hierarchy_name: str
 response
 
 ## HierarchyService.update
-__update__(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`) → List[requests.models.Response]
-<dd><p>update a hierarchy. It’s a two step process: 
+update(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`) → List[requests.models.Response]
+
+**update a hierarchy. It’s a two step process: **
 1. Update Hierarchy
-2. Update Element-Attributes</p>
+2. Update Element-Attributes  
 <p>Function caters for Bug with Edge Creation:
-<a class="reference external" href="https://www.ibm.com/developerworks/community/forums/html/topic?id=75f2b99e-6961-4c71-9364-1d5e1e083eff">https://www.ibm.com/developerworks/community/forums/html/topic?id=75f2b99e-6961-4c71-9364-1d5e1e083eff</a></p>
+<a class="reference external" href="https://www.ibm.com/developerworks/community/forums/html/topic?id=75f2b99e-6961-4c71-9364-1d5e1e083eff">https://www.ibm.com/developerworks/community/forums/html/topic?id=75f2b99e-6961-4c71-9364-1d5e1e083eff</a>  
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`hierarchy`|instance of TM1py.Hierarchy|
 ## Returns:</th><td class="field-body">list of responses
 ## HierarchyService.update_default_member
-__update_default_member__(`dimension_name: str`, `hierarchy_name: str = None`, `member_name: str = ''`, `**kwargs`) → requests.models.Response
-<dd><p>Update the default member of a hierarchy.
-Currently implemented through TI, since TM1 API does not supports default member updates yet.</p>
+update_default_member(`dimension_name: str`, `hierarchy_name: str = None`, `member_name: str = ''`, `**kwargs`) → requests.models.Response
+
+**Update the default member of a hierarchy.**
+Currently implemented through TI, since TM1 API does not supports default member updates yet.  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -2341,7 +2603,8 @@ Currently implemented through TI, since TM1 API does not supports default member
 
 
 ## HierarchyService.update_element_attributes
-__update_element_attributes__(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`)
+update_element_attributes(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`)
+
 **Update the elementattributes of a hierarchy**
 ## Parameters:
 |Parameter|Description|
@@ -2349,7 +2612,8 @@ __update_element_attributes__(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `*
 |`hierarchy`|Instance of TM1py.Hierarchy|
 ## Returns:</th><td class="field-body">
 ## HierarchyService.update_or_create
-__update_or_create__(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`)
+update_or_create(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`)
+
 **update if exists else create**
 ## Parameters:
 |Parameter|Description|
@@ -2358,12 +2622,15 @@ __update_or_create__(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`)
 ## Returns:</th><td class="field-body">
 
 ## MonitoringService
-<em class="property">class `<code class="descclassname">TM1py.</code>__MonitoringService__(`rest: TM1py.Services.RestService.RestService`)
+class TM1py.MonitoringService(`rest: TM1py.Services.RestService.RestService`)
+
 **Service to Query and Cancel Threads in TM1**
 ## MonitoringService.cancel_all_running_threads
-__cancel_all_running_threads__(`**kwargs`) → list
+cancel_all_running_threads(`**kwargs`) → list
+
 ## MonitoringService.cancel_thread
-__cancel_thread__(`thread_id: int`, `**kwargs`) → requests.models.Response
+cancel_thread(`thread_id: int`, `**kwargs`) → requests.models.Response
+
 **Kill a running thread**
 ## Parameters:
 |Parameter|Description|
@@ -2371,13 +2638,17 @@ __cancel_thread__(`thread_id: int`, `**kwargs`) → requests.models.Response
 |`thread_id`||
 ## Returns:</th><td class="field-body">
 ## MonitoringService.close_all_sessions
-__close_all_sessions__(`**kwargs`) → list
+close_all_sessions(`**kwargs`) → list
+
 ## MonitoringService.close_session
-__close_session__(`session_id`, `**kwargs`) → requests.models.Response
+close_session(`session_id`, `**kwargs`) → requests.models.Response
+
 ## MonitoringService.disconnect_all_users
-__disconnect_all_users__(`**kwargs`) → list
+disconnect_all_users(`**kwargs`) → list
+
 ## MonitoringService.disconnect_user
-__disconnect_user__(`user_name: str`, `**kwargs`) → requests.models.Response
+disconnect_user(`user_name: str`, `**kwargs`) → requests.models.Response
+
 **Disconnect User**
 ## Parameters:
 |Parameter|Description|
@@ -2385,25 +2656,32 @@ __disconnect_user__(`user_name: str`, `**kwargs`) → requests.models.Response
 |`user_name`||
 ## Returns:</th><td class="field-body">
 ## MonitoringService.get_active_session_threads
-__get_active_session_threads__(`exclude_idle: bool = True`, `**kwargs`)
+get_active_session_threads(`exclude_idle: bool = True`, `**kwargs`)
+
 ## MonitoringService.get_active_threads
-__get_active_threads__(`**kwargs`)
+get_active_threads(`**kwargs`)
+
 **Return a list of non-idle threads from the TM1 Server**
 ## Returns:</th><td class="field-body">list: TM1 threads as dict
 ## MonitoringService.get_active_users
-__get_active_users__(`**kwargs`) → List[TM1py.Objects.User.User]
+get_active_users(`**kwargs`) → List[TM1py.Objects.User.User]
+
 **Get the activate users in TM1**
 ## Returns:</th><td class="field-body">List of TM1py.User instances
 ## MonitoringService.get_current_user
-__get_current_user__(`**kwargs`)
+get_current_user(`**kwargs`)
+
 ## MonitoringService.get_sessions
-__get_sessions__(`include_user: bool = True`, `include_threads: bool = True`, `**kwargs`) → List[T]
+get_sessions(`include_user: bool = True`, `include_threads: bool = True`, `**kwargs`) → List[T]
+
 ## MonitoringService.get_threads
-__get_threads__(`**kwargs`) → List[T]
+get_threads(`**kwargs`) → List[T]
+
 **Return a dict of the currently running threads from the TM1 Server**
 ## Returns:</th><td class="field-body">dict: the response
 ## MonitoringService.user_is_active
-__user_is_active__(`user_name: str`, `**kwargs`) → bool
+user_is_active(`user_name: str`, `**kwargs`) → bool
+
 **Check if user is currently active in TM1**
 ## Parameters:
 |Parameter|Description|
@@ -2412,13 +2690,17 @@ __user_is_active__(`user_name: str`, `**kwargs`) → bool
 ## Returns:</th><td class="field-body">Boolean
 
 ## PowerBiService
-<em class="property">class `<code class="descclassname">TM1py.</code>__PowerBiService__(`tm1_rest`)
+class TM1py.PowerBiService(`tm1_rest`)
+
 <dd>## PowerBiService.execute_mdx
-__execute_mdx__(`mdx`, `**kwargs`) → pandas.core.frame.DataFrame
+execute_mdx(`mdx`, `**kwargs`) → pandas.core.frame.DataFrame
+
 ## PowerBiService.execute_view
-__execute_view__(`cube_name`, `view_name`, `private`, `**kwargs`) → pandas.core.frame.DataFrame
+execute_view(`cube_name`, `view_name`, `private`, `**kwargs`) → pandas.core.frame.DataFrame
+
 ## PowerBiService.get_member_properties
-__get_member_properties__(`dimension_name: str`, `hierarchy_name: str`, `member_selection: collections.abc.Iterable = None`, `skip_consolidations: bool = True`, `attributes: collections.abc.Iterable = None`, `skip_parents: bool = False`, `level_names=None`, `parent_attribute: str = None`) → pandas.core.frame.DataFrame
+get_member_properties(`dimension_name: str`, `hierarchy_name: str`, `member_selection: collections.abc.Iterable = None`, `skip_consolidations: bool = True`, `attributes: collections.abc.Iterable = None`, `skip_parents: bool = False`, `level_names=None`, `parent_attribute: str = None`) → pandas.core.frame.DataFrame
+
 <dd>## Parameters:
 |Parameter|Description|
 |---|---|
@@ -2435,10 +2717,12 @@ pandas DataFrame
 
 
 ## ProcessService
-<em class="property">class `<code class="descclassname">TM1py.</code>__ProcessService__(`rest: TM1py.Services.RestService.RestService`)
+class TM1py.ProcessService(`rest: TM1py.Services.RestService.RestService`)
+
 **Service to handle Object Updates for TI Processes**
 ## ProcessService.compile
-__compile__(`name: str`, `**kwargs`) → List[T]
+compile(`name: str`, `**kwargs`) → List[T]
+
 **Compile a Process. Return List of Syntax errors.**
 ## Parameters:
 |Parameter|Description|
@@ -2446,7 +2730,8 @@ __compile__(`name: str`, `**kwargs`) → List[T]
 |`name`||
 ## Returns:</th><td class="field-body">
 ## ProcessService.compile_process
-__compile_process__(`process: TM1py.Objects.Process.Process`, `**kwargs`) → List[T]
+compile_process(`process: TM1py.Objects.Process.Process`, `**kwargs`) → List[T]
+
 **Compile a Process. Return List of Syntax errors.**
 ## Parameters:
 |Parameter|Description|
@@ -2454,7 +2739,8 @@ __compile_process__(`process: TM1py.Objects.Process.Process`, `**kwargs`) → Li
 |`process`||
 ## Returns:</th><td class="field-body">
 ## ProcessService.create
-__create__(`process: TM1py.Objects.Process.Process`, `**kwargs`) → requests.models.Response
+create(`process: TM1py.Objects.Process.Process`, `**kwargs`) → requests.models.Response
+
 **Create a new process on TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -2462,27 +2748,37 @@ __create__(`process: TM1py.Objects.Process.Process`, `**kwargs`) → requests.mo
 |`process`|Instance of TM1py.Process class|
 ## Returns:</th><td class="field-body">Response
 ## ProcessService.debug_add_breakpoint
-__debug_add_breakpoint__(`debug_id: str`, `break_point: TM1py.Objects.ProcessDebugBreakpoint.ProcessDebugBreakpoint`, `**kwargs`) → requests.models.Response
+debug_add_breakpoint(`debug_id: str`, `break_point: TM1py.Objects.ProcessDebugBreakpoint.ProcessDebugBreakpoint`, `**kwargs`) → requests.models.Response
+
 ## ProcessService.debug_continue
-__debug_continue__(`debug_id: str`, `**kwargs`) → Dict[KT, VT]
+debug_continue(`debug_id: str`, `**kwargs`) → Dict[KT, VT]
+
 ## ProcessService.debug_get_breakpoints
-__debug_get_breakpoints__(`debug_id: str`, `**kwargs`) → List[T]
+debug_get_breakpoints(`debug_id: str`, `**kwargs`) → List[T]
+
 ## ProcessService.debug_get_variable_values
-__debug_get_variable_values__(`debug_id: str`, `**kwargs`) → Dict[KT, VT]
+debug_get_variable_values(`debug_id: str`, `**kwargs`) → Dict[KT, VT]
+
 ## ProcessService.debug_process
-__debug_process__(`process_name: str`, `timeout: float = None`, `**kwargs`) → Dict[KT, VT]
+debug_process(`process_name: str`, `timeout: float = None`, `**kwargs`) → Dict[KT, VT]
+
 ## ProcessService.debug_remove_breakpoint
-__debug_remove_breakpoint__(`debug_id: str`, `breakpoint_id: int`, `**kwargs`) → requests.models.Response
+debug_remove_breakpoint(`debug_id: str`, `breakpoint_id: int`, `**kwargs`) → requests.models.Response
+
 ## ProcessService.debug_step_out
-__debug_step_out__(`debug_id: str`, `**kwargs`) → Dict[KT, VT]
+debug_step_out(`debug_id: str`, `**kwargs`) → Dict[KT, VT]
+
 **Resumes execution and runs until next breakpoint or current process has finished.**
 
 ## ProcessService.debug_step_over
-__debug_step_over__(`debug_id: str`, `**kwargs`) → Dict[KT, VT]
+debug_step_over(`debug_id: str`, `**kwargs`) → Dict[KT, VT]
+
 ## ProcessService.debug_update_breakpoint
-__debug_update_breakpoint__(`debug_id: str`, `break_point: TM1py.Objects.ProcessDebugBreakpoint.ProcessDebugBreakpoint`, `**kwargs`) → requests.models.Response
+debug_update_breakpoint(`debug_id: str`, `break_point: TM1py.Objects.ProcessDebugBreakpoint.ProcessDebugBreakpoint`, `**kwargs`) → requests.models.Response
+
 ## ProcessService.delete
-__delete__(`name: str`, `**kwargs`) → requests.models.Response
+delete(`name: str`, `**kwargs`) → requests.models.Response
+
 **Delete a process in TM1**
 ## Parameters:
 |Parameter|Description|
@@ -2490,9 +2786,11 @@ __delete__(`name: str`, `**kwargs`) → requests.models.Response
 |`name`||
 ## Returns:</th><td class="field-body">Response
 ## ProcessService.evaluate_boolean_ti_expression
-__evaluate_boolean_ti_expression__(`formula: str`)
+evaluate_boolean_ti_expression(`formula: str`)
+
 ## ProcessService.evaluate_ti_expression
-__evaluate_ti_expression__(`formula: str`, `**kwargs`) → str
+evaluate_ti_expression(`formula: str`, `**kwargs`) → str
+
 <dd><dl class="docutils">
 <dt>This function is same functionality as hitting “Evaluate” within variable formula editor in TI</dt>
 <dd>Function creates temporary TI and then starts a debug session on that TI
@@ -2505,9 +2803,10 @@ Only suited for Deb and one-off uses, don’t incorporate into dataframe lambda 
 |`formula`|a valid tm1 variable formula (no double quotes, no equals sign, semicolon optional)
 ## Returns:</th><td class="field-body">string result from formula
 ## ProcessService.execute
-__execute__(`process_name: str`, `parameters: Dict[KT`, `VT] = None`, `timeout: float = None`, `cancel_at_timeout: bool = False`, `**kwargs`) → requests.models.Response
-<dd><p>Ask TM1 Server to execute a process. Call with parameter names as keyword arguments:
-tm1.processes.execute(“Bedrock.Server.Wait”, pLegalEntity=”UK01”)</p>
+execute(`process_name: str`, `parameters: Dict[KT`, `VT] = None`, `timeout: float = None`, `cancel_at_timeout: bool = False`, `**kwargs`) → requests.models.Response
+
+**Ask TM1 Server to execute a process. Call with parameter names as keyword arguments:**
+tm1.processes.execute(“Bedrock.Server.Wait”, pLegalEntity=”UK01”)  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -2519,7 +2818,8 @@ tm1.processes.execute(“Bedrock.Server.Wait”, pLegalEntity=”UK01”)</p>
 
 
 ## ProcessService.execute_process_with_return
-__execute_process_with_return__(`process: TM1py.Objects.Process.Process`, `timeout: float = None`, `cancel_at_timeout: bool = False`, `**kwargs`) → Tuple[bool, str, str]
+execute_process_with_return(`process: TM1py.Objects.Process.Process`, `timeout: float = None`, `cancel_at_timeout: bool = False`, `**kwargs`) → Tuple[bool, str, str]
+
 **Run unbound TI code directly.**
 ## Parameters:
 |Parameter|Description|
@@ -2532,7 +2832,8 @@ __execute_process_with_return__(`process: TM1py.Objects.Process.Process`, `timeo
 success (boolean), status (String), error_log_file (String)
 
 ## ProcessService.execute_ti_code
-__execute_ti_code__(`lines_prolog: Iterable[str], lines_epilog: Iterable[str] = None, **kwargs`) → requests.models.Response
+execute_ti_code(`lines_prolog: Iterable[str], lines_epilog: Iterable[str] = None, **kwargs`) → requests.models.Response
+
 **Execute lines of code on the TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -2541,9 +2842,10 @@ __execute_ti_code__(`lines_prolog: Iterable[str], lines_epilog: Iterable[str] = 
 |`lines_epilog`|list - where each element is a valid statement of TI code.|
 
 ## ProcessService.execute_with_return
-__execute_with_return__(`process_name: str`, `timeout: float = None`, `cancel_at_timeout: bool = False`, `**kwargs`) → Tuple[bool, str, str]
-<dd><p>Ask TM1 Server to execute a process.
-pass process parameters as keyword arguments to this function. E.g:</p>
+execute_with_return(`process_name: str`, `timeout: float = None`, `cancel_at_timeout: bool = False`, `**kwargs`) → Tuple[bool, str, str]
+
+**Ask TM1 Server to execute a process.**
+pass process parameters as keyword arguments to this function. E.g:  
 <dl class="docutils">
 <dt>self.tm1.processes.execute_with_return(</dt>
 <dd>process_name=”Bedrock.Server.Wait”,
@@ -2560,7 +2862,8 @@ pWaitSec=2)</dd>
 success (boolean), status (String), error_log_file (String)
 
 ## ProcessService.exists
-__exists__(`name: str`, `**kwargs`) → bool
+exists(`name: str`, `**kwargs`) → bool
+
 **Check if Process exists.**
 ## Parameters:
 |Parameter|Description|
@@ -2568,7 +2871,8 @@ __exists__(`name: str`, `**kwargs`) → bool
 |`name`||
 ## Returns:</th><td class="field-body">
 ## ProcessService.get
-__get__(`name_process: str`, `**kwargs`) → TM1py.Objects.Process.Process
+get(`name_process: str`, `**kwargs`) → TM1py.Objects.Process.Process
+
 **Get a process from TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -2576,7 +2880,8 @@ __get__(`name_process: str`, `**kwargs`) → TM1py.Objects.Process.Process
 |`name_process`||
 ## Returns:</th><td class="field-body">Instance of the TM1py.Process
 ## ProcessService.get_all
-__get_all__(`skip_control_processes: bool = False`, `**kwargs`) → List[TM1py.Objects.Process.Process]
+get_all(`skip_control_processes: bool = False`, `**kwargs`) → List[TM1py.Objects.Process.Process]
+
 **Get a processes from TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -2584,7 +2889,8 @@ __get_all__(`skip_control_processes: bool = False`, `**kwargs`) → List[TM1py.O
 |`skip_control_processes`|bool, True to exclude processes that begin with “}” or “{”|
 ## Returns:</th><td class="field-body">List, instances of the TM1py.Process
 ## ProcessService.get_all_names
-__get_all_names__(`skip_control_processes: bool = False`, `**kwargs`) → List[str]
+get_all_names(`skip_control_processes: bool = False`, `**kwargs`) → List[str]
+
 **Get List with all process names from TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -2592,7 +2898,8 @@ __get_all_names__(`skip_control_processes: bool = False`, `**kwargs`) → List[s
 |`skip_control_processes`|bool, True to exclude processes that begin with “}” or “{”|
 ## Returns:</th><td class="field-body">List of Strings
 ## ProcessService.get_error_log_file_content
-__get_error_log_file_content__(`file_name: str`, `**kwargs`) → str
+get_error_log_file_content(`file_name: str`, `**kwargs`) → str
+
 **Get content of error log file (e.g. TM1ProcessError_20180926213819_65708356_979b248b-232e622c6.log)**
 ## Parameters:
 |Parameter|Description|
@@ -2600,16 +2907,18 @@ __get_error_log_file_content__(`file_name: str`, `**kwargs`) → str
 |`file_name`|name of the error log file in the TM1 log directory|
 ## Returns:</th><td class="field-body">String, content of the file
 ## ProcessService.get_last_message_from_processerrorlog
-__get_last_message_from_processerrorlog__(`process_name: str`, `**kwargs`) → str
+get_last_message_from_processerrorlog(`process_name: str`, `**kwargs`) → str
+
 **Get the latest ProcessErrorLog from a process entity**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`process_name`|name of the process|
-## Returns:</th><td class="field-body">String - the errorlog, e.g.:  “Error: Data procedure line (9): Invalid key:<p>Dimension Name: “Product”, Element Name (Key): “ProductA””</p>
+## Returns:</th><td class="field-body">String - the errorlog, e.g.:  “Error: Data procedure line (9): Invalid key:<p>Dimension Name: “Product”, Element Name (Key): “ProductA””  
 
 ## ProcessService.get_processerrorlogs
-__get_processerrorlogs__(`process_name: str`, `**kwargs`) → List[T]
+get_processerrorlogs(`process_name: str`, `**kwargs`) → List[T]
+
 **Get all ProcessErrorLog entries for a process**
 ## Parameters:
 |Parameter|Description|
@@ -2617,9 +2926,10 @@ __get_processerrorlogs__(`process_name: str`, `**kwargs`) → List[T]
 |`process_name`|name of the process|
 ## Returns:</th><td class="field-body">list - Collection of ProcessErrorLogs
 ## ProcessService.search_string_in_code
-__search_string_in_code__(`search_string: str`, `skip_control_processes: bool = False`, `**kwargs`) → List[str]
-<dd><p>Ask TM1 Server for list of process names that contain string anywhere in code tabs: Prolog,Metadata,Data,Epilog
-will not search DataSource, Parameters, Variables, or Attributes</p>
+search_string_in_code(`search_string: str`, `skip_control_processes: bool = False`, `**kwargs`) → List[str]
+
+**Ask TM1 Server for list of process names that contain string anywhere in code tabs: Prolog,Metadata,Data,Epilog**
+will not search DataSource, Parameters, Variables, or Attributes  
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -2629,7 +2939,8 @@ will not search DataSource, Parameters, Variables, or Attributes</p>
 List of strings
 
 ## ProcessService.search_string_in_name
-__search_string_in_name__(`name_startswith: str = None`, `name_contains: Iterable[T_co] = None`, `name_contains_operator: str = 'and'`, `skip_control_processes: bool = False`, `**kwargs`) → List[str]
+search_string_in_name(`name_startswith: str = None`, `name_contains: Iterable[T_co] = None`, `name_contains_operator: str = 'and'`, `skip_control_processes: bool = False`, `**kwargs`) → List[str]
+
 **Ask TM1 Server for list of process names that contain or start with string**
 ## Parameters:
 |Parameter|Description|
@@ -2640,7 +2951,8 @@ __search_string_in_name__(`name_startswith: str = None`, `name_contains: Iterabl
 |`skip_control_processes`|bool, True to exclude processes that begin with “}” or “{”|
 
 ## ProcessService.update
-__update__(`process: TM1py.Objects.Process.Process`, `**kwargs`) → requests.models.Response
+update(`process: TM1py.Objects.Process.Process`, `**kwargs`) → requests.models.Response
+
 **Update an existing Process on TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -2648,7 +2960,8 @@ __update__(`process: TM1py.Objects.Process.Process`, `**kwargs`) → requests.mo
 |`process`|Instance of TM1py.Process class|
 ## Returns:</th><td class="field-body">Response
 ## ProcessService.update_or_create
-__update_or_create__(`process: TM1py.Objects.Process.Process`, `**kwargs`) → requests.models.Response
+update_or_create(`process: TM1py.Objects.Process.Process`, `**kwargs`) → requests.models.Response
+
 **Update or Create a Process on TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -2657,9 +2970,10 @@ __update_or_create__(`process: TM1py.Objects.Process.Process`, `**kwargs`) → r
 ## Returns:</th><td class="field-body">Response
 
 ## RestService
-<em class="property">class `<code class="descclassname">TM1py.</code>__RestService__(`**kwargs`)
-<dd><p>Low level communication with TM1 instance through HTTP.
-Allows to execute HTTP Methods</p>
+class TM1py.RestService(`**kwargs`)
+
+**Low level communication with TM1 instance through HTTP.**
+Allows to execute HTTP Methods  
 <blockquote>
 <div><ul class="simple">
 <li>GET|
@@ -2677,120 +2991,149 @@ Allows to execute HTTP Methods</p>
 <li>Response Handling|
 </dd>
 </dl>
-<p>Based on requests module</p>
+<p>Based on requests module  
 ## RestService.DELETE
-__DELETE__(`url: str, data: Union[str, bytes], headers: Dict[KT, VT] = None, timeout: float = None, **kwargs`)
-<dd><p>Delete request against TM1 instance
+DELETE(`url: str, data: Union[str, bytes], headers: Dict[KT, VT] = None, timeout: float = None, **kwargs`)
+
+**Delete request against TM1 instance**
 :param url:  String, for instance : /api/v1/Dimensions(‘plan_business_unit’)
 :param data: the payload
 :param headers: custom headers
 :param timeout: Number of seconds that the client will wait to receive the first byte.
-:return: response object</p>
+Returns:
+response object  
 
 ## RestService.GET
-__GET__(`url: str`, `data: Union[str`, `bytes] = ''`, `headers: Dict[KT`, `VT] = None`, `timeout: float = None`, `**kwargs`)
-<dd><p>Perform a GET request against TM1 instance
+GET(`url: str`, `data: Union[str`, `bytes] = ''`, `headers: Dict[KT`, `VT] = None`, `timeout: float = None`, `**kwargs`)
+
+**Perform a GET request against TM1 instance**
 :param url:
 :param data: the payload
 :param headers: custom headers
 :param timeout: Number of seconds that the client will wait to receive the first byte.
-:return: response object</p>
+Returns:
+response object  
 
-<dl class="attribute">
 ## RestService.HEADERS
-__HEADERS__<em class="property"> = {'Accept': 'application/json;odata.metadata=none,text/plain', 'Connection': 'keep-alive', 'Content-Type': 'application/json; odata.streaming=true; charset=utf-8', 'TM1-SessionContext': 'TM1py', 'User-Agent': 'TM1py'}`
+HEADERS = {'Accept': 'application/json;odata.metadata=none,text/plain', 'Connection': 'keep-alive', 'Content-Type': 'application/json; odata.streaming=true; charset=utf-8', 'TM1-SessionContext': 'TM1py', 'User-Agent': 'TM1py'}`
+
 ## RestService.PATCH
-__PATCH__(`url: str, data: Union[str, bytes], headers: Dict[KT, VT] = None, timeout: float = None, **kwargs`)
-<dd><p>PATCH request against the TM1 instance
+PATCH(`url: str, data: Union[str, bytes], headers: Dict[KT, VT] = None, timeout: float = None, **kwargs`)
+
+**PATCH request against the TM1 instance**
 :param url: String, for instance : /api/v1/Dimensions(‘plan_business_unit’)
 :param data: the payload
 :param headers: custom headers
 :param timeout: Number of seconds that the client will wait to receive the first byte.
-:return: response object</p>
+Returns:
+response object  
 
 ## RestService.POST
-__POST__(`url: str, data: Union[str, bytes], headers: Dict[KT, VT] = None, timeout: float = None, **kwargs`)
-<dd><p>POST request against the TM1 instance
+POST(`url: str, data: Union[str, bytes], headers: Dict[KT, VT] = None, timeout: float = None, **kwargs`)
+
+**POST request against the TM1 instance**
 :param url:
 :param data: the payload
 :param headers: custom headers
 :param timeout: Number of seconds that the client will wait to receive the first byte.
-:return: response object</p>
+Returns:
+response object  
 
 ## RestService.PUT
-__PUT__(`url: str, data: Union[str, bytes], headers: Dict[KT, VT] = None, timeout: float = None, **kwargs`)
-<dd><p>PUT request against the TM1 instance
+PUT(`url: str, data: Union[str, bytes], headers: Dict[KT, VT] = None, timeout: float = None, **kwargs`)
+
+**PUT request against the TM1 instance**
 :param url: String, for instance : /api/v1/Dimensions(‘plan_business_unit’)
 :param data: the payload
 :param headers: custom headers
 :param timeout: Number of seconds that the client will wait to receive the first byte.
-:return: response object</p>
+Returns:
+response object  
 
 ## RestService.add_compact_json_header
-__add_compact_json_header__() → str
+add_compact_json_header() → str
+
 ## RestService.add_http_header
-__add_http_header__(`key: str`, `value: str`)
+add_http_header(`key: str`, `value: str`)
+
 <dl class="staticmethod">
 ## RestService.b64_decode_password
-<em class="property">static `__b64_decode_password__(`encrypted_password: str`) → str
-<dd><p>b64 decoding
+static `b64_decode_password(`encrypted_password: str`) → str
+
+**b64 decoding**
 :param encrypted_password: encrypted password with b64
-:return: password in plain text</p>
+Returns:
+password in plain text  
 
 <dl class="staticmethod">
 ## RestService.build_response_from_raw_bytes
-<em class="property">static `__build_response_from_raw_bytes__(`data: bytes`) → requests.models.Response
+static `build_response_from_raw_bytes(`data: bytes`) → requests.models.Response
+
 ## RestService.cancel_async_operation
-__cancel_async_operation__(`async_id: str`, `**kwargs`)
+cancel_async_operation(`async_id: str`, `**kwargs`)
+
 ## RestService.cancel_running_operation
-__cancel_running_operation__()
+cancel_running_operation()
+
 <dl class="staticmethod">
 ## RestService.disable_http_warnings
-<em class="property">static `__disable_http_warnings__()
+static `disable_http_warnings()
+
 ## RestService.get_http_header
-__get_http_header__(`key: str`) → str
+get_http_header(`key: str`) → str
+
 ## RestService.get_monitoring_service
-__get_monitoring_service__()
-<dl class="attribute">
+get_monitoring_service()
+
 ## RestService.is_admin
-__is_admin__
+is_admin
+
 ## RestService.is_connected
-__is_connected__() → bool
-<dd><p>Check if Connection to TM1 Server is established.
-## Returns:</p>
+is_connected() → bool
+
+**Check if Connection to TM1 Server is established.**
+## Returns:  
 <blockquote>
 <div>Boolean</blockquote>
 
 ## RestService.logout
-__logout__(`timeout: float = None`, `**kwargs`)
+logout(`timeout: float = None`, `**kwargs`)
+
 **End TM1 Session and HTTP session**
 
 ## RestService.remove_http_header
-__remove_http_header__(`key: str`)
+remove_http_header(`key: str`)
+
 ## RestService.retrieve_async_response
-__retrieve_async_response__(`async_id: str`, `**kwargs`) → requests.models.Response
-<dl class="attribute">
+retrieve_async_response(`async_id: str`, `**kwargs`) → requests.models.Response
+
 ## RestService.sandboxing_disabled
-__sandboxing_disabled__
-<dl class="attribute">
+sandboxing_disabled
+
 ## RestService.session_id
-__session_id__
+session_id
+
 ## RestService.set_version
-__set_version__()
+set_version()
+
 <dl class="staticmethod">
 ## RestService.translate_to_boolean
-<em class="property">static `__translate_to_boolean__(`value`) → bool
-<dd><p>Takes a boolean or string (eg. true, True, FALSE, etc.) value and returns (boolean) True or False
+static `translate_to_boolean(`value`) → bool
+
+**Takes a boolean or string (eg. true, True, FALSE, etc.) value and returns (boolean) True or False**
 :param value: True, ‘true’, ‘false’ or ‘False’ …
-:return:</p>
+Returns:
+ 
 
 <dl class="staticmethod">
 ## RestService.urllib3_response_from_bytes
-<em class="property">static `__urllib3_response_from_bytes__(`data: bytes`) → http.client.HTTPResponse
+static `urllib3_response_from_bytes(`data: bytes`) → http.client.HTTPResponse
+
 <dl class="staticmethod">
 ## RestService.verify_response
-<em class="property">static `__verify_response__(`response: requests.models.Response`)
-<dd><p>check if Status Code is OK
+static `verify_response(`response: requests.models.Response`)
+
+**check if Status Code is OK**
 ## Parameters
 <blockquote>
 <div><dl class="docutils">
@@ -2799,18 +3142,21 @@ __set_version__()
 </dl>
 </blockquote>
 ## Exceptions:</th><td class="field-body">TM1pyException, raises TM1pyException when Code is not 200, 204 etc.
-<dl class="attribute">
 ## RestService.version
-__version__
+version
+
 <dl class="staticmethod">
 ## RestService.wait_time_generator
-<em class="property">static `__wait_time_generator__(`timeout: int`)
+static `wait_time_generator(`timeout: int`)
+
 
 ## SandboxService
-<em class="property">class `<code class="descclassname">TM1py.</code>__SandboxService__(`rest: TM1py.Services.RestService.RestService`)
+class TM1py.SandboxService(`rest: TM1py.Services.RestService.RestService`)
+
 **Service to handle sandboxes in TM1**
 ## SandboxService.create
-__create__(`sandbox: TM1py.Objects.Sandbox.Sandbox`, `**kwargs`) → requests.models.Response
+create(`sandbox: TM1py.Objects.Sandbox.Sandbox`, `**kwargs`) → requests.models.Response
+
 **create a new sandbox in TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -2818,7 +3164,8 @@ __create__(`sandbox: TM1py.Objects.Sandbox.Sandbox`, `**kwargs`) → requests.mo
 |`sandbox`|Sandbox|
 ## Returns:</th><td class="field-body">response
 ## SandboxService.delete
-__delete__(`sandbox_name: str`, `**kwargs`) → requests.models.Response
+delete(`sandbox_name: str`, `**kwargs`) → requests.models.Response
+
 **delete a sandbox in TM1**
 ## Parameters:
 |Parameter|Description|
@@ -2826,7 +3173,8 @@ __delete__(`sandbox_name: str`, `**kwargs`) → requests.models.Response
 |`sandbox_name`||
 ## Returns:</th><td class="field-body">response
 ## SandboxService.exists
-__exists__(`sandbox_name: str`, `**kwargs`) → bool
+exists(`sandbox_name: str`, `**kwargs`) → bool
+
 **check if the sandbox exists in TM1**
 ## Parameters:
 |Parameter|Description|
@@ -2834,7 +3182,8 @@ __exists__(`sandbox_name: str`, `**kwargs`) → bool
 |`sandbox_name`|String|
 ## Returns:</th><td class="field-body">bool
 ## SandboxService.get
-__get__(`sandbox_name: str`, `**kwargs`) → TM1py.Objects.Sandbox.Sandbox
+get(`sandbox_name: str`, `**kwargs`) → TM1py.Objects.Sandbox.Sandbox
+
 **get a sandbox from TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -2842,11 +3191,13 @@ __get__(`sandbox_name: str`, `**kwargs`) → TM1py.Objects.Sandbox.Sandbox
 |`sandbox_name`|str|
 ## Returns:</th><td class="field-body">instance of TM1py.Sandbox
 ## SandboxService.get_all
-__get_all__(`**kwargs`) → List[TM1py.Objects.Sandbox.Sandbox]
+get_all(`**kwargs`) → List[TM1py.Objects.Sandbox.Sandbox]
+
 **get all sandboxes from TM1 Server**
 ## Returns:</th><td class="field-body">List of TM1py.Sandbox instances
 ## SandboxService.get_all_names
-__get_all_names__(`**kwargs`) → List[str]
+get_all_names(`**kwargs`) → List[str]
+
 **get all sandbox names**
 ## Parameters:
 |Parameter|Description|
@@ -2854,7 +3205,8 @@ __get_all_names__(`**kwargs`) → List[str]
 |`kwargs`||
 ## Returns:</th><td class="field-body">
 ## SandboxService.merge
-__merge__(`source_sandbox_name: str`, `target_sandbox_name: str`, `clean_after: bool = False`, `**kwargs`) → requests.models.Response
+merge(`source_sandbox_name: str`, `target_sandbox_name: str`, `clean_after: bool = False`, `**kwargs`) → requests.models.Response
+
 **merge one sandbox into another**
 ## Parameters:
 |Parameter|Description|
@@ -2866,7 +3218,8 @@ __merge__(`source_sandbox_name: str`, `target_sandbox_name: str`, `clean_after: 
 response
 
 ## SandboxService.publish
-__publish__(`sandbox_name: str`, `**kwargs`) → requests.models.Response
+publish(`sandbox_name: str`, `**kwargs`) → requests.models.Response
+
 **publish existing sandbox to base**
 ## Parameters:
 |Parameter|Description|
@@ -2874,7 +3227,8 @@ __publish__(`sandbox_name: str`, `**kwargs`) → requests.models.Response
 |`sandbox_name`|str|
 ## Returns:</th><td class="field-body">response
 ## SandboxService.reset
-__reset__(`sandbox_name: str`, `**kwargs`) → requests.models.Response
+reset(`sandbox_name: str`, `**kwargs`) → requests.models.Response
+
 **reset all changes in specified sandbox**
 ## Parameters:
 |Parameter|Description|
@@ -2882,7 +3236,8 @@ __reset__(`sandbox_name: str`, `**kwargs`) → requests.models.Response
 |`sandbox_name`|str|
 ## Returns:</th><td class="field-body">response
 ## SandboxService.update
-__update__(`sandbox: TM1py.Objects.Sandbox.Sandbox`, `**kwargs`) → requests.models.Response
+update(`sandbox: TM1py.Objects.Sandbox.Sandbox`, `**kwargs`) → requests.models.Response
+
 **update a sandbox in TM1**
 ## Parameters:
 |Parameter|Description|
@@ -2891,10 +3246,12 @@ __update__(`sandbox: TM1py.Objects.Sandbox.Sandbox`, `**kwargs`) → requests.mo
 ## Returns:</th><td class="field-body">response
 
 ## SecurityService
-<em class="property">class `<code class="descclassname">TM1py.</code>__SecurityService__(`rest: TM1py.Services.RestService.RestService`)
+class TM1py.SecurityService(`rest: TM1py.Services.RestService.RestService`)
+
 **Service to handle Security stuff**
 ## SecurityService.add_user_to_groups
-__add_user_to_groups__(`user_name: str, groups: Iterable[str], **kwargs`) → requests.models.Response
+add_user_to_groups(`user_name: str, groups: Iterable[str], **kwargs`) → requests.models.Response
+
 <dd>## Parameters:
 |Parameter|Description|
 |---|---|
@@ -2904,7 +3261,8 @@ __add_user_to_groups__(`user_name: str, groups: Iterable[str], **kwargs`) → re
 response
 
 ## SecurityService.create_group
-__create_group__(`group_name: str`, `**kwargs`) → requests.models.Response
+create_group(`group_name: str`, `**kwargs`) → requests.models.Response
+
 **Create a Security group in the TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -2912,7 +3270,8 @@ __create_group__(`group_name: str`, `**kwargs`) → requests.models.Response
 |`group_name`||
 ## Returns:</th><td class="field-body">
 ## SecurityService.create_user
-__create_user__(`user: TM1py.Objects.User.User`, `**kwargs`) → requests.models.Response
+create_user(`user: TM1py.Objects.User.User`, `**kwargs`) → requests.models.Response
+
 **Create a user on TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -2920,7 +3279,8 @@ __create_user__(`user: TM1py.Objects.User.User`, `**kwargs`) → requests.models
 |`user`|instance of TM1py.User|
 ## Returns:</th><td class="field-body">response
 ## SecurityService.delete_group
-__delete_group__(`group_name: str`, `**kwargs`) → requests.models.Response
+delete_group(`group_name: str`, `**kwargs`) → requests.models.Response
+
 **Delete a group in the TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -2928,7 +3288,8 @@ __delete_group__(`group_name: str`, `**kwargs`) → requests.models.Response
 |`group_name`||
 ## Returns:</th><td class="field-body">
 ## SecurityService.delete_user
-__delete_user__(`user_name: str`, `**kwargs`) → requests.models.Response
+delete_user(`user_name: str`, `**kwargs`) → requests.models.Response
+
 **Delete user on TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -2936,29 +3297,37 @@ __delete_user__(`user_name: str`, `**kwargs`) → requests.models.Response
 |`user_name`||
 ## Returns:</th><td class="field-body">response
 ## SecurityService.determine_actual_group_name
-__determine_actual_group_name__(`group_name: str`, `**kwargs`) → str
+determine_actual_group_name(`group_name: str`, `**kwargs`) → str
+
 ## SecurityService.determine_actual_user_name
-__determine_actual_user_name__(`user_name: str`, `**kwargs`) → str
+determine_actual_user_name(`user_name: str`, `**kwargs`) → str
+
 ## SecurityService.get_all_groups
-__get_all_groups__(`**kwargs`) → List[str]
+get_all_groups(`**kwargs`) → List[str]
+
 **Get all groups from TM1 Server**
 ## Returns:</th><td class="field-body">List of strings
 ## SecurityService.get_all_user_names
-__get_all_user_names__(`**kwargs`)
+get_all_user_names(`**kwargs`)
+
 **Get all user names from TM1 Server**
 ## Returns:</th><td class="field-body">List of TM1py.User instances
 ## SecurityService.get_all_users
-__get_all_users__(`**kwargs`)
+get_all_users(`**kwargs`)
+
 **Get all users from TM1 Server**
 ## Returns:</th><td class="field-body">List of TM1py.User instances
 ## SecurityService.get_current_user
-__get_current_user__(`**kwargs`) → TM1py.Objects.User.User
+get_current_user(`**kwargs`) → TM1py.Objects.User.User
+
 **Get user and group assignments of this session**
 ## Returns:</th><td class="field-body">instance of TM1py.User
 ## SecurityService.get_custom_security_groups
-__get_custom_security_groups__(`**kwargs`) → List[str]
+get_custom_security_groups(`**kwargs`) → List[str]
+
 ## SecurityService.get_groups
-__get_groups__(`user_name: str`, `**kwargs`) → List[str]
+get_groups(`user_name: str`, `**kwargs`) → List[str]
+
 **Get the groups of a user in TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -2966,9 +3335,11 @@ __get_groups__(`user_name: str`, `**kwargs`) → List[str]
 |`user_name`||
 ## Returns:</th><td class="field-body">List of strings
 ## SecurityService.get_read_only_users
-__get_read_only_users__(`**kwargs`) → List[str]
+get_read_only_users(`**kwargs`) → List[str]
+
 ## SecurityService.get_user
-__get_user__(`user_name: str`, `**kwargs`) → TM1py.Objects.User.User
+get_user(`user_name: str`, `**kwargs`) → TM1py.Objects.User.User
+
 **Get user from TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -2976,7 +3347,8 @@ __get_user__(`user_name: str`, `**kwargs`) → TM1py.Objects.User.User
 |`user_name`||
 ## Returns:</th><td class="field-body">instance of TM1py.User
 ## SecurityService.get_user_names_from_group
-__get_user_names_from_group__(`group_name: str`, `**kwargs`) → List[str]
+get_user_names_from_group(`group_name: str`, `**kwargs`) → List[str]
+
 **Get all users from group**
 ## Parameters:
 |Parameter|Description|
@@ -2984,7 +3356,8 @@ __get_user_names_from_group__(`group_name: str`, `**kwargs`) → List[str]
 |`group_name`||
 ## Returns:</th><td class="field-body">List of strings
 ## SecurityService.get_users_from_group
-__get_users_from_group__(`group_name: str`, `**kwargs`)
+get_users_from_group(`group_name: str`, `**kwargs`)
+
 **Get all users from group**
 ## Parameters:
 |Parameter|Description|
@@ -2992,9 +3365,11 @@ __get_users_from_group__(`group_name: str`, `**kwargs`)
 |`group_name`||
 ## Returns:</th><td class="field-body">List of TM1py.User instances
 ## SecurityService.group_exists
-__group_exists__(`group_name: str`, `**kwargs`) → bool
+group_exists(`group_name: str`, `**kwargs`) → bool
+
 ## SecurityService.remove_user_from_group
-__remove_user_from_group__(`group_name: str`, `user_name: str`, `**kwargs`) → requests.models.Response
+remove_user_from_group(`group_name: str`, `user_name: str`, `**kwargs`) → requests.models.Response
+
 **Remove user from group in TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -3005,9 +3380,11 @@ __remove_user_from_group__(`group_name: str`, `user_name: str`, `**kwargs`) → 
 response
 
 ## SecurityService.security_refresh
-__security_refresh__(`**kwargs`) → requests.models.Response
+security_refresh(`**kwargs`) → requests.models.Response
+
 ## SecurityService.update_user
-__update_user__(`user: TM1py.Objects.User.User`, `**kwargs`) → requests.models.Response
+update_user(`user: TM1py.Objects.User.User`, `**kwargs`) → requests.models.Response
+
 **Update user on TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -3015,31 +3392,42 @@ __update_user__(`user: TM1py.Objects.User.User`, `**kwargs`) → requests.models
 |`user`|instance of TM1py.User|
 ## Returns:</th><td class="field-body">response
 ## SecurityService.update_user_password
-__update_user_password__(`user_name: str`, `password: str`, `**kwargs`) → requests.models.Response
+update_user_password(`user_name: str`, `password: str`, `**kwargs`) → requests.models.Response
+
 ## SecurityService.user_exists
-__user_exists__(`user_name: str`, `**kwargs`) → bool
+user_exists(`user_name: str`, `**kwargs`) → bool
+
 
 ## ServerService
-<em class="property">class `<code class="descclassname">TM1py.</code>__ServerService__(`rest: TM1py.Services.RestService.RestService`)
+class TM1py.ServerService(`rest: TM1py.Services.RestService.RestService`)
+
 **Service to query common information from the TM1 Server**
 ## ServerService.activate_audit_log
-__activate_audit_log__()
+activate_audit_log()
+
 ## ServerService.deactivate_audit_log
-__deactivate_audit_log__()
+deactivate_audit_log()
+
 ## ServerService.execute_audit_log_delta_request
-__execute_audit_log_delta_request__(`**kwargs`) → Dict[KT, VT]
+execute_audit_log_delta_request(`**kwargs`) → Dict[KT, VT]
+
 ## ServerService.execute_message_log_delta_request
-__execute_message_log_delta_request__(`**kwargs`) → Dict[KT, VT]
+execute_message_log_delta_request(`**kwargs`) → Dict[KT, VT]
+
 ## ServerService.execute_transaction_log_delta_request
-__execute_transaction_log_delta_request__(`**kwargs`) → Dict[KT, VT]
+execute_transaction_log_delta_request(`**kwargs`) → Dict[KT, VT]
+
 ## ServerService.get_active_configuration
-__get_active_configuration__(`**kwargs`) → Dict[KT, VT]
+get_active_configuration(`**kwargs`) → Dict[KT, VT]
+
 **Read effective(!) TM1 config settings as dictionary from TM1 Server**
 ## Returns:</th><td class="field-body">config as dictionary
 ## ServerService.get_admin_host
-__get_admin_host__(`**kwargs`) → str
+get_admin_host(`**kwargs`) → str
+
 ## ServerService.get_audit_log_entries
-__get_audit_log_entries__(`user: str = None`, `object_type: str = None`, `object_name: str = None`, `since: datetime.datetime = None`, `until: datetime.datetime = None`, `top: int = None`, `**kwargs`) → Dict[KT, VT]
+get_audit_log_entries(`user: str = None`, `object_type: str = None`, `object_name: str = None`, `since: datetime.datetime = None`, `until: datetime.datetime = None`, `top: int = None`, `**kwargs`) → Dict[KT, VT]
+
 <dd>## Parameters:
 |Parameter|Description|
 |---|---|
@@ -3053,11 +3441,14 @@ __get_audit_log_entries__(`user: str = None`, `object_type: str = None`, `object
 
 
 ## ServerService.get_configuration
-__get_configuration__(`**kwargs`) → Dict[KT, VT]
+get_configuration(`**kwargs`) → Dict[KT, VT]
+
 ## ServerService.get_data_directory
-__get_data_directory__(`**kwargs`) → str
+get_data_directory(`**kwargs`) → str
+
 ## ServerService.get_last_process_message_from_messagelog
-__get_last_process_message_from_messagelog__(`process_name: str`, `**kwargs`) → Optional[str]
+get_last_process_message_from_messagelog(`process_name: str`, `**kwargs`) → Optional[str]
+
 **Get the latest message log entry for a process**
 ## Parameters:
 |Parameter|Description|
@@ -3065,7 +3456,8 @@ __get_last_process_message_from_messagelog__(`process_name: str`, `**kwargs`) �
 |`process_name`|name of the process|
 ## Returns:</th><td class="field-body">String - the message, for instance: “Ausführung normal beendet, verstrichene Zeit 0.03  Sekunden”
 ## ServerService.get_message_log_entries
-__get_message_log_entries__(`reverse: bool = True`, `since: datetime.datetime = None`, `until: datetime.datetime = None`, `top: int = None`, `logger: str = None`, `level: str = None`, `msg_contains: collections.abc.Iterable = None`, `msg_contains_operator: str = 'and'`, `**kwargs`) → Dict[KT, VT]
+get_message_log_entries(`reverse: bool = True`, `since: datetime.datetime = None`, `until: datetime.datetime = None`, `top: int = None`, `logger: str = None`, `level: str = None`, `msg_contains: collections.abc.Iterable = None`, `msg_contains_operator: str = 'and'`, `**kwargs`) → Dict[KT, VT]
+
 <dd>## Parameters:
 |Parameter|Description|
 |---|---|
@@ -3082,19 +3474,23 @@ __get_message_log_entries__(`reverse: bool = True`, `since: datetime.datetime = 
 Dict of server log
 
 ## ServerService.get_product_version
-__get_product_version__(`**kwargs`) → str
+get_product_version(`**kwargs`) → str
+
 **Ask TM1 Server for its version**
 ## Returns:</th><td class="field-body">String, the version
 ## ServerService.get_server_name
-__get_server_name__(`**kwargs`) → str
+get_server_name(`**kwargs`) → str
+
 **Ask TM1 Server for its name**
 ## Returns:</th><td class="field-body">String, the server name
 ## ServerService.get_static_configuration
-__get_static_configuration__(`**kwargs`) → Dict[KT, VT]
+get_static_configuration(`**kwargs`) → Dict[KT, VT]
+
 **Read TM1 config settings as dictionary from TM1 Server**
 ## Returns:</th><td class="field-body">config as dictionary
 ## ServerService.get_transaction_log_entries
-__get_transaction_log_entries__(`reverse: bool = True`, `user: str = None`, `cube: str = None`, `since: datetime.datetime = None`, `until: datetime.datetime = None`, `top: int = None`, `**kwargs`) → Dict[KT, VT]
+get_transaction_log_entries(`reverse: bool = True`, `user: str = None`, `cube: str = None`, `since: datetime.datetime = None`, `until: datetime.datetime = None`, `top: int = None`, `**kwargs`) → Dict[KT, VT]
+
 <dd>## Parameters:
 |Parameter|Description|
 |---|---|
@@ -3108,19 +3504,26 @@ __get_transaction_log_entries__(`reverse: bool = True`, `user: str = None`, `cub
 
 
 ## ServerService.initialize_audit_log_delta_requests
-__initialize_audit_log_delta_requests__(`filter=None`, `**kwargs`)
+initialize_audit_log_delta_requests(`filter=None`, `**kwargs`)
+
 ## ServerService.initialize_message_log_delta_requests
-__initialize_message_log_delta_requests__(`filter=None`, `**kwargs`)
+initialize_message_log_delta_requests(`filter=None`, `**kwargs`)
+
 ## ServerService.initialize_transaction_log_delta_requests
-__initialize_transaction_log_delta_requests__(`filter=None`, `**kwargs`)
+initialize_transaction_log_delta_requests(`filter=None`, `**kwargs`)
+
 ## ServerService.save_data
-__save_data__(`**kwargs`) → requests.models.Response
+save_data(`**kwargs`) → requests.models.Response
+
 ## ServerService.start_performance_monitor
-__start_performance_monitor__()
+start_performance_monitor()
+
 ## ServerService.stop_performance_monitor
-__stop_performance_monitor__()
+stop_performance_monitor()
+
 ## ServerService.update_static_configuration
-__update_static_configuration__(`configuration: Dict[KT, VT]`) → requests.models.Response
+update_static_configuration(`configuration: Dict[KT, VT]`) → requests.models.Response
+
 **Update the .cfg file and triggers TM1 to re-read the file.**
 ## Parameters:
 |Parameter|Description|
@@ -3129,9 +3532,11 @@ __update_static_configuration__(`configuration: Dict[KT, VT]`) → requests.mode
 ## Returns:</th><td class="field-body">Response
 <dl class="staticmethod">
 ## ServerService.utc_localize_time
-<em class="property">static `__utc_localize_time__(`timestamp`)
+static `utc_localize_time(`timestamp`)
+
 ## ServerService.write_to_message_log
-__write_to_message_log__(`level: str`, `message: str`, `**kwargs`) → None
+write_to_message_log(`level: str`, `message: str`, `**kwargs`) → None
+
 <dd>## Parameters:
 |Parameter|Description|
 |---|---|
@@ -3142,10 +3547,12 @@ __write_to_message_log__(`level: str`, `message: str`, `**kwargs`) → None
 
 
 ## SubsetService
-<em class="property">class `<code class="descclassname">TM1py.</code>__SubsetService__(`rest: TM1py.Services.RestService.RestService`)
+class TM1py.SubsetService(`rest: TM1py.Services.RestService.RestService`)
+
 **Service to handle Object Updates for TM1 Subsets (dynamic and static)**
 ## SubsetService.create
-__create__(`subset: TM1py.Objects.Subset.Subset`, `private: bool = False`, `**kwargs`) → requests.models.Response
+create(`subset: TM1py.Objects.Subset.Subset`, `private: bool = False`, `**kwargs`) → requests.models.Response
+
 **create subset on the TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -3156,7 +3563,8 @@ __create__(`subset: TM1py.Objects.Subset.Subset`, `private: bool = False`, `**kw
 string: the response
 
 ## SubsetService.delete
-__delete__(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = None`, `private: bool = False`, `**kwargs`) → requests.models.Response
+delete(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = None`, `private: bool = False`, `**kwargs`) → requests.models.Response
+
 **Delete an existing subset on the TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -3169,9 +3577,11 @@ __delete__(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = Non
 
 
 ## SubsetService.delete_elements_from_static_subset
-__delete_elements_from_static_subset__(`dimension_name: str`, `hierarchy_name: str`, `subset_name: str`, `private: bool`, `**kwargs`) → requests.models.Response
+delete_elements_from_static_subset(`dimension_name: str`, `hierarchy_name: str`, `subset_name: str`, `private: bool`, `**kwargs`) → requests.models.Response
+
 ## SubsetService.exists
-__exists__(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = None`, `private: bool = False`, `**kwargs`) → bool
+exists(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = None`, `private: bool = False`, `**kwargs`) → bool
+
 **checks if private or public subset exists**
 ## Parameters:
 |Parameter|Description|
@@ -3184,7 +3594,8 @@ __exists__(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = Non
 boolean
 
 ## SubsetService.get
-__get__(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = None`, `private: bool = False`, `**kwargs`) → TM1py.Objects.Subset.Subset
+get(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = None`, `private: bool = False`, `**kwargs`) → TM1py.Objects.Subset.Subset
+
 **get a subset from the TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -3197,7 +3608,8 @@ __get__(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = None`,
 instance of TM1py.Subset
 
 ## SubsetService.get_all_names
-__get_all_names__(`dimension_name: str`, `hierarchy_name: str = None`, `private: bool = False`, `**kwargs`) → List[str]
+get_all_names(`dimension_name: str`, `hierarchy_name: str = None`, `private: bool = False`, `**kwargs`) → List[str]
+
 **get names of all private or public subsets in a hierarchy**
 ## Parameters:
 |Parameter|Description|
@@ -3209,7 +3621,8 @@ __get_all_names__(`dimension_name: str`, `hierarchy_name: str = None`, `private:
 List of Strings
 
 ## SubsetService.get_element_names
-__get_element_names__(`dimension_name: str`, `hierarchy_name: str`, `subset_name: str`, `private: bool = False`, `**kwargs`)
+get_element_names(`dimension_name: str`, `hierarchy_name: str`, `subset_name: str`, `private: bool = False`, `**kwargs`)
+
 **Get elements from existing (dynamic or static) subset**
 ## Parameters:
 |Parameter|Description|
@@ -3223,16 +3636,19 @@ __get_element_names__(`dimension_name: str`, `hierarchy_name: str`, `subset_name
 
 
 ## SubsetService.make_static
-__make_static__(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = None`, `private: bool = False`) → requests.models.Response
-<dd><p>convert a dynamic subset into static subset on the TM1 Server
+make_static(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = None`, `private: bool = False`) → requests.models.Response
+
+**convert a dynamic subset into static subset on the TM1 Server**
 :param subset_name: String, name of the subset
 :param dimension_name: String, name of the dimension
 :param hierarchy_name: String, name of the hierarchy
 :param private: Boolean
-:return: response</p>
+Returns:
+response  
 
 ## SubsetService.update
-__update__(`subset: TM1py.Objects.Subset.Subset`, `private: bool = False`, `**kwargs`) → requests.models.Response
+update(`subset: TM1py.Objects.Subset.Subset`, `private: bool = False`, `**kwargs`) → requests.models.Response
+
 **update a subset on the TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -3243,7 +3659,8 @@ __update__(`subset: TM1py.Objects.Subset.Subset`, `private: bool = False`, `**kw
 response
 
 ## SubsetService.update_or_create
-__update_or_create__(`subset: TM1py.Objects.Subset.Subset`, `private: bool = False`, `**kwargs`) → requests.models.Response
+update_or_create(`subset: TM1py.Objects.Subset.Subset`, `private: bool = False`, `**kwargs`) → requests.models.Response
+
 **update if exists else create**
 ## Parameters:
 |Parameter|Description|
@@ -3255,33 +3672,39 @@ __update_or_create__(`subset: TM1py.Objects.Subset.Subset`, `private: bool = Fal
 
 
 ## TM1Service
-<em class="property">class `<code class="descclassname">TM1py.</code>__TM1Service__(`**kwargs`)
+class TM1py.TM1Service(`**kwargs`)
+
 **All features of TM1py are exposed through this service**
-<p>Can be saved and restored from File, to avoid multiple authentication with TM1.</p>
-<dl class="attribute">
+<p>Can be saved and restored from File, to avoid multiple authentication with TM1.  
 ## TM1Service.connection
-__connection__
+connection
+
 ## TM1Service.logout
-__logout__(`**kwargs`)
+logout(`**kwargs`)
+
 ## TM1Service.re_authenticate
-__re_authenticate__()
-<dl class="classmethod">
+re_authenticate()
+
 ## TM1Service.restore_from_file
-<em class="property">classmethod `__restore_from_file__(`file_name`)
+restore_from_file(`file_name`)
+
 ## TM1Service.save_to_file
-__save_to_file__(`file_name`)
-<dl class="attribute">
+save_to_file(`file_name`)
+
 ## TM1Service.version
-__version__
-<dl class="attribute">
+version
+
 ## TM1Service.whoami
-__whoami__
+whoami
+
 
 ## ViewService
-<em class="property">class `<code class="descclassname">TM1py.</code>__ViewService__(`rest: TM1py.Services.RestService.RestService`)
+class TM1py.ViewService(`rest: TM1py.Services.RestService.RestService`)
+
 **Service to handle Object Updates for cube views (NativeViews and MDXViews)**
 ## ViewService.create
-__create__(`view: Union[TM1py.Objects.MDXView.MDXView, TM1py.Objects.NativeView.NativeView], private: bool = False, **kwargs`) → requests.models.Response
+create(`view: Union[TM1py.Objects.MDXView.MDXView, TM1py.Objects.NativeView.NativeView], private: bool = False, **kwargs`) → requests.models.Response
+
 **create a new view on TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -3292,7 +3715,8 @@ __create__(`view: Union[TM1py.Objects.MDXView.MDXView, TM1py.Objects.NativeView.
 Response
 
 ## ViewService.delete
-__delete__(`cube_name: str`, `view_name: str`, `private: bool = False`, `**kwargs`) → requests.models.Response
+delete(`cube_name: str`, `view_name: str`, `private: bool = False`, `**kwargs`) → requests.models.Response
+
 **Delete an existing view (MDXView or NativeView) on the TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -3304,7 +3728,8 @@ __delete__(`cube_name: str`, `view_name: str`, `private: bool = False`, `**kwarg
 String, the response
 
 ## ViewService.exists
-__exists__(`cube_name: str`, `view_name: str`, `private: bool = None`, `**kwargs`)
+exists(`cube_name: str`, `view_name: str`, `private: bool = None`, `**kwargs`)
+
 **Checks if view exists as private, public or both**
 ## Parameters:
 |Parameter|Description|
@@ -3312,26 +3737,31 @@ __exists__(`cube_name: str`, `view_name: str`, `private: bool = None`, `**kwargs
 |`cube_name`|string, name of the cube|
 |`view_name`|string, name of the view|
 |`private`|boolean, if None: check for private and public|
-<p>:return boolean tuple</p>
+<p>:return boolean tuple  
 
 ## ViewService.get
-__get__(`cube_name: str`, `view_name: str`, `private: bool = False`, `**kwargs`) → TM1py.Objects.View.View
+get(`cube_name: str`, `view_name: str`, `private: bool = False`, `**kwargs`) → TM1py.Objects.View.View
+
 ## ViewService.get_all
-__get_all__(`cube_name: str`, `include_elements: bool = True`, `**kwargs`) → Tuple[List[TM1py.Objects.View.View], List[TM1py.Objects.View.View]]
-<dd><p>Get all public and private views from cube.
+get_all(`cube_name: str`, `include_elements: bool = True`, `**kwargs`) → Tuple[List[TM1py.Objects.View.View], List[TM1py.Objects.View.View]]
+
+**Get all public and private views from cube.**
 :param cube_name: String, name of the cube.
 :param include_elements: false to return view details without elements, faster
-:return: 2 Lists of TM1py.View instances: private views, public views</p>
+Returns:
+2 Lists of TM1py.View instances: private views, public views  
 
 ## ViewService.get_all_names
-__get_all_names__(`cube_name: str`, `**kwargs`) → Tuple[List[str], List[str]]
+get_all_names(`cube_name: str`, `**kwargs`) → Tuple[List[str], List[str]]
+
 <dd>## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`||
 ## Returns:</th><td class="field-body">
 ## ViewService.get_mdx_view
-__get_mdx_view__(`cube_name: str`, `view_name: str`, `private: bool = False`, `**kwargs`) → TM1py.Objects.MDXView.MDXView
+get_mdx_view(`cube_name: str`, `view_name: str`, `private: bool = False`, `**kwargs`) → TM1py.Objects.MDXView.MDXView
+
 **Get an MDXView from TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -3343,7 +3773,8 @@ __get_mdx_view__(`cube_name: str`, `view_name: str`, `private: bool = False`, `*
 instance of TM1py.MDXView
 
 ## ViewService.get_native_view
-__get_native_view__(`cube_name: str`, `view_name: str`, `private=False`, `**kwargs`) → TM1py.Objects.NativeView.NativeView
+get_native_view(`cube_name: str`, `view_name: str`, `private=False`, `**kwargs`) → TM1py.Objects.NativeView.NativeView
+
 **Get a NativeView from TM1 Server**
 ## Parameters:
 |Parameter|Description|
@@ -3355,7 +3786,8 @@ __get_native_view__(`cube_name: str`, `view_name: str`, `private=False`, `**kwar
 instance of TM1py.NativeView
 
 ## ViewService.search_subset_in_native_views
-__search_subset_in_native_views__(`dimension_name: str = None`, `subset_name: str = None`, `cube_name: str = None`, `include_elements: bool = False`, `**kwargs`) → Tuple[List[TM1py.Objects.View.View], List[TM1py.Objects.View.View]]
+search_subset_in_native_views(`dimension_name: str = None`, `subset_name: str = None`, `cube_name: str = None`, `include_elements: bool = False`, `**kwargs`) → Tuple[List[TM1py.Objects.View.View], List[TM1py.Objects.View.View]]
+
 **Get all public and private native views that utilize specified dimension subset**
 ## Parameters:
 |Parameter|Description|
@@ -3368,7 +3800,8 @@ __search_subset_in_native_views__(`dimension_name: str = None`, `subset_name: st
 2 Lists of TM1py.View instances: private views, public views
 
 ## ViewService.update
-__update__(`view: Union[TM1py.Objects.MDXView.MDXView, TM1py.Objects.NativeView.NativeView], private: bool = False, **kwargs`) → requests.models.Response
+update(`view: Union[TM1py.Objects.MDXView.MDXView, TM1py.Objects.NativeView.NativeView], private: bool = False, **kwargs`) → requests.models.Response
+
 **Update an existing view**
 ## Parameters:
 |Parameter|Description|
@@ -3379,7 +3812,8 @@ __update__(`view: Union[TM1py.Objects.MDXView.MDXView, TM1py.Objects.NativeView.
 response
 
 ## ViewService.update_or_create
-__update_or_create__(`view: Union[TM1py.Objects.MDXView.MDXView, TM1py.Objects.NativeView.NativeView], private: bool = False, **kwargs`) → requests.models.Response
+update_or_create(`view: Union[TM1py.Objects.MDXView.MDXView, TM1py.Objects.NativeView.NativeView], private: bool = False, **kwargs`) → requests.models.Response
+
 **update if exists, else create**
 ## Parameters:
 |Parameter|Description|
@@ -3395,48 +3829,51 @@ __update_or_create__(`view: Union[TM1py.Objects.MDXView.MDXView, TM1py.Objects.N
 <div class="section" id="tm1-objects">
 ## TM1 Objects
 ## Annotation
-<em class="property">class `<code class="descclassname">TM1py.</code>__Annotation__(`comment_value: str, object_name: str, dimensional_context: Iterable[str], comment_type: str = 'ANNOTATION', annotation_id: str = None, text: str = '', creator: str = None, created: str = None, last_updated_by: str = None, last_updated: str = None`)
+class TM1py.Annotation(`comment_value: str, object_name: str, dimensional_context: Iterable[str], comment_type: str = 'ANNOTATION', annotation_id: str = None, text: str = '', creator: str = None, created: str = None, last_updated_by: str = None, last_updated: str = None`)
+
 **Abtraction of TM1 Annotation**
 ## Notes:
 <li>Class complete, functional and tested.|
 <li>doesn’t cover Attachments though|
-<dl class="attribute">
 ## Annotation.body
-__body__
-<dl class="attribute">
+body
+
 ## Annotation.body_as_dict
-__body_as_dict__
-<dl class="attribute">
+body_as_dict
+
 ## Annotation.comment_value
-__comment_value__
+comment_value
+
 ## Annotation.construct_body_for_post
-__construct_body_for_post__(`cube_dimensions`) → Dict[KT, VT]
-<dl class="attribute">
+construct_body_for_post(`cube_dimensions`) → Dict[KT, VT]
+
 ## Annotation.created
-__created__
-<dl class="attribute">
+created
+
 ## Annotation.dimensional_context
-__dimensional_context__
-<dl class="classmethod">
+dimensional_context
+
 ## Annotation.from_json
-<em class="property">classmethod `__from_json__(`annotation_as_json: str`) → TM1py.Objects.Annotation.Annotation
+from_json(`annotation_as_json: str`) → TM1py.Objects.Annotation.Annotation
+
 **Alternative constructor**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`annotation_as_json`|String, JSON|
 ## Returns:</th><td class="field-body">instance of TM1py.Process
-<dl class="attribute">
 ## Annotation.id
-__id__
-<dl class="attribute">
+id
+
 ## Annotation.last_updated
-__last_updated__
-<dl class="attribute">
+last_updated
+
 ## Annotation.last_updated_by
-__last_updated_by__
+last_updated_by
+
 ## Annotation.move
-__move__(`dimension_order: Iterable[str], dimension: str, target_element: str, source_element: str = None`)
+move(`dimension_order: Iterable[str], dimension: str, target_element: str, source_element: str = None`)
+
 **Move annotation on given dimension from source_element to target_element**
 ## Parameters:
 |Parameter|Description|
@@ -3448,504 +3885,555 @@ __move__(`dimension_order: Iterable[str], dimension: str, target_element: str, s
 ## Returns: 
 
 
-<dl class="attribute">
 ## Annotation.object_name
-__object_name__
-<dl class="attribute">
+object_name
+
 ## Annotation.text
-__text__
+text
+
 
 ## Application
-<em class="property">class `<code class="descclassname">TM1py.</code>__Application__(`path: str, name: str, application_type: Union[TM1py.Objects.Application.ApplicationTypes, str]`)
-<dd><dl class="attribute">
-## Application.application_id
-__application_id__
-<dl class="attribute">
+class TM1py.Application(`path: str, name: str, application_type: Union[TM1py.Objects.Application.ApplicationTypes, str]`)
+
+<dd>## Application.application_id
+application_id
+
 ## Application.body
-__body__
-<dl class="attribute">
+body
+
 ## Application.body_as_dict
-__body_as_dict__
+body_as_dict
+
 
 ## Chore
-<em class="property">class `<code class="descclassname">TM1py.</code>__Chore__(`name: str, start_time: TM1py.Objects.ChoreStartTime.ChoreStartTime, dst_sensitivity: bool, active: bool, execution_mode: str, frequency: TM1py.Objects.ChoreFrequency.ChoreFrequency, tasks: Iterable[TM1py.Objects.ChoreTask.ChoreTask]`)
+class TM1py.Chore(`name: str, start_time: TM1py.Objects.ChoreStartTime.ChoreStartTime, dst_sensitivity: bool, active: bool, execution_mode: str, frequency: TM1py.Objects.ChoreFrequency.ChoreFrequency, tasks: Iterable[TM1py.Objects.ChoreTask.ChoreTask]`)
+
 **Abstraction of TM1 Chore**
-<dl class="attribute">
 ## Chore.MULTIPLE_COMMIT
-__MULTIPLE_COMMIT__<em class="property"> = 'MultipleCommit'`
-<dl class="attribute">
+MULTIPLE_COMMIT = 'MultipleCommit'`
+
 ## Chore.SINGLE_COMMIT
-__SINGLE_COMMIT__<em class="property"> = 'SingleCommit'`
+SINGLE_COMMIT = 'SingleCommit'`
+
 ## Chore.activate
-__activate__()
-<dl class="attribute">
+activate()
+
 ## Chore.active
-__active__
+active
+
 ## Chore.add_task
-__add_task__(`task: TM1py.Objects.ChoreTask.ChoreTask`)
-<dl class="attribute">
+add_task(`task: TM1py.Objects.ChoreTask.ChoreTask`)
+
 ## Chore.body
-__body__
-<dl class="attribute">
+body
+
 ## Chore.body_as_dict
-__body_as_dict__
+body_as_dict
+
 ## Chore.construct_body
-__construct_body__() → str
-<dd><p>construct self.body (json) from the class attributes
-:return: String, TM1 JSON representation of a chore</p>
+construct_body() → str
+
+**construct self.body (json) from the class attributes**
+Returns:
+String, TM1 JSON representation of a chore  
 
 ## Chore.deactivate
-__deactivate__()
-<dl class="attribute">
+deactivate()
+
 ## Chore.dst_sensitivity
-__dst_sensitivity__
-<dl class="attribute">
+dst_sensitivity
+
 ## Chore.execution_mode
-__execution_mode__
-<dl class="attribute">
+execution_mode
+
 ## Chore.frequency
-__frequency__
-<dl class="classmethod">
+frequency
+
 ## Chore.from_dict
-<em class="property">classmethod `__from_dict__(`chore_as_dict: Dict[KT, VT]`) → TM1py.Objects.Chore.Chore
+from_dict(`chore_as_dict: Dict[KT, VT]`) → TM1py.Objects.Chore.Chore
+
 **Alternative constructor**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`chore_as_dict`|Chore as dict|
 ## Returns:</th><td class="field-body">Chore, an instance of this class
-<dl class="classmethod">
 ## Chore.from_json
-<em class="property">classmethod `__from_json__(`chore_as_json: str`) → TM1py.Objects.Chore.Chore
+from_json(`chore_as_json: str`) → TM1py.Objects.Chore.Chore
+
 **Alternative constructor**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`chore_as_json`|string, JSON. Response of /api/v1/Chores(‘x’)/Tasks?$expand=*|
 ## Returns:</th><td class="field-body">Chore, an instance of this class
-<dl class="attribute">
 ## Chore.name
-__name__
+name
+
 ## Chore.reschedule
-__reschedule__(`days: int = 0`, `hours: int = 0`, `minutes: int = 0`, `seconds: int = 0`)
-<dl class="attribute">
+reschedule(`days: int = 0`, `hours: int = 0`, `minutes: int = 0`, `seconds: int = 0`)
+
 ## Chore.start_time
-__start_time__
-<dl class="attribute">
+start_time
+
 ## Chore.tasks
-__tasks__
+tasks
+
 
 ## ChoreFrequency
-<em class="property">class `<code class="descclassname">TM1py.</code>__ChoreFrequency__(`days: Union[str, int], hours: Union[str, int], minutes: Union[str, int], seconds: Union[str, int]`)
+class TM1py.ChoreFrequency(`days: Union[str, int], hours: Union[str, int], minutes: Union[str, int], seconds: Union[str, int]`)
+
 **Utility class to handle time representation fore Chore Frequency**
-<dl class="attribute">
 ## ChoreFrequency.days
-__days__
-<dl class="attribute">
+days
+
 ## ChoreFrequency.frequency_string
-__frequency_string__
-<dl class="classmethod">
+frequency_string
+
 ## ChoreFrequency.from_string
-<em class="property">classmethod `__from_string__(`frequency_string: str`) → TM1py.Objects.ChoreFrequency.ChoreFrequency
-<dl class="attribute">
+from_string(`frequency_string: str`) → TM1py.Objects.ChoreFrequency.ChoreFrequency
+
 ## ChoreFrequency.hours
-__hours__
-<dl class="attribute">
+hours
+
 ## ChoreFrequency.minutes
-__minutes__
-<dl class="attribute">
+minutes
+
 ## ChoreFrequency.seconds
-__seconds__
+seconds
+
 
 ## ChoreStartTime
-<em class="property">class `<code class="descclassname">TM1py.</code>__ChoreStartTime__(`year: int`, `month: int`, `day: int`, `hour: int`, `minute: int`, `second: int`, `tz: str = None`)
+class TM1py.ChoreStartTime(`year: int`, `month: int`, `day: int`, `hour: int`, `minute: int`, `second: int`, `tz: str = None`)
+
 **Utility class to handle time representation for Chore Start Time**
 ## ChoreStartTime.add
-__add__(`days: int = 0`, `hours: int = 0`, `minutes: int = 0`, `seconds: int = 0`)
-<dl class="attribute">
+add(`days: int = 0`, `hours: int = 0`, `minutes: int = 0`, `seconds: int = 0`)
+
 ## ChoreStartTime.datetime
-__datetime__
-<dl class="classmethod">
+datetime
+
 ## ChoreStartTime.from_string
-<em class="property">classmethod `__from_string__(`start_time_string: str`) → TM1py.Objects.ChoreStartTime.ChoreStartTime
+from_string(`start_time_string: str`) → TM1py.Objects.ChoreStartTime.ChoreStartTime
+
 ## ChoreStartTime.set_time
-__set_time__(`year: int = None`, `month: int = None`, `day: int = None`, `hour: int = None`, `minute: int = None`, `second: int = None`)
-<dl class="attribute">
+set_time(`year: int = None`, `month: int = None`, `day: int = None`, `hour: int = None`, `minute: int = None`, `second: int = None`)
+
 ## ChoreStartTime.start_time_string
-__start_time_string__
+start_time_string
+
 ## ChoreStartTime.subtract
-__subtract__(`days: int = 0`, `hours: int = 0`, `minutes: int = 0`, `seconds: int = 0`)
+subtract(`days: int = 0`, `hours: int = 0`, `minutes: int = 0`, `seconds: int = 0`)
+
 
 ## ChoreTask
-<em class="property">class `<code class="descclassname">TM1py.</code>__ChoreTask__(`step: int, process_name: str, parameters: List[Dict[str, str]]`)
+class TM1py.ChoreTask(`step: int, process_name: str, parameters: List[Dict[str, str]]`)
+
 **Abstraction of a Chore Task**
 <p>A Chore task always conistst of
-- The step integer ID: it’s order in the execution plan.</p>
+- The step integer ID: it’s order in the execution plan.  
 <blockquote>
 <div>1 to n, where n is the last Process in the Chore</blockquote>
 <ul class="simple">
 <li>The name of the process to execute|
 <li>The parameters for the process|
-<dl class="attribute">
 ## ChoreTask.body
-__body__
-<dl class="attribute">
+body
+
 ## ChoreTask.body_as_dict
-__body_as_dict__
-<dl class="classmethod">
+body_as_dict
+
 ## ChoreTask.from_dict
-<em class="property">classmethod `__from_dict__(`chore_task_as_dict: Dict[KT, VT]`)
-<dl class="attribute">
+from_dict(`chore_task_as_dict: Dict[KT, VT]`)
+
 ## ChoreTask.parameters
-__parameters__
-<dl class="attribute">
+parameters
+
 ## ChoreTask.process_name
-__process_name__
-<dl class="attribute">
+process_name
+
 ## ChoreTask.step
-__step__
+step
+
 
 ## Cube
-<em class="property">class `<code class="descclassname">TM1py.</code>__Cube__(`name: str, dimensions: Iterable[str], rules: Union[str, TM1py.Objects.Rules.Rules, None] = None`)
+class TM1py.Cube(`name: str, dimensions: Iterable[str], rules: Union[str, TM1py.Objects.Rules.Rules, None] = None`)
+
 **Abstraction of a TM1 Cube**
-<dl class="attribute">
 ## Cube.body
-__body__
-<dl class="attribute">
+body
+
 ## Cube.dimensions
-__dimensions__
-<dl class="attribute">
+dimensions
+
 ## Cube.feedstrings
-__feedstrings__
-<dl class="classmethod">
+feedstrings
+
 ## Cube.from_dict
-<em class="property">classmethod `__from_dict__(`cube_as_dict: Dict[KT, VT]`) → TM1py.Objects.Cube.Cube
+from_dict(`cube_as_dict: Dict[KT, VT]`) → TM1py.Objects.Cube.Cube
+
 **Alternative constructor**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_as_dict`|user as dict|
 ## Returns:</th><td class="field-body">user, an instance of this class
-<dl class="classmethod">
 ## Cube.from_json
-<em class="property">classmethod `__from_json__(`cube_as_json: str`) → TM1py.Objects.Cube.Cube
+from_json(`cube_as_json: str`) → TM1py.Objects.Cube.Cube
+
 **Alternative constructor**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_as_json`|user as JSON string|
 ## Returns:</th><td class="field-body">cube, an instance of this class
-<dl class="attribute">
 ## Cube.has_rules
-__has_rules__
-<dl class="attribute">
+has_rules
+
 ## Cube.name
-__name__
-<dl class="attribute">
+name
+
 ## Cube.rules
-__rules__
-<dl class="attribute">
+rules
+
 ## Cube.skipcheck
-__skipcheck__
-<dl class="attribute">
+skipcheck
+
 ## Cube.undefvals
-__undefvals__
+undefvals
+
 
 ## Dimension
-<em class="property">class `<code class="descclassname">TM1py.</code>__Dimension__(`name: str`, `hierarchies: Optional[Iterable[TM1py.Objects.Hierarchy.Hierarchy]] = None`)
+class TM1py.Dimension(`name: str`, `hierarchies: Optional[Iterable[TM1py.Objects.Hierarchy.Hierarchy]] = None`)
+
 **Abstraction of TM1 Dimension**
-<p>A Dimension is a container for hierarchies.</p>
+<p>A Dimension is a container for hierarchies.  
 ## Dimension.add_hierarchy
-__add_hierarchy__(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`)
-<dl class="attribute">
+add_hierarchy(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`)
+
 ## Dimension.body
-__body__
-<dl class="attribute">
+body
+
 ## Dimension.body_as_dict
-__body_as_dict__
+body_as_dict
+
 ## Dimension.contains_hierarchy
-__contains_hierarchy__(`hierarchy_name: str`) → bool
-<dl class="attribute">
+contains_hierarchy(`hierarchy_name: str`) → bool
+
 ## Dimension.default_hierarchy
-__default_hierarchy__
-<dl class="classmethod">
+default_hierarchy
+
 ## Dimension.from_dict
-<em class="property">classmethod `__from_dict__(`dimension_as_dict: Dict[KT, VT]`) → TM1py.Objects.Dimension.Dimension
-<dl class="classmethod">
+from_dict(`dimension_as_dict: Dict[KT, VT]`) → TM1py.Objects.Dimension.Dimension
+
 ## Dimension.from_json
-<em class="property">classmethod `__from_json__(`dimension_as_json: str`) → TM1py.Objects.Dimension.Dimension
+from_json(`dimension_as_json: str`) → TM1py.Objects.Dimension.Dimension
+
 ## Dimension.get_hierarchy
-__get_hierarchy__(`hierarchy_name: str`) → TM1py.Objects.Hierarchy.Hierarchy
-<dl class="attribute">
+get_hierarchy(`hierarchy_name: str`) → TM1py.Objects.Hierarchy.Hierarchy
+
 ## Dimension.hierarchies
-__hierarchies__
-<dl class="attribute">
+hierarchies
+
 ## Dimension.hierarchy_names
-__hierarchy_names__
-<dl class="attribute">
+hierarchy_names
+
 ## Dimension.name
-__name__
+name
+
 ## Dimension.remove_hierarchy
-__remove_hierarchy__(`hierarchy_name: str`)
-<dl class="attribute">
+remove_hierarchy(`hierarchy_name: str`)
+
 ## Dimension.unique_name
-__unique_name__
+unique_name
+
 
 ## Element
-<em class="property">class `<code class="descclassname">TM1py.</code>__Element__(`name, element_type: Union[TM1py.Objects.Element.Element.Types, str], attributes: List[str] = None, unique_name: str = None, index: int = None`)
-**Abstraction of TM1 Element**
-<dl class="attribute">
-## Element.ELEMENT_ATTRIBUTES_PREFIX
-__ELEMENT_ATTRIBUTES_PREFIX__<em class="property"> = '}ElementAttributes_'`
-## Element.Types
-<em class="property">class `__Types__
-**An enumeration.**
-<dl class="attribute">
-## Element.Types.CONSOLIDATED
-__CONSOLIDATED__<em class="property"> = 3`
-<dl class="attribute">
-## Element.Types.NUMERIC
-__NUMERIC__<em class="property"> = 1`
-<dl class="attribute">
-## Element.Types.STRING
-__STRING__<em class="property"> = 2`
+class TM1py.Element(`name, element_type: Union[TM1py.Objects.Element.Element.Types, str], attributes: List[str] = None, unique_name: str = None, index: int = None`)
 
-<dl class="attribute">
+**Abstraction of TM1 Element**
+## Element.ELEMENT_ATTRIBUTES_PREFIX
+ELEMENT_ATTRIBUTES_PREFIX = '}ElementAttributes_'`
+
+## Element.Types
+class Types
+
+**An enumeration.**
+## Element.Types.CONSOLIDATED
+CONSOLIDATED = 3`
+
+## Element.Types.NUMERIC
+NUMERIC = 1`
+
+## Element.Types.STRING
+STRING = 2`
+
+
 ## Element.body
-__body__
-<dl class="attribute">
+body
+
 ## Element.body_as_dict
-__body_as_dict__
-<dl class="attribute">
+body_as_dict
+
 ## Element.element_attributes
-__element_attributes__
-<dl class="attribute">
+element_attributes
+
 ## Element.element_type
-__element_type__
+element_type
+
 <dl class="staticmethod">
 ## Element.from_dict
-<em class="property">static `__from_dict__(`element_as_dict: Dict[KT, VT]`) → TM1py.Objects.Element.Element
-<dl class="attribute">
+static `from_dict(`element_as_dict: Dict[KT, VT]`) → TM1py.Objects.Element.Element
+
 ## Element.index
-__index__
-<dl class="attribute">
+index
+
 ## Element.name
-__name__
-<dl class="attribute">
+name
+
 ## Element.unique_name
-__unique_name__
+unique_name
+
 
 ## ElementAttribute
-<em class="property">class `<code class="descclassname">TM1py.</code>__ElementAttribute__(`name: str, attribute_type: Union[TM1py.Objects.ElementAttribute.ElementAttribute.Types, str]`)
+class TM1py.ElementAttribute(`name: str, attribute_type: Union[TM1py.Objects.ElementAttribute.ElementAttribute.Types, str]`)
+
 **Abstraction of TM1 Element Attributes**
 ## ElementAttribute.Types
-<em class="property">class `__Types__
-**An enumeration.**
-<dl class="attribute">
-## ElementAttribute.Types.ALIAS
-__ALIAS__<em class="property"> = 3`
-<dl class="attribute">
-## ElementAttribute.Types.NUMERIC
-__NUMERIC__<em class="property"> = 1`
-<dl class="attribute">
-## ElementAttribute.Types.STRING
-__STRING__<em class="property"> = 2`
+class Types
 
-<dl class="attribute">
+**An enumeration.**
+## ElementAttribute.Types.ALIAS
+ALIAS = 3`
+
+## ElementAttribute.Types.NUMERIC
+NUMERIC = 1`
+
+## ElementAttribute.Types.STRING
+STRING = 2`
+
+
 ## ElementAttribute.attribute_type
-__attribute_type__
-<dl class="attribute">
+attribute_type
+
 ## ElementAttribute.body
-__body__
-<dl class="attribute">
+body
+
 ## ElementAttribute.body_as_dict
-__body_as_dict__
-<dl class="classmethod">
+body_as_dict
+
 ## ElementAttribute.from_dict
-<em class="property">classmethod `__from_dict__(`element_attribute_as_dict: Dict[KT, VT]`) → TM1py.Objects.ElementAttribute.ElementAttribute
-<dl class="classmethod">
+from_dict(`element_attribute_as_dict: Dict[KT, VT]`) → TM1py.Objects.ElementAttribute.ElementAttribute
+
 ## ElementAttribute.from_json
-<em class="property">classmethod `__from_json__(`element_attribute_as_json: str`) → TM1py.Objects.ElementAttribute.ElementAttribute
-<dl class="attribute">
+from_json(`element_attribute_as_json: str`) → TM1py.Objects.ElementAttribute.ElementAttribute
+
 ## ElementAttribute.name
-__name__
+name
+
 
 ## Git
-<em class="property">class `<code class="descclassname">TM1py.</code>__Git__(`url: str`, `deployment: str`, `force: bool`, `deployed_commit: TM1py.Objects.GitCommit.GitCommit`, `remote: TM1py.Objects.GitRemote.GitRemote`, `config: dict = None`)
+class TM1py.Git(`url: str`, `deployment: str`, `force: bool`, `deployed_commit: TM1py.Objects.GitCommit.GitCommit`, `remote: TM1py.Objects.GitRemote.GitRemote`, `config: dict = None`)
+
 **Abstraction of Git object**
-<dl class="attribute">
 ## Git.config
-__config__
-<dl class="attribute">
+config
+
 ## Git.deployed_commit
-__deployed_commit__
-<dl class="attribute">
+deployed_commit
+
 ## Git.deployment
-__deployment__
-<dl class="attribute">
+deployment
+
 ## Git.force
-__force__
-<dl class="classmethod">
+force
+
 ## Git.from_dict
-<em class="property">classmethod `__from_dict__(`json_response: Dict[KT, VT]`) → TM1py.Objects.Git.Git
-<dl class="attribute">
+from_dict(`json_response: Dict[KT, VT]`) → TM1py.Objects.Git.Git
+
 ## Git.remote
-__remote__
-<dl class="attribute">
+remote
+
 ## Git.url
-__url__
+url
+
 
 ## GitCommit
-<em class="property">class `<code class="descclassname">TM1py.</code>__GitCommit__(`commit_id: str`, `summary: str`, `author: str`)
+class TM1py.GitCommit(`commit_id: str`, `summary: str`, `author: str`)
+
 **Abstraction of Git Commit**
-<dl class="attribute">
 ## GitCommit.author
-__author__
-<dl class="attribute">
+author
+
 ## GitCommit.commit_id
-__commit_id__
-<dl class="attribute">
+commit_id
+
 ## GitCommit.summary
-__summary__
+summary
+
 
 ## GitPlan
-<em class="property">class `<code class="descclassname">TM1py.</code>__GitPlan__(`plan_id: str`, `branch: str`, `force: bool`)
+class TM1py.GitPlan(`plan_id: str`, `branch: str`, `force: bool`)
+
 **Base GitPlan abstraction**
-<dl class="attribute">
 ## GitPlan.branch
-__branch__
-<dl class="attribute">
+branch
+
 ## GitPlan.force
-__force__
-<dl class="attribute">
+force
+
 ## GitPlan.plan_id
-__plan_id__
+plan_id
+
 
 ## GitRemote
-<em class="property">class `<code class="descclassname">TM1py.</code>__GitRemote__(`connected: bool, branches: List[str], tags: List[str]`)
+class TM1py.GitRemote(`connected: bool, branches: List[str], tags: List[str]`)
+
 **Abstraction of GitRemote**
-<dl class="attribute">
 ## GitRemote.branches
-__branches__
-<dl class="attribute">
+branches
+
 ## GitRemote.connected
-__connected__
-<dl class="attribute">
+connected
+
 ## GitRemote.tags
-__tags__
+tags
+
 
 ## Hierarchy
-<em class="property">class `<code class="descclassname">TM1py.</code>__Hierarchy__(`name: str`, `dimension_name: str`, `elements: Optional[Iterable[Element]] = None`, `element_attributes: Optional[Iterable[ElementAttribute]] = None`, `edges: Optional[Dict] = None`, `subsets: Optional[Iterable[str]] = None`, `structure: Optional[int] = None`, `default_member: Optional[str] = None`)
-<dd><p>Abstraction of TM1 Hierarchy
-Requires reference to a Dimension</p>
+class TM1py.Hierarchy(`name: str`, `dimension_name: str`, `elements: Optional[Iterable[Element]] = None`, `element_attributes: Optional[Iterable[ElementAttribute]] = None`, `edges: Optional[Dict] = None`, `subsets: Optional[Iterable[str]] = None`, `structure: Optional[int] = None`, `default_member: Optional[str] = None`)
+
+**Abstraction of TM1 Hierarchy**
+Requires reference to a Dimension  
 <p>Elements modeled as a Dictionary where key is the element name and value an instance of TM1py.Element
-{</p>
+{  
 <blockquote>
 <div>‘US’: instance of TM1py.Element,
 ‘CN’: instance of TM1py.Element,
 ‘AU’: instance of TM1py.Element</blockquote>
-<p>}</p>
-<p>ElementAttributes of type TM1py.Objects.ElementAttribute</p>
+<p>}  
+<p>ElementAttributes of type TM1py.Objects.ElementAttribute  
 <p>Edges are represented as a TM1py.Utils.CaseAndSpaceInsensitiveTupleDict: 
-{</p>
+{  
 <blockquote>
 <div>(parent1, component1) : 10,
 (parent1, component2) : 30</blockquote>
-<p>}</p>
-<p>Subsets is list of type TM1py.Subset</p>
+<p>}  
+<p>Subsets is list of type TM1py.Subset  
 ## Hierarchy.add_component
-__add_component__(`parent_name: str`, `component_name: str`, `weight: int`)
+add_component(`parent_name: str`, `component_name: str`, `weight: int`)
+
 ## Hierarchy.add_edge
-__add_edge__(`parent: str`, `component: str`, `weight: int`)
+add_edge(`parent: str`, `component: str`, `weight: int`)
+
 ## Hierarchy.add_element
-__add_element__(`element_name: str, element_type: Union[str, TM1py.Objects.Element.Element.Types]`)
+add_element(`element_name: str, element_type: Union[str, TM1py.Objects.Element.Element.Types]`)
+
 ## Hierarchy.add_element_attribute
-__add_element_attribute__(`name: str`, `attribute_type: str`)
-<dl class="attribute">
+add_element_attribute(`name: str`, `attribute_type: str`)
+
 ## Hierarchy.balanced
-__balanced__
-<dl class="attribute">
+balanced
+
 ## Hierarchy.body
-__body__
-<dl class="attribute">
+body
+
 ## Hierarchy.body_as_dict
-__body_as_dict__
+body_as_dict
+
 ## Hierarchy.contains_element
-__contains_element__(`element_name: str`) → bool
-<dl class="attribute">
+contains_element(`element_name: str`) → bool
+
 ## Hierarchy.default_member
-__default_member__
-<dl class="attribute">
+default_member
+
 ## Hierarchy.dimension_name
-__dimension_name__
-<dl class="attribute">
+dimension_name
+
 ## Hierarchy.edges
-__edges__
-<dl class="attribute">
+edges
+
 ## Hierarchy.element_attributes
-__element_attributes__
-<dl class="attribute">
+element_attributes
+
 ## Hierarchy.elements
-__elements__
-<dl class="classmethod">
+elements
+
 ## Hierarchy.from_dict
-<em class="property">classmethod `__from_dict__(`hierarchy_as_dict: Dict[KT, VT], dimension_name: str = None`) → TM1py.Objects.Hierarchy.Hierarchy
+from_dict(`hierarchy_as_dict: Dict[KT, VT], dimension_name: str = None`) → TM1py.Objects.Hierarchy.Hierarchy
+
 ## Hierarchy.get_ancestors
-__get_ancestors__(`element_name: str`, `recursive: bool = False`) → Set[TM1py.Objects.Element.Element]
+get_ancestors(`element_name: str`, `recursive: bool = False`) → Set[TM1py.Objects.Element.Element]
+
 ## Hierarchy.get_descendant_edges
-__get_descendant_edges__(`element_name: str`, `recursive: bool = False`) → Dict[KT, VT]
+get_descendant_edges(`element_name: str`, `recursive: bool = False`) → Dict[KT, VT]
+
 ## Hierarchy.get_descendants
-__get_descendants__(`element_name: str`, `recursive: bool = False`, `leaves_only=False`) → Set[TM1py.Objects.Element.Element]
+get_descendants(`element_name: str`, `recursive: bool = False`, `leaves_only=False`) → Set[TM1py.Objects.Element.Element]
+
 ## Hierarchy.get_element
-__get_element__(`element_name: str`) → TM1py.Objects.Element.Element
-<dl class="attribute">
+get_element(`element_name: str`) → TM1py.Objects.Element.Element
+
 ## Hierarchy.name
-__name__
+name
+
 ## Hierarchy.remove_all_edges
-__remove_all_edges__()
+remove_all_edges()
+
 ## Hierarchy.remove_all_elements
-__remove_all_elements__()
+remove_all_elements()
+
 ## Hierarchy.remove_edge
-__remove_edge__(`parent: str`, `component: str`)
+remove_edge(`parent: str`, `component: str`)
+
 ## Hierarchy.remove_edges
-__remove_edges__(`edges: Iterable[Tuple[str, str]]`)
+remove_edges(`edges: Iterable[Tuple[str, str]]`)
+
 ## Hierarchy.remove_edges_related_to_element
-__remove_edges_related_to_element__(`element_name: str`)
+remove_edges_related_to_element(`element_name: str`)
+
 ## Hierarchy.remove_element
-__remove_element__(`element_name: str`)
+remove_element(`element_name: str`)
+
 ## Hierarchy.remove_element_attribute
-__remove_element_attribute__(`name: str`)
-<dl class="attribute">
+remove_element_attribute(`name: str`)
+
 ## Hierarchy.subsets
-__subsets__
+subsets
+
 ## Hierarchy.update_edge
-__update_edge__(`parent: str`, `component: str`, `weight: int`)
+update_edge(`parent: str`, `component: str`, `weight: int`)
+
 ## Hierarchy.update_element
-__update_element__(`element_name: str, element_type: Union[str, TM1py.Objects.Element.Element.Types]`)
+update_element(`element_name: str, element_type: Union[str, TM1py.Objects.Element.Element.Types]`)
+
 
 ## MDXView
-<em class="property">class `<code class="descclassname">TM1py.</code>__MDXView__(`cube_name: str`, `view_name: str`, `MDX: str`)
+class TM1py.MDXView(`cube_name: str`, `view_name: str`, `MDX: str`)
+
 **Abstraction on TM1 MDX view**
-<p>IMPORTANT. MDXViews can’t be seen through the old TM1 clients (Archict, Perspectives). They do exist though!</p>
-<dl class="attribute">
+<p>IMPORTANT. MDXViews can’t be seen through the old TM1 clients (Archict, Perspectives). They do exist though!  
 ## MDXView.MDX
-__MDX__
-<dl class="attribute">
+MDX
+
 ## MDXView.body
-__body__
+body
+
 ## MDXView.construct_body
-__construct_body__() → str
-<dl class="classmethod">
+construct_body() → str
+
 ## MDXView.from_dict
-<em class="property">classmethod `__from_dict__(`view_as_dict: Dict[KT, VT], cube_name: str = None`) → TM1py.Objects.MDXView.MDXView
-<dl class="classmethod">
+from_dict(`view_as_dict: Dict[KT, VT], cube_name: str = None`) → TM1py.Objects.MDXView.MDXView
+
 ## MDXView.from_json
-<em class="property">classmethod `__from_json__(`view_as_json: str`, `cube_name: Optional[str] = None`) → TM1py.Objects.MDXView.MDXView
-<dl class="attribute">
+from_json(`view_as_json: str`, `cube_name: Optional[str] = None`) → TM1py.Objects.MDXView.MDXView
+
 ## MDXView.mdx
-__mdx__
+mdx
+
 ## MDXView.substitute_title
-__substitute_title__(`dimension: str`, `hierarchy: str`, `element: str`)
+substitute_title(`dimension: str`, `hierarchy: str`, `element: str`)
+
 **dimension and hierarchy name are space sensitive!**
 ## Parameters:
 |Parameter|Description|
@@ -3958,13 +4446,15 @@ __substitute_title__(`dimension: str`, `hierarchy: str`, `element: str`)
 
 
 ## NativeView
-<em class="property">class `<code class="descclassname">TM1py.</code>__NativeView__(`cube_name: str`, `view_name: str`, `suppress_empty_columns: Optional[bool] = False`, `suppress_empty_rows: Optional[bool] = False`, `format_string: Optional[str] = '0.#########'`, `titles: Optional[Iterable[TM1py.Objects.Axis.ViewTitleSelection]] = None`, `columns: Optional[Iterable[TM1py.Objects.Axis.ViewAxisSelection]] = None`, `rows: Optional[Iterable[TM1py.Objects.Axis.ViewAxisSelection]] = None`)
+class TM1py.NativeView(`cube_name: str`, `view_name: str`, `suppress_empty_columns: Optional[bool] = False`, `suppress_empty_rows: Optional[bool] = False`, `format_string: Optional[str] = '0.#########'`, `titles: Optional[Iterable[TM1py.Objects.Axis.ViewTitleSelection]] = None`, `columns: Optional[Iterable[TM1py.Objects.Axis.ViewAxisSelection]] = None`, `rows: Optional[Iterable[TM1py.Objects.Axis.ViewAxisSelection]] = None`)
+
 **Abstraction of TM1 NativeView (classic cube view)**
-## Notes:</th><td class="field-body">Complete, functional and tested<dl class="attribute">
-## NativeView.MDX
-__MDX__
+## Notes:</th><td class="field-body">Complete, functional and tested## NativeView.MDX
+MDX
+
 ## NativeView.add_column
-__add_column__(`dimension_name: str`, `subset: Union[TM1py.Objects.Subset.Subset`, `TM1py.Objects.Subset.AnonymousSubset] = None`)
+add_column(`dimension_name: str`, `subset: Union[TM1py.Objects.Subset.Subset`, `TM1py.Objects.Subset.AnonymousSubset] = None`)
+
 **Add Dimension or Subset to the column-axis**
 ## Parameters:
 |Parameter|Description|
@@ -3975,7 +4465,8 @@ __add_column__(`dimension_name: str`, `subset: Union[TM1py.Objects.Subset.Subset
 
 
 ## NativeView.add_row
-__add_row__(`dimension_name: str`, `subset: TM1py.Objects.Subset.Subset = None`)
+add_row(`dimension_name: str`, `subset: TM1py.Objects.Subset.Subset = None`)
+
 **Add Dimension or Subset to the row-axis**
 ## Parameters:
 |Parameter|Description|
@@ -3986,7 +4477,8 @@ __add_row__(`dimension_name: str`, `subset: TM1py.Objects.Subset.Subset = None`)
 
 
 ## NativeView.add_title
-__add_title__(`dimension_name: str`, `selection: str`, `subset: Union[TM1py.Objects.Subset.Subset`, `TM1py.Objects.Subset.AnonymousSubset] = None`)
+add_title(`dimension_name: str`, `selection: str`, `subset: Union[TM1py.Objects.Subset.Subset`, `TM1py.Objects.Subset.AnonymousSubset] = None`)
+
 **Add subset and element to the titles-axis**
 ## Parameters:
 |Parameter|Description|
@@ -3997,38 +4489,39 @@ __add_title__(`dimension_name: str`, `selection: str`, `subset: Union[TM1py.Obje
 ## Returns: 
 
 
-<dl class="attribute">
 ## NativeView.as_MDX
-__as_MDX__
-<dd><p>Build a valid MDX Query from an Existing cubeview. 
+as_MDX
+
+**Build a valid MDX Query from an Existing cubeview. **
 Takes Zero suppression into account. 
 Throws an Exception when no elements are place on the columns.
-Subsets are referenced in the result-MDX through the TM1SubsetToSet Function</p>
+Subsets are referenced in the result-MDX through the TM1SubsetToSet Function  
 ## Returns:</th><td class="field-body">String, the MDX Query
-<dl class="attribute">
 ## NativeView.body
-__body__
-<dl class="attribute">
+body
+
 ## NativeView.columns
-__columns__
-<dl class="attribute">
+columns
+
 ## NativeView.format_string
-__format_string__
-<dl class="classmethod">
+format_string
+
 ## NativeView.from_dict
-<em class="property">classmethod `__from_dict__(`view_as_dict: Dict[KT, VT], cube_name: str = None`) → TM1py.Objects.NativeView.NativeView
-<dl class="classmethod">
+from_dict(`view_as_dict: Dict[KT, VT], cube_name: str = None`) → TM1py.Objects.NativeView.NativeView
+
 ## NativeView.from_json
-<em class="property">classmethod `__from_json__(`view_as_json: str`, `cube_name: Optional[str] = None`) → TM1py.Objects.NativeView.NativeView
-<dd><p>Alternative constructor
+from_json(`view_as_json: str`, `cube_name: Optional[str] = None`) → TM1py.Objects.NativeView.NativeView
+
+**Alternative constructor**
 ## Parameters:
 <div><cite>view_as_json</cite> : string, JSON</blockquote>
 ## Returns:</th><td class="field-body"><cite>View</cite> : an instance of this class
-<dl class="attribute">
 ## NativeView.mdx
-__mdx__
+mdx
+
 ## NativeView.remove_column
-__remove_column__(`dimension_name: str`)
+remove_column(`dimension_name: str`)
+
 **remove dimension from the column axis**
 ## Parameters:
 |Parameter|Description|
@@ -4036,7 +4529,8 @@ __remove_column__(`dimension_name: str`)
 |`dimension_name`||
 ## Returns:</th><td class="field-body">
 ## NativeView.remove_row
-__remove_row__(`dimension_name: str`)
+remove_row(`dimension_name: str`)
+
 **remove dimension from the row axis**
 ## Parameters:
 |Parameter|Description|
@@ -4044,52 +4538,57 @@ __remove_row__(`dimension_name: str`)
 |`dimension_name`||
 ## Returns:</th><td class="field-body">
 ## NativeView.remove_title
-__remove_title__(`dimension_name: str`)
+remove_title(`dimension_name: str`)
+
 **Remove dimension from the titles-axis**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`|name of the dimension.|
 ## Returns:</th><td class="field-body">
-<dl class="attribute">
 ## NativeView.rows
-__rows__
+rows
+
 ## NativeView.substitute_title
-__substitute_title__(`dimension: str`, `element: str`)
-<dl class="attribute">
+substitute_title(`dimension: str`, `element: str`)
+
 ## NativeView.suppress_empty_cells
-__suppress_empty_cells__
-<dl class="attribute">
+suppress_empty_cells
+
 ## NativeView.suppress_empty_columns
-__suppress_empty_columns__
-<dl class="attribute">
+suppress_empty_columns
+
 ## NativeView.suppress_empty_rows
-__suppress_empty_rows__
-<dl class="attribute">
+suppress_empty_rows
+
 ## NativeView.titles
-__titles__
+titles
+
 
 ## Process
-<em class="property">class `<code class="descclassname">TM1py.</code>__Process__(`name: str`, `has_security_access: Optional[bool] = False`, `ui_data: str = 'CubeAction=1511x0cDataAction=1503x0cCubeLogChanges=0x0c'`, `parameters: Iterable[T_co] = None`, `variables: Iterable[T_co] = None`, `variables_ui_data: Iterable[T_co] = None`, `prolog_procedure: str = ''`, `metadata_procedure: str = ''`, `data_procedure: str = ''`, `epilog_procedure: str = ''`, `datasource_type: str = 'None'`, `datasource_ascii_decimal_separator: str = '.'`, `datasource_ascii_delimiter_char: str = ';'`, `datasource_ascii_delimiter_type: str = 'Character'`, `datasource_ascii_header_records: int = 1`, `datasource_ascii_quote_character: str = ''`, `datasource_ascii_thousand_separator: str = '`, `'`, `datasource_data_source_name_for_client: str = ''`, `datasource_data_source_name_for_server: str = ''`, `datasource_password: str = ''`, `datasource_user_name: str = ''`, `datasource_query: str = ''`, `datasource_uses_unicode: bool = True`, `datasource_view: str = ''`, `datasource_subset: str = ''`)
+class TM1py.Process(`name: str`, `has_security_access: Optional[bool] = False`, `ui_data: str = 'CubeAction=1511x0cDataAction=1503x0cCubeLogChanges=0x0c'`, `parameters: Iterable[T_co] = None`, `variables: Iterable[T_co] = None`, `variables_ui_data: Iterable[T_co] = None`, `prolog_procedure: str = ''`, `metadata_procedure: str = ''`, `data_procedure: str = ''`, `epilog_procedure: str = ''`, `datasource_type: str = 'None'`, `datasource_ascii_decimal_separator: str = '.'`, `datasource_ascii_delimiter_char: str = ';'`, `datasource_ascii_delimiter_type: str = 'Character'`, `datasource_ascii_header_records: int = 1`, `datasource_ascii_quote_character: str = ''`, `datasource_ascii_thousand_separator: str = '`, `'`, `datasource_data_source_name_for_client: str = ''`, `datasource_data_source_name_for_server: str = ''`, `datasource_password: str = ''`, `datasource_user_name: str = ''`, `datasource_query: str = ''`, `datasource_uses_unicode: bool = True`, `datasource_view: str = ''`, `datasource_subset: str = ''`)
+
 **Abstraction of a TM1 Process.**
-<p>IMPORTANT. doesn’t work with Processes that were generated through the Wizard</p>
-<dl class="attribute">
+<p>IMPORTANT. doesn’t work with Processes that were generated through the Wizard  
 ## Process.AUTO_GENERATED_STATEMENTS
-__AUTO_GENERATED_STATEMENTS__<em class="property"> = '#****Begin: Generated Statements***\r\n#****End: Generated Statements****\r\n'`
-<dl class="attribute">
+AUTO_GENERATED_STATEMENTS = '#****Begin: Generated Statements***\r\n#****End: Generated Statements****\r\n'`
+
 ## Process.BEGIN_GENERATED_STATEMENTS
-__BEGIN_GENERATED_STATEMENTS__<em class="property"> = '#****Begin: Generated Statements***'`
-<dl class="attribute">
+BEGIN_GENERATED_STATEMENTS = '#****Begin: Generated Statements***'`
+
 ## Process.END_GENERATED_STATEMENTS
-__END_GENERATED_STATEMENTS__<em class="property"> = '#****End: Generated Statements****'`
-<dl class="attribute">
+END_GENERATED_STATEMENTS = '#****End: Generated Statements****'`
+
 ## Process.MAX_STATEMENTS
-__MAX_STATEMENTS__<em class="property"> = 16380`
+MAX_STATEMENTS = 16380`
+
 <dl class="staticmethod">
 ## Process.add_generated_string_to_code
-<em class="property">static `__add_generated_string_to_code__(`code: str`) → str
+static `add_generated_string_to_code(`code: str`) → str
+
 ## Process.add_parameter
-__add_parameter__(`name: str, prompt: str, value: Union[str, int, float], parameter_type: Optional[str] = None`)
+add_parameter(`name: str, prompt: str, value: Union[str, int, float], parameter_type: Optional[str] = None`)
+
 <dd>## Parameters:
 |Parameter|Description|
 |---|---|
@@ -4101,7 +4600,8 @@ __add_parameter__(`name: str, prompt: str, value: Union[str, int, float], parame
 
 
 ## Process.add_variable
-__add_variable__(`name: str`, `variable_type: str`)
+add_variable(`name: str`, `variable_type: str`)
+
 **add variable to the process**
 ## Parameters:
 |Parameter|Description|
@@ -4113,213 +4613,222 @@ __add_variable__(`name: str`, `variable_type: str`)
 ## Returns: 
 
 
-<dl class="attribute">
 ## Process.body
-__body__
-<dl class="attribute">
+body
+
 ## Process.data_procedure
-__data_procedure__
-<dl class="attribute">
+data_procedure
+
 ## Process.datasource_ascii_decimal_separator
-__datasource_ascii_decimal_separator__
-<dl class="attribute">
+datasource_ascii_decimal_separator
+
 ## Process.datasource_ascii_delimiter_char
-__datasource_ascii_delimiter_char__
-<dl class="attribute">
+datasource_ascii_delimiter_char
+
 ## Process.datasource_ascii_delimiter_type
-__datasource_ascii_delimiter_type__
-<dl class="attribute">
+datasource_ascii_delimiter_type
+
 ## Process.datasource_ascii_header_records
-__datasource_ascii_header_records__
-<dl class="attribute">
+datasource_ascii_header_records
+
 ## Process.datasource_ascii_quote_character
-__datasource_ascii_quote_character__
-<dl class="attribute">
+datasource_ascii_quote_character
+
 ## Process.datasource_ascii_thousand_separator
-__datasource_ascii_thousand_separator__
-<dl class="attribute">
+datasource_ascii_thousand_separator
+
 ## Process.datasource_data_source_name_for_client
-__datasource_data_source_name_for_client__
-<dl class="attribute">
+datasource_data_source_name_for_client
+
 ## Process.datasource_data_source_name_for_server
-__datasource_data_source_name_for_server__
-<dl class="attribute">
+datasource_data_source_name_for_server
+
 ## Process.datasource_password
-__datasource_password__
-<dl class="attribute">
+datasource_password
+
 ## Process.datasource_query
-__datasource_query__
-<dl class="attribute">
+datasource_query
+
 ## Process.datasource_subset
-__datasource_subset__
-<dl class="attribute">
+datasource_subset
+
 ## Process.datasource_type
-__datasource_type__
-<dl class="attribute">
+datasource_type
+
 ## Process.datasource_user_name
-__datasource_user_name__
-<dl class="attribute">
+datasource_user_name
+
 ## Process.datasource_uses_unicode
-__datasource_uses_unicode__
-<dl class="attribute">
+datasource_uses_unicode
+
 ## Process.datasource_view
-__datasource_view__
+datasource_view
+
 ## Process.drop_parameter_types
-__drop_parameter_types__()
-<dl class="attribute">
+drop_parameter_types()
+
 ## Process.epilog_procedure
-__epilog_procedure__
-<dl class="classmethod">
+epilog_procedure
+
 ## Process.from_dict
-<em class="property">classmethod `__from_dict__(`process_as_dict: Dict[KT, VT]`) → TM1py.Objects.Process.Process
+from_dict(`process_as_dict: Dict[KT, VT]`) → TM1py.Objects.Process.Process
+
 <dd>## Parameters:
 |Parameter|Description|
 |---|---|
 |`process_as_dict`|Dictionary, process as dictionary|
 ## Returns:</th><td class="field-body">an instance of this class
-<dl class="classmethod">
 ## Process.from_json
-<em class="property">classmethod `__from_json__(`process_as_json: str`) → TM1py.Objects.Process.Process
+from_json(`process_as_json: str`) → TM1py.Objects.Process.Process
+
 <dd>## Parameters:
 |Parameter|Description|
 |---|---|
 |`process_as_json`|response of /api/v1/Processes(‘x’)?$expand=*|
 ## Returns:</th><td class="field-body">an instance of this class
-<dl class="attribute">
 ## Process.has_security_access
-__has_security_access__
-<dl class="attribute">
+has_security_access
+
 ## Process.metadata_procedure
-__metadata_procedure__
-<dl class="attribute">
+metadata_procedure
+
 ## Process.name
-__name__
-<dl class="attribute">
+name
+
 ## Process.parameters
-__parameters__
-<dl class="attribute">
+parameters
+
 ## Process.prolog_procedure
-__prolog_procedure__
+prolog_procedure
+
 ## Process.remove_parameter
-__remove_parameter__(`name: str`)
+remove_parameter(`name: str`)
+
 ## Process.remove_variable
-__remove_variable__(`name: str`)
-<dl class="attribute">
+remove_variable(`name: str`)
+
 ## Process.variables
-__variables__
+variables
+
 
 ## Rules
-<em class="property">class `<code class="descclassname">TM1py.</code>__Rules__(`rules: str`)
+class TM1py.Rules(`rules: str`)
+
 **Abstraction of Rules on a cube.**
 <dl class="docutils">
 <dt>rules_analytics</dt>
 <dd>A collection of rulestatements, where each statement is stored in uppercase without linebreaks.
 comments are not included.</dd>
 </dl>
-<dl class="attribute">
 ## Rules.KEYWORDS
-__KEYWORDS__<em class="property"> = ['SKIPCHECK', 'FEEDSTRINGS', 'UNDEFVALS', 'FEEDERS']`
-<dl class="attribute">
+KEYWORDS = ['SKIPCHECK', 'FEEDSTRINGS', 'UNDEFVALS', 'FEEDERS']`
+
 ## Rules.feeder_statements
-__feeder_statements__
-<dl class="attribute">
+feeder_statements
+
 ## Rules.feedstrings
-__feedstrings__
-<dl class="attribute">
+feedstrings
+
 ## Rules.has_feeders
-__has_feeders__
+has_feeders
+
 ## Rules.init_analytics
-__init_analytics__()
-<dl class="attribute">
+init_analytics()
+
 ## Rules.rule_statements
-__rule_statements__
-<dl class="attribute">
+rule_statements
+
 ## Rules.rules_analytics
-__rules_analytics__
-<dl class="attribute">
+rules_analytics
+
 ## Rules.skipcheck
-__skipcheck__
-<dl class="attribute">
+skipcheck
+
 ## Rules.text
-__text__
-<dl class="attribute">
+text
+
 ## Rules.undefvals
-__undefvals__
+undefvals
+
 
 ## Sandbox
-<em class="property">class `<code class="descclassname">TM1py.</code>__Sandbox__(`name: str`, `include_in_sandbox_dimension: bool = True`)
+class TM1py.Sandbox(`name: str`, `include_in_sandbox_dimension: bool = True`)
+
 **Abstraction of a TM1 Sandbox**
-<dl class="attribute">
 ## Sandbox.body
-__body__
-<dl class="classmethod">
+body
+
 ## Sandbox.from_dict
-<em class="property">classmethod `__from_dict__(`sandbox_as_dict: Dict[KT, VT]`) → TM1py.Objects.Sandbox.Sandbox
+from_dict(`sandbox_as_dict: Dict[KT, VT]`) → TM1py.Objects.Sandbox.Sandbox
+
 **Alternative constructor**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`sandbox_as_dict`|user as dict|
 ## Returns:</th><td class="field-body">an instance of this class
-<dl class="classmethod">
 ## Sandbox.from_json
-<em class="property">classmethod `__from_json__(`sandbox_as_json: str`) → TM1py.Objects.Sandbox.Sandbox
+from_json(`sandbox_as_json: str`) → TM1py.Objects.Sandbox.Sandbox
+
 **Alternative constructor**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`sandbox_as_json`|user as JSON string|
 ## Returns:</th><td class="field-body">sandbox, an instance of this class
-<dl class="attribute">
 ## Sandbox.include_in_sandbox_dimension
-__include_in_sandbox_dimension__
-<dl class="attribute">
+include_in_sandbox_dimension
+
 ## Sandbox.name
-__name__
+name
+
 
 ## Server
-<em class="property">class `<code class="descclassname">TM1py.</code>__Server__(`server_as_dict: Dict[KT, VT]`)
+class TM1py.Server(`server_as_dict: Dict[KT, VT]`)
+
 **Abstraction of the TM1 Server**
 ## Notes:</th><td class="field-body">contains the information you get from <a class="reference external" href="http://localhost:5895/api/v1/Servers">http://localhost:5895/api/v1/Servers</a>
 no methods so far
 ## Subset
-<em class="property">class `<code class="descclassname">TM1py.</code>__Subset__(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = None`, `alias: str = None`, `expression: str = None`, `elements: Iterable[str] = None`)
+class TM1py.Subset(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = None`, `alias: str = None`, `expression: str = None`, `elements: Iterable[str] = None`)
+
 **Abstraction of the TM1 Subset (dynamic and static)**
 ## Subset.add_elements
-__add_elements__(`elements: Iterable[str]`)
-<dd><p>add Elements to static subsets
+add_elements(`elements: Iterable[str]`)
+
+**add Elements to static subsets**
 ## Parameters:
 <div><cite>elements</cite> : list of element names</blockquote>
 
-<dl class="attribute">
 ## Subset.alias
-__alias__
-<dl class="attribute">
+alias
+
 ## Subset.body
-__body__
+body
+
 **same logic here as in TM1 : when subset has expression its dynamic, otherwise static**
 
-<dl class="attribute">
 ## Subset.body_as_dict
-__body_as_dict__
+body_as_dict
+
 **same logic here as in TM1 : when subset has expression its dynamic, otherwise static**
 
-<dl class="attribute">
 ## Subset.dimension_name
-__dimension_name__
-<dl class="attribute">
+dimension_name
+
 ## Subset.elements
-__elements__
-<dl class="attribute">
+elements
+
 ## Subset.expression
-__expression__
-<dl class="classmethod">
+expression
+
 ## Subset.from_dict
-<em class="property">classmethod `__from_dict__(`subset_as_dict: Dict[KT, VT]`) → TM1py.Objects.Subset.Subset
-<dl class="classmethod">
+from_dict(`subset_as_dict: Dict[KT, VT]`) → TM1py.Objects.Subset.Subset
+
 ## Subset.from_json
-<em class="property">classmethod `__from_json__(`subset_as_json: str`) → TM1py.Objects.Subset.Subset
-<dd><p>Alternative constructor
+from_json(`subset_as_json: str`) → TM1py.Objects.Subset.Subset
+
+**Alternative constructor**
 ## Parameters:
 <div><dl class="docutils">
 <dt><cite>subset_as_json</cite> <span class="classifier-delimiter">: <span class="classifier">string, JSON</dt>
@@ -4327,163 +4836,178 @@ __expression__
 </dl>
 </blockquote>
 ## Returns:</th><td class="field-body"><cite>Subset</cite> : an instance of this class
-<dl class="attribute">
 ## Subset.hierarchy_name
-__hierarchy_name__
-<dl class="attribute">
+hierarchy_name
+
 ## Subset.is_dynamic
-__is_dynamic__
-<dl class="attribute">
+is_dynamic
+
 ## Subset.is_static
-__is_static__
-<dl class="attribute">
+is_static
+
 ## Subset.name
-__name__
-<dl class="attribute">
+name
+
 ## Subset.type
-__type__
+type
+
 
 ## User
-<em class="property">class `<code class="descclassname">TM1py.</code>__User__(`name: str, groups: Iterable[str], friendly_name: Optional[str] = None, password: Optional[str] = None, user_type: Union[TM1py.Objects.User.UserType, str] = None, enabled: bool = None`)
+class TM1py.User(`name: str, groups: Iterable[str], friendly_name: Optional[str] = None, password: Optional[str] = None, user_type: Union[TM1py.Objects.User.UserType, str] = None, enabled: bool = None`)
+
 **Abstraction of a TM1 User**
 ## User.add_group
-__add_group__(`group_name: str`)
-<dl class="attribute">
-## User.body
-__body__
-## User.construct_body
-__construct_body__() → str
-<dd><p>construct body (json) from the class attributes
-:return: String, TM1 JSON representation of a user</p>
+add_group(`group_name: str`)
 
-<dl class="attribute">
+## User.body
+body
+
+## User.construct_body
+construct_body() → str
+
+**construct body (json) from the class attributes**
+Returns:
+String, TM1 JSON representation of a user  
+
 ## User.enabled
-__enabled__
-<dl class="attribute">
+enabled
+
 ## User.friendly_name
-__friendly_name__
-<dl class="classmethod">
+friendly_name
+
 ## User.from_dict
-<em class="property">classmethod `__from_dict__(`user_as_dict: Dict[KT, VT]`) → TM1py.Objects.User.User
+from_dict(`user_as_dict: Dict[KT, VT]`) → TM1py.Objects.User.User
+
 **Alternative constructor**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`user_as_dict`|user as dict|
 ## Returns:</th><td class="field-body">user, an instance of this class
-<dl class="classmethod">
 ## User.from_json
-<em class="property">classmethod `__from_json__(`user_as_json: str`)
+from_json(`user_as_json: str`)
+
 **Alternative constructor**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`user_as_json`|user as JSON string|
 ## Returns:</th><td class="field-body">user, an instance of this class
-<dl class="attribute">
 ## User.groups
-__groups__
-<dl class="attribute">
+groups
+
 ## User.is_admin
-__is_admin__
-<dl class="attribute">
+is_admin
+
 ## User.name
-__name__
-<dl class="attribute">
+name
+
 ## User.password
-__password__
+password
+
 ## User.remove_group
-__remove_group__(`group_name: str`)
-<dl class="attribute">
+remove_group(`group_name: str`)
+
 ## User.user_type
-__user_type__
+user_type
+
 
 ## View
-<em class="property">class `<code class="descclassname">TM1py.</code>__View__(`cube: str`, `name: str`)
-<dd><p>Abstraction of TM1 View
-serves as a parentclass for TM1py.Objects.MDXView and TM1py.Objects.NativeView</p>
+class TM1py.View(`cube: str`, `name: str`)
+
+**Abstraction of TM1 View**
+serves as a parentclass for TM1py.Objects.MDXView and TM1py.Objects.NativeView  
 ## View.body
-__body__() → str
-<dl class="attribute">
+body() → str
+
 ## View.cube
-__cube__
-<dl class="attribute">
+cube
+
 ## View.mdx
-__mdx__
-<dl class="attribute">
+mdx
+
 ## View.name
-__name__
+name
+
 
 ## ViewAxisSelection
-<em class="property">class `<code class="descclassname">TM1py.</code>__ViewAxisSelection__(`dimension_name: str, subset: Union[TM1py.Objects.Subset.Subset, TM1py.Objects.Subset.AnonymousSubset]`)
+class TM1py.ViewAxisSelection(`dimension_name: str, subset: Union[TM1py.Objects.Subset.Subset, TM1py.Objects.Subset.AnonymousSubset]`)
+
 **Describes what is selected in a dimension on an axis. Can be a Registered Subset or an Anonymous Subset**
-<dl class="attribute">
 ## ViewAxisSelection.body
-__body__
-<dl class="attribute">
+body
+
 ## ViewAxisSelection.body_as_dict
-__body_as_dict__
-<dl class="attribute">
+body_as_dict
+
 ## ViewAxisSelection.dimension_name
-__dimension_name__
-<dl class="attribute">
+dimension_name
+
 ## ViewAxisSelection.hierarchy_name
-__hierarchy_name__
-<dl class="attribute">
+hierarchy_name
+
 ## ViewAxisSelection.subset
-__subset__
+subset
+
 
 ## ViewTitleSelection
-<em class="property">class `<code class="descclassname">TM1py.</code>__ViewTitleSelection__(`dimension_name: str, subset: Union[TM1py.Objects.Subset.AnonymousSubset, TM1py.Objects.Subset.Subset], selected: str`)
-<dd><p>Describes what is selected in a dimension on the view title.
-Can be a Registered Subset or an Anonymous Subset</p>
-<dl class="attribute">
+class TM1py.ViewTitleSelection(`dimension_name: str, subset: Union[TM1py.Objects.Subset.AnonymousSubset, TM1py.Objects.Subset.Subset], selected: str`)
+
+**Describes what is selected in a dimension on the view title.**
+Can be a Registered Subset or an Anonymous Subset  
 ## ViewTitleSelection.body
-__body__
-<dl class="attribute">
+body
+
 ## ViewTitleSelection.dimension_name
-__dimension_name__
-<dl class="attribute">
+dimension_name
+
 ## ViewTitleSelection.hierarchy_name
-__hierarchy_name__
-<dl class="attribute">
+hierarchy_name
+
 ## ViewTitleSelection.selected
-__selected__
-<dl class="attribute">
+selected
+
 ## ViewTitleSelection.subset
-__subset__
+subset
 
 
-<div class="section" id="exceptions">
+
 ## Exceptions
 ## Exceptions.Exceptions.TM1pyTimeout
-<em class="property">class `<code class="descclassname">TM1py.Exceptions.Exceptions.</code>__TM1pyTimeout__(`method: str`, `url: str`, `timeout: float`)
+class TM1py.Exceptions.Exceptions.TM1pyTimeout(`method: str`, `url: str`, `timeout: float`)
+
 ## Exceptions.Exceptions.TM1pyVersionException
-<em class="property">class `<code class="descclassname">TM1py.Exceptions.Exceptions.</code>__TM1pyVersionException__(`function: str`, `required_version`)
+class TM1py.Exceptions.Exceptions.TM1pyVersionException(`function: str`, `required_version`)
+
 ## Exceptions.Exceptions.TM1pyNotAdminException
-<em class="property">class `<code class="descclassname">TM1py.Exceptions.Exceptions.</code>__TM1pyNotAdminException__(`function: str`)
+class TM1py.Exceptions.Exceptions.TM1pyNotAdminException(`function: str`)
+
 ## Exceptions.Exceptions.TM1pyRestException
-<em class="property">class `<code class="descclassname">TM1py.Exceptions.Exceptions.</code>__TM1pyRestException__(`response: str, status_code: int, reason: str, headers: Mapping[KT, VT_co]`)
+class TM1py.Exceptions.Exceptions.TM1pyRestException(`response: str, status_code: int, reason: str, headers: Mapping[KT, VT_co]`)
+
 **Exception for failing REST operations**
-<dl class="attribute">
 ## Exceptions.Exceptions.TM1pyRestException.headers
-__headers__
-<dl class="attribute">
+headers
+
 ## Exceptions.Exceptions.TM1pyRestException.reason
-__reason__
-<dl class="attribute">
+reason
+
 ## Exceptions.Exceptions.TM1pyRestException.response
-__response__
-<dl class="attribute">
+response
+
 ## Exceptions.Exceptions.TM1pyRestException.status_code
-__status_code__
+status_code
+
 
 ## Exceptions.Exceptions.TM1pyException
-<em class="property">class `<code class="descclassname">TM1py.Exceptions.Exceptions.</code>__TM1pyException__(`message`)
+class TM1py.Exceptions.Exceptions.TM1pyException(`message`)
+
 **The default exception for TM1py**
 
 ## Exceptions.Exceptions.TM1pyWriteFailureException
-<em class="property">class `<code class="descclassname">TM1py.Exceptions.Exceptions.</code>__TM1pyWriteFailureException__(`statuses: List[str], error_log_files: List[str]`)
+class TM1py.Exceptions.Exceptions.TM1pyWriteFailureException(`statuses: List[str], error_log_files: List[str]`)
+
 ## Exceptions.Exceptions.TM1pyWritePartialFailureException
-<em class="property">class `<code class="descclassname">TM1py.Exceptions.Exceptions.</code>__TM1pyWritePartialFailureException__(`statuses: List[str], error_log_files: List[str], attempts: int`)
+class TM1py.Exceptions.Exceptions.TM1pyWritePartialFailureException(`statuses: List[str], error_log_files: List[str], attempts: int`)
+
 
