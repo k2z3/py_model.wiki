@@ -491,7 +491,7 @@ Returns:
 ## CellService.execute_mdx_rows_and_values_string_set
 execute_mdx_rows_and_values_string_set(`mdx: str`, `exclude_empty_cells: bool = True`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet
 
-**Retrieve row element names and <strong>string</strong> cell values in a case and space insensitive set**
+**Retrieve row element names and **string** cell values in a case and space insensitive set**
 |Parameter|Description|
 |---|---|
 |`exclude_empty_cells`||
@@ -777,7 +777,7 @@ Returns:
 ## CellService.execute_view_rows_and_values_string_set
 execute_view_rows_and_values_string_set(`cube_name: str`, `view_name: str`, `private: bool = False`, `exclude_empty_cells: bool = True`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet
 
-**Retrieve row element names and <strong>string</strong> cell values in a case and space insensitive set**
+**Retrieve row element names and **string** cell values in a case and space insensitive set**
 |Parameter|Description|
 |---|---|
 |`cube_name`|String, name of the cube|
@@ -1025,6 +1025,8 @@ extract_cellset_dataframe_shaped(`cellset_id: str`, `sandbox_name: str = None`, 
 
 **Retrieves data from cellset in the shape of the query.**
 Dimensions on rows can be stacked. One dimension must be placed on columns. Title selections are ignored.  
+|Parameter|Description|
+|---|---|
 |`cellset_id`||
 |`sandbox_name`|str|
 |`display_attribute`|bool, show element name or first attribute from MDX PROPERTIES clause  |
@@ -1151,12 +1153,13 @@ get_value(`cube_name: str`, `element_string: str`, `dimensions: List[str] = None
 |---|---|
 |`cube_name`|Name of the cube|
 |`element_string`|“Hierarchy1::Element1 &amp;&amp; Hierarchy2::Element4, Element9, Element2”
+|`dimensions`|List of dimension names in correct order|
+|`sandbox_name`|str|
+
 - Dimensions are not specified! They are derived from the position.
 - The , separates the element-selections
 - If more than one hierarchy is selected per dimension &amp;&amp; splits the elementselections
 - If no Hierarchy is specified. Default Hierarchy will be addressed|
-|`dimensions`|List of dimension names in correct order|
-|`sandbox_name`|str|
 
 Returns:  
 
@@ -1190,9 +1193,12 @@ trace_cell_calculation(`cube_name: str, elements: Union[Iterable[T_co], str], di
 |Parameter|Description|
 |---|---|
 |`cube_name`|name of the target cube|
-|`elements`||
+|`elements`|string “Hierarchy1::Element1 &amp;&amp; Hierarchy2::Element4, Element9, Element2”|
+|`dimensions`|optional. Dimension names in their natural order. Will speed up the execution!|
+|`sandbox_name`|str|
+|`depth`|optional. Depth of the component trace that will be returned. Deeper traces take longer|
 
-string “Hierarchy1::Element1 &amp;&amp; Hierarchy2::Element4, Element9, Element2”
+
 
 |Dimensions are not specified! They are derived from the position.|
 |The , separates the element-selections|
@@ -1200,9 +1206,6 @@ string “Hierarchy1::Element1 &amp;&amp; Hierarchy2::Element4, Element9, Elemen
 |If no Hierarchy is specified. Default Hierarchy will be addressed|
 or
 Iterable [Element1, Element2, Element3]
-|`dimensions`|optional. Dimension names in their natural order. Will speed up the execution!|
-|`sandbox_name`|str|
-|`depth`|optional. Depth of the component trace that will be returned. Deeper traces take longer|
 
 Returns: trace json string  
 
@@ -1306,6 +1309,8 @@ write_dataframe(`cube_name: str`, `data: pandas.core.frame.DataFrame`, `dimensio
 **Function expects same shape as execute_mdx_dataframe returns.**
 Column order must match dimensions in the target cube with an additional column for the values.
 Column names are not relevant.
+|Parameter|Description|
+|---|---|
 |`cube_name`||
 |`data`|Pandas Data Frame|
 |`dimensions`||
@@ -1331,6 +1336,9 @@ write_dataframe_async(`cube_name: str`, `data: pandas.core.frame.DataFrame`, `sl
 For a DataFrame with  1,000,000 rows, this function will at least save half of runtime compared with write_dataframe function.
 Column order must match dimensions in the target cube with an additional column for the values.
 Column names are not relevant.
+
+|Parameter|Description|
+|---|---|
 |`cube_name`||
 |`data`|Pandas Data Frame|
 |`slice_size_of_dataframe`|Number of rows for each DataFrame slice, e.g. 10000|
@@ -1539,13 +1547,14 @@ update(`chore: TM1py.Objects.Chore.Chore`, `**kwargs`)
 
 **update chore on TM1 Server**
 does not update: DST Sensitivity!
+|Parameter|Description|
+|---|---|
 |`chore`||
 Returns:  
 
 ## ChoreService.update_or_create
 update_or_create(`chore: TM1py.Objects.Chore.Chore`, `**kwargs`) → requests.models.Response
 
-<dl class="staticmethod">
 ## ChoreService.zfill_two
 static `zfill_two(`number: int`) → str
 
@@ -2821,7 +2830,7 @@ get_last_message_from_processerrorlog(`process_name: str`, `**kwargs`) → str
 |---|---|
 |`process_name`|name of the process|
 
-Returns: String - the errorlog, e.g.:  “Error: Data procedure line (9): Invalid key:<p>Dimension Name: “Product”, Element Name (Key): “ProductA””  
+Returns: String - the errorlog, e.g.:  “Error: Data procedure line (9): Invalid key: Dimension Name: “Product”, Element Name (Key): “ProductA””  
 
 ## ProcessService.get_processerrorlogs
 get_processerrorlogs(`process_name: str`, `**kwargs`) → List[T]
@@ -2970,7 +2979,6 @@ add_compact_json_header() → str
 ## RestService.add_http_header
 add_http_header(`key: str`, `value: str`)
 
-<dl class="staticmethod">
 ## RestService.b64_decode_password
 static `b64_decode_password(`encrypted_password: str`) → str
 
@@ -2981,7 +2989,6 @@ static `b64_decode_password(`encrypted_password: str`) → str
 
 Returns: password in plain text  
 
-<dl class="staticmethod">
 ## RestService.build_response_from_raw_bytes
 static `build_response_from_raw_bytes(`data: bytes`) → requests.models.Response
 
@@ -2991,7 +2998,6 @@ cancel_async_operation(`async_id: str`, `**kwargs`)
 ## RestService.cancel_running_operation
 cancel_running_operation()
 
-<dl class="staticmethod">
 ## RestService.disable_http_warnings
 static `disable_http_warnings()
 
@@ -3031,7 +3037,6 @@ session_id
 ## RestService.set_version
 set_version()
 
-<dl class="staticmethod">
 ## RestService.translate_to_boolean
 static `translate_to_boolean(`value`) → bool
 
@@ -3042,11 +3047,9 @@ static `translate_to_boolean(`value`) → bool
 
 Returns:  
 
-<dl class="staticmethod">
 ## RestService.urllib3_response_from_bytes
 static `urllib3_response_from_bytes(`data: bytes`) → http.client.HTTPResponse
 
-<dl class="staticmethod">
 ## RestService.verify_response
 static `verify_response(`response: requests.models.Response`)
 
@@ -3060,7 +3063,6 @@ TM1pyException, raises TM1pyException when Code is not 200, 204 etc.
 ## RestService.version
 version
 
-<dl class="staticmethod">
 ## RestService.wait_time_generator
 static `wait_time_generator(`timeout: int`)
 
@@ -3445,7 +3447,6 @@ update_static_configuration(`configuration: Dict[KT, VT]`) → requests.models.R
 |`configuration`||
 
 Returns: Response
-<dl class="staticmethod">
 ## ServerService.utc_localize_time
 static `utc_localize_time(`timestamp`)
 
@@ -3744,7 +3745,6 @@ Returns:
 
 
 
-<div class="section" id="tm1-objects">
 ## TM1 Objects
 ## Annotation
 class TM1py.Annotation(`comment_value: str, object_name: str, dimensional_context: Iterable[str], comment_type: str = 'ANNOTATION', annotation_id: str = None, text: str = '', creator: str = None, created: str = None, last_updated_by: str = None, last_updated: str = None`)
@@ -4098,7 +4098,6 @@ element_attributes
 ## Element.element_type
 element_type
 
-<dl class="staticmethod">
 ## Element.from_dict
 static `from_dict(`element_as_dict: Dict[KT, VT]`) → TM1py.Objects.Element.Element
 
@@ -4233,7 +4232,7 @@ ElementAttributes of type TM1py.Objects.ElementAttribute
 Edges are represented as a TM1py.Utils.CaseAndSpaceInsensitiveTupleDict: 
 {  
 
-<div>(parent1, component1) : 10,
+(parent1, component1) : 10,
 (parent1, component2) : 30
 }  
 Subsets is list of type TM1py.Subset  
@@ -4499,7 +4498,6 @@ END_GENERATED_STATEMENTS = '#****End: Generated Statements****'`
 ## Process.MAX_STATEMENTS
 MAX_STATEMENTS = 16380`
 
-<dl class="staticmethod">
 ## Process.add_generated_string_to_code
 static `add_generated_string_to_code(`code: str`) → str
 
@@ -4522,7 +4520,7 @@ add_variable(`name: str`, `variable_type: str`)
 **add variable to the process**
 |Parameter|Description|
 |---|---|
-|`name`|<ul>
+|`name`|
 ||
 |
 |`variable_type`|‘String’ or ‘Numeric’|
