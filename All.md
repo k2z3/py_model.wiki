@@ -3,155 +3,81 @@
 |---|---|
 |`annotation`|instance of TM1py.Annotation|
 
-<div class="section" id="module-schedule">
-<span id="developer-interface"></span><span id="api"></span><h1>Developer Interface<a class="headerlink" href="#module-schedule" title="Permalink to this headline">¶</a></h1>
-<p>This part of the documentation covers all the classes of TM1py.</p>
-<div class="section" id="tm1-services">
-<h2>TM1 Services<a class="headerlink" href="#tm1-services" title="Permalink to this headline">¶</a></h2>
-<dl class="class">
-<dt id="TM1py.AnnotationService">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">AnnotationService</code><span class="sig-paren">(</span><em>rest: TM1py.Services.RestService.RestService</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.AnnotationService" title="Permalink to this definition">¶</a></dt>
-<dd><p>Service to handle Object Updates for TM1 CellAnnotations</p>
-<dl class="method">
-<dt id="TM1py.AnnotationService.create">
-<code class="descname">create</code><span class="sig-paren">(</span><em>annotation: TM1py.Objects.Annotation.Annotation</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.AnnotationService.create" title="Permalink to this definition">¶</a></dt>
-<dd><p>create an Annotation</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+# Developer Interface
+
+This part of the documentation covers all the classes of TM1py.
+
+## TM1 Services
+## AnnotationService
+<em class="property">class `<code class="descclassname">TM1py.</code>__AnnotationService__(`rest: TM1py.Services.RestService.RestService`)
+**Service to handle Object Updates for TM1 CellAnnotations**
+## AnnotationService.create
+__create__(`annotation: TM1py.Objects.Annotation.Annotation`, `**kwargs`) → requests.models.Response
+**create an Annotation**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`annotation`|instance of TM1py.Annotation|
-</tr>
-</tbody>
-</table>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.AnnotationService.create_many">
-<code class="descname">create_many</code><span class="sig-paren">(</span><em>annotations: Iterable[TM1py.Objects.Annotation.Annotation], **kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.AnnotationService.create_many" title="Permalink to this definition">¶</a></dt>
-<dd><p>create an Annotation</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## AnnotationService.create_many
+__create_many__(`annotations: Iterable[TM1py.Objects.Annotation.Annotation], **kwargs`) → requests.models.Response
+**create an Annotation**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`annotations`|instances of TM1py.Annotation|
-</tr>
-</tbody>
-</table>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.AnnotationService.delete">
-<code class="descname">delete</code><span class="sig-paren">(</span><em>annotation_id: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.AnnotationService.delete" title="Permalink to this definition">¶</a></dt>
-<dd><p>delete Annotation</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## AnnotationService.delete
+__delete__(`annotation_id: str`, `**kwargs`) → requests.models.Response
+**delete Annotation**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`annotation_id`|string, the id of the annotation|
-</tr>
-</tbody>
-</table>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.AnnotationService.get">
-<code class="descname">get</code><span class="sig-paren">(</span><em>annotation_id: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Objects.Annotation.Annotation<a class="headerlink" href="#TM1py.AnnotationService.get" title="Permalink to this definition">¶</a></dt>
-<dd><p>get an annotation from any cube through its unique id</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## AnnotationService.get
+__get__(`annotation_id: str`, `**kwargs`) → TM1py.Objects.Annotation.Annotation
+**get an annotation from any cube through its unique id**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`annotation_id`|String, the id of the annotation|
-</tr>
-</tbody>
-</table>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.AnnotationService.get_all">
-<code class="descname">get_all</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[TM1py.Objects.Annotation.Annotation]<a class="headerlink" href="#TM1py.AnnotationService.get_all" title="Permalink to this definition">¶</a></dt>
-<dd><p>get all annotations from given cube as a List.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## AnnotationService.get_all
+__get_all__(`cube_name: str`, `**kwargs`) → List[TM1py.Objects.Annotation.Annotation]
+**get all annotations from given cube as a List.**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`||
-</tr>
-</tbody>
-</table>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.AnnotationService.update">
-<code class="descname">update</code><span class="sig-paren">(</span><em>annotation: TM1py.Objects.Annotation.Annotation</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.AnnotationService.update" title="Permalink to this definition">¶</a></dt>
+## AnnotationService.update
+__update__(`annotation: TM1py.Objects.Annotation.Annotation`, `**kwargs`) → requests.models.Response
 <dd><p>update Annotation.
 updateable attributes: commentValue</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`annotation`|instance of TM1py.Annotation|
-</tr>
-</tbody>
-</table>
-</dd></dl>
 
-</dd></dl>
 
-<dl class="class">
-<dt id="TM1py.ApplicationService">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">ApplicationService</code><span class="sig-paren">(</span><em>tm1_rest: &lt;module 'TM1py.Services.RestService' from '/home/docs/checkouts/readthedocs.org/user_builds/tm1py/checkouts/latest/TM1py/Services/RestService.py'&gt;</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ApplicationService" title="Permalink to this definition">¶</a></dt>
-<dd><p>Service to Read and Write TM1 Applications</p>
-<dl class="method">
-<dt id="TM1py.ApplicationService.create">
-<code class="descname">create</code><span class="sig-paren">(</span><em>application: Union[TM1py.Objects.Application.Application, TM1py.Objects.Application.DocumentApplication], private: bool = False, **kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ApplicationService.create" title="Permalink to this definition">¶</a></dt>
-<dd><p>Create Planning Analytics application</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ApplicationService
+<em class="property">class `<code class="descclassname">TM1py.</code>__ApplicationService__(`tm1_rest: &lt;module 'TM1py.Services.RestService' from '/home/docs/checkouts/readthedocs.org/user_builds/tm1py/checkouts/latest/TM1py/Services/RestService.py'&gt;`)
+**Service to Read and Write TM1 Applications**
+## ApplicationService.create
+__create__(`application: Union[TM1py.Objects.Application.Application, TM1py.Objects.Application.DocumentApplication], private: bool = False, **kwargs`) → requests.models.Response
+**Create Planning Analytics application**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`application`|instance of Application|
 |`private`|boolean|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ApplicationService.create_document_from_file">
-<code class="descname">create_document_from_file</code><span class="sig-paren">(</span><em>path_to_file: str</em>, <em>application_path: str</em>, <em>application_name: str</em>, <em>private: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ApplicationService.create_document_from_file" title="Permalink to this definition">¶</a></dt>
-<dd><p>Create DocumentApplication in TM1 from local file</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## ApplicationService.create_document_from_file
+__create_document_from_file__(`path_to_file: str`, `application_path: str`, `application_name: str`, `private: bool = False`, `**kwargs`) → requests.models.Response
+**Create DocumentApplication in TM1 from local file**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -159,24 +85,12 @@ updateable attributes: commentValue</p>
 |`application_path`||
 |`application_name`||
 |`private`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ApplicationService.delete">
-<code class="descname">delete</code><span class="sig-paren">(</span><em>path: str, application_type: Union[str, TM1py.Objects.Application.ApplicationTypes], application_name: str, private: bool = False, **kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ApplicationService.delete" title="Permalink to this definition">¶</a></dt>
-<dd><p>Delete Planning Analytics application reference</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## ApplicationService.delete
+__delete__(`path: str, application_type: Union[str, TM1py.Objects.Application.ApplicationTypes], application_name: str, private: bool = False, **kwargs`) → requests.models.Response
+**Delete Planning Analytics application reference**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -184,24 +98,12 @@ updateable attributes: commentValue</p>
 |`application_type`|type of the to be deleted application entry|
 |`application_name`|name of the to be deleted application entry|
 |`private`|Access level of the to be deleted object|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ApplicationService.exists">
-<code class="descname">exists</code><span class="sig-paren">(</span><em>path: str, application_type: Union[str, TM1py.Objects.Application.ApplicationTypes], name: str, private: bool = False, **kwargs</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.ApplicationService.exists" title="Permalink to this definition">¶</a></dt>
-<dd><p>Check if application exists</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## ApplicationService.exists
+__exists__(`path: str, application_type: Union[str, TM1py.Objects.Application.ApplicationTypes], name: str, private: bool = False, **kwargs`) → bool
+**Check if application exists**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -209,24 +111,12 @@ updateable attributes: commentValue</p>
 |`application_type`||
 |`name`||
 |`private`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ApplicationService.get">
-<code class="descname">get</code><span class="sig-paren">(</span><em>path: str, application_type: Union[str, TM1py.Objects.Application.ApplicationTypes], name: str, private: bool = False, **kwargs</em><span class="sig-paren">)</span> → TM1py.Objects.Application.Application<a class="headerlink" href="#TM1py.ApplicationService.get" title="Permalink to this definition">¶</a></dt>
-<dd><p>Retrieve Planning Analytics Application</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## ApplicationService.get
+__get__(`path: str, application_type: Union[str, TM1py.Objects.Application.ApplicationTypes], name: str, private: bool = False, **kwargs`) → TM1py.Objects.Application.Application
+**Retrieve Planning Analytics Application**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -234,76 +124,37 @@ updateable attributes: commentValue</p>
 |`application_type`|str or ApplicationType from Enum|
 |`name`||
 |`private`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ApplicationService.get_document">
-<code class="descname">get_document</code><span class="sig-paren">(</span><em>path: str</em>, <em>name: str</em>, <em>private: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Objects.Application.DocumentApplication<a class="headerlink" href="#TM1py.ApplicationService.get_document" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get Excel Application from TM1 Server in binary format. Can be dumped to file.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## ApplicationService.get_document
+__get_document__(`path: str`, `name: str`, `private: bool = False`, `**kwargs`) → TM1py.Objects.Application.DocumentApplication
+**Get Excel Application from TM1 Server in binary format. Can be dumped to file.**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`path`|path through folder structure to application. For instance: “Finance/P&amp;L.xlsx”|
 |`name`|name of the application|
 |`private`|boolean|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">Return DocumentApplication</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+Return DocumentApplication
 
-<dl class="method">
-<dt id="TM1py.ApplicationService.rename">
-<code class="descname">rename</code><span class="sig-paren">(</span><em>path: str, application_type: Union[str, TM1py.Objects.Application.ApplicationTypes], application_name: str, new_application_name: str, private: bool = False, **kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ApplicationService.rename" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ApplicationService.update">
-<code class="descname">update</code><span class="sig-paren">(</span><em>application: Union[TM1py.Objects.Application.Application, TM1py.Objects.Application.DocumentApplication], private: bool = False, **kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ApplicationService.update" title="Permalink to this definition">¶</a></dt>
-<dd><p>Update Planning Analytics application</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ApplicationService.rename
+__rename__(`path: str, application_type: Union[str, TM1py.Objects.Application.ApplicationTypes], application_name: str, new_application_name: str, private: bool = False, **kwargs`)
+## ApplicationService.update
+__update__(`application: Union[TM1py.Objects.Application.Application, TM1py.Objects.Application.DocumentApplication], private: bool = False, **kwargs`) → requests.models.Response
+**Update Planning Analytics application**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`application`|instance of Application|
 |`private`|boolean|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ApplicationService.update_document_from_file">
-<code class="descname">update_document_from_file</code><span class="sig-paren">(</span><em>path_to_file: str</em>, <em>application_path: str</em>, <em>application_name: str</em>, <em>private: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ApplicationService.update_document_from_file" title="Permalink to this definition">¶</a></dt>
-<dd><p>Update DocumentApplication in TM1 from local file</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## ApplicationService.update_document_from_file
+__update_document_from_file__(`path_to_file: str`, `application_path: str`, `application_name: str`, `private: bool = False`, `**kwargs`) → requests.models.Response
+**Update DocumentApplication in TM1 from local file**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -311,24 +162,12 @@ updateable attributes: commentValue</p>
 |`application_path`||
 |`application_name`||
 |`private`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ApplicationService.update_or_create_document_from_file">
-<code class="descname">update_or_create_document_from_file</code><span class="sig-paren">(</span><em>path: str</em>, <em>name: str</em>, <em>path_to_file: str</em>, <em>private: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ApplicationService.update_or_create_document_from_file" title="Permalink to this definition">¶</a></dt>
-<dd><p>Update or create application from file</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## ApplicationService.update_or_create_document_from_file
+__update_or_create_document_from_file__(`path: str`, `name: str`, `path_to_file: str`, `private: bool = False`, `**kwargs`) → requests.models.Response
+**Update or create application from file**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -336,73 +175,33 @@ updateable attributes: commentValue</p>
 |`name`|name of the application on server, i.e. ‘Flash.xlsx’|
 |`path_to_file`|full local file path of file, i.e. ‘C:UsersUserFlash.xslx’|
 |`private`|access level of the object|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">Response</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+Response
 
-</dd></dl>
 
-<dl class="class">
-<dt id="TM1py.CellService">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">CellService</code><span class="sig-paren">(</span><em>tm1_rest: TM1py.Services.RestService.RestService</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.CellService" title="Permalink to this definition">¶</a></dt>
-<dd><p>Service to handle Read and Write operations to TM1 cubes</p>
-<dl class="method">
-<dt id="TM1py.CellService.activate_transactionlog">
-<code class="descname">activate_transactionlog</code><span class="sig-paren">(</span><em>*args</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CellService.activate_transactionlog" title="Permalink to this definition">¶</a></dt>
-<dd><p>Activate Transactionlog for one or many cubes</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService
+<em class="property">class `<code class="descclassname">TM1py.</code>__CellService__(`tm1_rest: TM1py.Services.RestService.RestService`)
+**Service to handle Read and Write operations to TM1 cubes**
+## CellService.activate_transactionlog
+__activate_transactionlog__(`*args`, `**kwargs`) → requests.models.Response
+**Activate Transactionlog for one or many cubes**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`args`|one or many cube names|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CellService.begin_changeset">
-<code class="descname">begin_changeset</code><span class="sig-paren">(</span><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.CellService.begin_changeset" title="Permalink to this definition">¶</a></dt>
-<dd><p>begin a change set</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">Change set ID</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CellService.check_cell_feeders">
-<code class="descname">check_cell_feeders</code><span class="sig-paren">(</span><em>cube_name: str, elements: Union[Iterable[T_co], str], dimensions: Iterable[str] = None, sandbox_name: str = None, **kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.CellService.check_cell_feeders" title="Permalink to this definition">¶</a></dt>
-<dd><p>Check feeders</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## CellService.begin_changeset
+__begin_changeset__() → str
+**begin a change set**
+## Returns:</th><td class="field-body">Change set ID
+## CellService.check_cell_feeders
+__check_cell_feeders__(`cube_name: str, elements: Union[Iterable[T_co], str], dimensions: Iterable[str] = None, sandbox_name: str = None, **kwargs`) → Dict[KT, VT]
+**Check feeders**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`|name of the target cube|
 |`elements`||
-</ul>
-</td>
-</tr>
-</tbody>
-</table>
 <dl class="docutils">
 <dt>string “Hierarchy1::Element1 &amp;&amp; Hierarchy2::Element4, Element9, Element2”</dt>
 <dd><ul class="first last simple">
@@ -410,7 +209,6 @@ updateable attributes: commentValue</p>
 <li>The , separates the element-selections|
 <li>If more than one hierarchy is selected per dimension &amp;&amp; splits the elementselections|
 <li>If no Hierarchy is specified. Default Hierarchy will be addressed|
-</ul>
 </dd>
 </dl>
 <p>or
@@ -418,60 +216,40 @@ Iterable [Element1, Element2, Element3]
 :param dimensions: optional. Dimension names in their natural order. Will speed up the execution!
 :param sandbox_name: str
 :return: fed cell descriptor</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.clear">
-<code class="descname">clear</code><span class="sig-paren">(</span><em>cube: str</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.CellService.clear" title="Permalink to this definition">¶</a></dt>
-<dd><p>Takes the cube name and keyword argument pairs of dimensions and MDX expressions:</p>
-<p><a href="#id1"><span class="problematic" id="id2">``</span></a>`
+## CellService.clear
+__clear__(`cube: str`, `**kwargs`)
+**Takes the cube name and keyword argument pairs of dimensions and MDX expressions:**
+<p><a href="#id1"><span class="problematic" id="id2">``</a>`
 tm1.cells.clear(</p>
 <blockquote>
 <div>cube=”Sales”,
 salesregion=”{[Sales Region].[Australia],[Sales Region].[New Zealand]}”,
 product=”{[Product].[ABC]}”,
-time=”{[Time].[2022].Children}”)</div></blockquote>
-<p><a href="#id3"><span class="problematic" id="id4">``</span></a><a href="#id5"><span class="problematic" id="id6">`</span></a></p>
+time=”{[Time].[2022].Children}”)</blockquote>
+<p><a href="#id3"><span class="problematic" id="id4">``</a><a href="#id5"><span class="problematic" id="id6">`</a></p>
 <p>Make sure that the keyword argument names (e.g. product) map with the dimension names (e.g. Product) in the cube.
 Spaces in the dimension name (e.g., “Sales Region”) must be omitted in the keyword (e.g. “salesregion”)</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube`|name of the cube|
 |`kwargs`|keyword argument pairs of dimension names and mdx set expressions|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.clear_spread">
-<code class="descname">clear_spread</code><span class="sig-paren">(</span><em>cube: str, unique_element_names: Iterable[str], sandbox_name: str = None, **kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CellService.clear_spread" title="Permalink to this definition">¶</a></dt>
+
+## CellService.clear_spread
+__clear_spread__(`cube: str, unique_element_names: Iterable[str], sandbox_name: str = None, **kwargs`) → requests.models.Response
 <dd><p>Execute clear spread
 :param cube: name of the cube
 :param unique_element_names: target cell coordinates as unique element names (e.g. [“[d1].[c1]”,”[d2].[e3]”])
 :param sandbox_name: str
 :return:</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.clear_with_mdx">
-<code class="descname">clear_with_mdx</code><span class="sig-paren">(</span><em>cube: str</em>, <em>mdx: str</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.CellService.clear_with_mdx" title="Permalink to this definition">¶</a></dt>
+## CellService.clear_with_mdx
+__clear_with_mdx__(`cube: str`, `mdx: str`, `sandbox_name: str = None`, `**kwargs`)
 <dd><p>clear a slice in a cube based on an MDX query.
 Function requires admin permissions, since TM1py uses an unbound TI with a <cite>ViewZeroOut</cite> statement.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -479,47 +257,23 @@ Function requires admin permissions, since TM1py uses an unbound TI with a <cite
 |`mdx`|a valid MDX query|
 |`sandbox_name`|a valid existing sandbox for the current user|
 |`kwargs`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.create_cellset">
-<code class="descname">create_cellset</code><span class="sig-paren">(</span><em>mdx: str</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.CellService.create_cellset" title="Permalink to this definition">¶</a></dt>
-<dd><p>Execute MDX in order to create cellset at server. return the cellset-id</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## CellService.create_cellset
+__create_cellset__(`mdx: str`, `sandbox_name: str = None`, `**kwargs`) → str
+**Execute MDX in order to create cellset at server. return the cellset-id**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`mdx`|MDX Query, as string|
 |`sandbox_name`|str|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.create_cellset_from_view">
-<code class="descname">create_cellset_from_view</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private: bool</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.CellService.create_cellset_from_view" title="Permalink to this definition">¶</a></dt>
-<dd><p>create cellset from a cube view. return the cellset-id</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## CellService.create_cellset_from_view
+__create_cellset_from_view__(`cube_name: str`, `view_name: str`, `private: bool`, `sandbox_name: str = None`, `**kwargs`) → str
+**create cellset from a cube view. return the cellset-id**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -528,85 +282,37 @@ Function requires admin permissions, since TM1py uses an unbound TI with a <cite
 |`private`|True (private) or False (public)|
 |`kwargs`||
 |`sandbox_name`|str|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.deactivate_transactionlog">
-<code class="descname">deactivate_transactionlog</code><span class="sig-paren">(</span><em>*args</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CellService.deactivate_transactionlog" title="Permalink to this definition">¶</a></dt>
-<dd><p>Deactivate Transactionlog for one or many cubes</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## CellService.deactivate_transactionlog
+__deactivate_transactionlog__(`*args`, `**kwargs`) → requests.models.Response
+**Deactivate Transactionlog for one or many cubes**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`args`|one or many cube names|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CellService.delete_cellset">
-<code class="descname">delete_cellset</code><span class="sig-paren">(</span><em>cellset_id: str</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CellService.delete_cellset" title="Permalink to this definition">¶</a></dt>
-<dd><p>Delete a cellset</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## CellService.delete_cellset
+__delete_cellset__(`cellset_id: str`, `sandbox_name: str = None`, `**kwargs`) → requests.models.Response
+**Delete a cellset**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cellset_id`||
 |`sandbox_name`|str|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.drop_non_updateable_cells">
-<code class="descname">drop_non_updateable_cells</code><span class="sig-paren">(</span><em>cells: Dict[KT, VT], cube_name: str, dimensions: List[str]</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.CellService.drop_non_updateable_cells" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.end_changeset">
-<code class="descname">end_changeset</code><span class="sig-paren">(</span><em>change_set: str</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CellService.end_changeset" title="Permalink to this definition">¶</a></dt>
-<dd><p>end a change set</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">Change set ID</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CellService.execute_mdx">
-<code class="descname">execute_mdx</code><span class="sig-paren">(</span><em>mdx: str</em>, <em>cell_properties: List[str] = None</em>, <em>top: int = None</em>, <em>skip_contexts: bool = False</em>, <em>skip: int = None</em>, <em>skip_zeros: bool = False</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>sandbox_name: str = None</em>, <em>element_unique_names: bool = True</em>, <em>skip_cell_properties: bool = False</em>, <em>use_compact_json: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict<a class="headerlink" href="#TM1py.CellService.execute_mdx" title="Permalink to this definition">¶</a></dt>
-<dd><p>Execute MDX and return the cells with their properties</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.drop_non_updateable_cells
+__drop_non_updateable_cells__(`cells: Dict[KT, VT], cube_name: str, dimensions: List[str]`)
+## CellService.end_changeset
+__end_changeset__(`change_set: str`) → requests.models.Response
+**end a change set**
+## Returns:</th><td class="field-body">Change set ID
+## CellService.execute_mdx
+__execute_mdx__(`mdx: str`, `cell_properties: List[str] = None`, `top: int = None`, `skip_contexts: bool = False`, `skip: int = None`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `element_unique_names: bool = True`, `skip_cell_properties: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict
+**Execute MDX and return the cells with their properties**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -622,48 +328,24 @@ Function requires admin permissions, since TM1py uses an unbound TI with a <cite
 |`element_unique_names`|‘[d1].[h1].[e1]’ or ‘e1’|
 |`skip_cell_properties`|cell values in result dictionary, instead of cell_properties dictionary|
 |`use_compact_json`|bool|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">content in sweet concise structure.</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+content in sweet concise structure.
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_mdx_cellcount">
-<code class="descname">execute_mdx_cellcount</code><span class="sig-paren">(</span><em>mdx: str</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → int<a class="headerlink" href="#TM1py.CellService.execute_mdx_cellcount" title="Permalink to this definition">¶</a></dt>
+## CellService.execute_mdx_cellcount
+__execute_mdx_cellcount__(`mdx: str`, `sandbox_name: str = None`, `**kwargs`) → int
 <dd><p>Execute MDX in order to understand how many cells are in a cellset.
 Only return number of cells in the cellset. FAST!</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`mdx`|MDX Query, as string|
 |`sandbox_name`|str|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">Number of Cells in the CellSet</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+Number of Cells in the CellSet
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_mdx_csv">
-<code class="descname">execute_mdx_csv</code><span class="sig-paren">(</span><em>mdx: str</em>, <em>top: int = None</em>, <em>skip: int = None</em>, <em>skip_zeros: bool = True</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>csv_dialect: Optional[csv.Dialect] = None</em>, <em>line_separator: str = '\r\n'</em>, <em>value_separator: str = '</em>, <em>'</em>, <em>sandbox_name: str = None</em>, <em>include_attributes: bool = False</em>, <em>use_iterative_json: bool = False</em>, <em>use_compact_json: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.CellService.execute_mdx_csv" title="Permalink to this definition">¶</a></dt>
-<dd><p>Optimized for performance. Get csv string of coordinates and values.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.execute_mdx_csv
+__execute_mdx_csv__(`mdx: str`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `csv_dialect: Optional[csv.Dialect] = None`, `line_separator: str = '\r\n'`, `value_separator: str = '`, `'`, `sandbox_name: str = None`, `include_attributes: bool = False`, `use_iterative_json: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → str
+**Optimized for performance. Get csv string of coordinates and values.**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -680,26 +362,15 @@ If not provided dialect is created based on line_separator and value_separator a
 |`sandbox_name`|str|
 |`include_attributes`|include attribute columns|
 |`use_iterative_json`|use iterative json parsing to reduce memory consumption significantly.|
-</ul>
-</td>
-</tr>
-</tbody>
-</table>
 <p>Comes at a cost of 3-5% performance.
 :param use_compact_json: bool
 :return: String</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_mdx_dataframe">
-<code class="descname">execute_mdx_dataframe</code><span class="sig-paren">(</span><em>mdx: str</em>, <em>top: int = None</em>, <em>skip: int = None</em>, <em>skip_zeros: bool = True</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>sandbox_name: str = None</em>, <em>include_attributes: bool = False</em>, <em>use_iterative_json: bool = False</em>, <em>use_compact_json: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → pandas.core.frame.DataFrame<a class="headerlink" href="#TM1py.CellService.execute_mdx_dataframe" title="Permalink to this definition">¶</a></dt>
-<dd><p>Optimized for performance. Get Pandas DataFrame from MDX Query.</p>
+## CellService.execute_mdx_dataframe
+__execute_mdx_dataframe__(`mdx: str`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `include_attributes: bool = False`, `use_iterative_json: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → pandas.core.frame.DataFrame
+**Optimized for performance. Get Pandas DataFrame from MDX Query.**
 <p>Takes all arguments from the pandas.read_csv method:
 <a class="reference external" href="https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html">https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html</a></p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -712,24 +383,13 @@ If not provided dialect is created based on line_separator and value_separator a
 |`sandbox_name`|str|
 |`include_attributes`|include attribute columns|
 |`use_iterative_json`|use iterative json parsing to reduce memory consumption significantly.|
-</ul>
-</td>
-</tr>
-</tbody>
-</table>
 <p>Comes at a cost of 3-5% performance.
 :param use_compact_json: bool
 :return: Pandas Dataframe</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_mdx_dataframe_pivot">
-<code class="descname">execute_mdx_dataframe_pivot</code><span class="sig-paren">(</span><em>mdx: str</em>, <em>dropna: bool = False</em>, <em>fill_value: bool = None</em>, <em>sandbox_name: str = None</em><span class="sig-paren">)</span> → pandas.core.frame.DataFrame<a class="headerlink" href="#TM1py.CellService.execute_mdx_dataframe_pivot" title="Permalink to this definition">¶</a></dt>
-<dd><p>Execute MDX Query to get a pandas pivot data frame in the shape as specified in the Query</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.execute_mdx_dataframe_pivot
+__execute_mdx_dataframe_pivot__(`mdx: str`, `dropna: bool = False`, `fill_value: bool = None`, `sandbox_name: str = None`) → pandas.core.frame.DataFrame
+**Execute MDX Query to get a pandas pivot data frame in the shape as specified in the Query**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -737,25 +397,13 @@ If not provided dialect is created based on line_separator and value_separator a
 |`dropna`||
 |`fill_value`||
 |`sandbox_name`|str|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_mdx_dataframe_shaped">
-<code class="descname">execute_mdx_dataframe_shaped</code><span class="sig-paren">(</span><em>mdx: str</em>, <em>sandbox_name: str = None</em>, <em>display_attribute: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → pandas.core.frame.DataFrame<a class="headerlink" href="#TM1py.CellService.execute_mdx_dataframe_shaped" title="Permalink to this definition">¶</a></dt>
+
+## CellService.execute_mdx_dataframe_shaped
+__execute_mdx_dataframe_shaped__(`mdx: str`, `sandbox_name: str = None`, `display_attribute: bool = False`, `**kwargs`) → pandas.core.frame.DataFrame
 <dd><p>Retrieves data from cube in the shape of the query.
 Dimensions on rows can be stacked. One dimension must be placed on columns. Title selections are ignored.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -763,19 +411,11 @@ Dimensions on rows can be stacked. One dimension must be placed on columns. Titl
 |`sandbox_name`|str|
 |`display_attribute`|bool, show element name or first attribute from MDX PROPERTIES clause|
 |`kwargs`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_mdx_elements_value_dict">
-<code class="descname">execute_mdx_elements_value_dict</code><span class="sig-paren">(</span><em>mdx: str</em>, <em>top: int = None</em>, <em>skip: int = None</em>, <em>skip_zeros: bool = True</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>element_separator: str = '|'</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Utils.Utils.CaseAndSpaceInsensitiveDict<a class="headerlink" href="#TM1py.CellService.execute_mdx_elements_value_dict" title="Permalink to this definition">¶</a></dt>
+
+## CellService.execute_mdx_elements_value_dict
+__execute_mdx_elements_value_dict__(`mdx: str`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `element_separator: str = '|'`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveDict
 <dd><p>Optimized for performance. Get Dict from MDX Query.
 :param mdx: Valid MDX Query
 :param top: Int, number of cells to return (counting from top)
@@ -786,16 +426,10 @@ Dimensions on rows can be stacked. One dimension must be placed on columns. Titl
 :param element_separator: separator for the dimension element combination
 :param sandbox_name: str
 :return: CaseAndSpaceInsensitiveDict {‘2020|Jan|Sales’: 2000, ‘2020|Feb|Sales’: 3000}</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_mdx_raw">
-<code class="descname">execute_mdx_raw</code><span class="sig-paren">(</span><em>mdx: str</em>, <em>cell_properties: Iterable[str] = None</em>, <em>elem_properties: Iterable[str] = None</em>, <em>member_properties: Iterable[str] = None</em>, <em>top: int = None</em>, <em>skip_contexts: bool = False</em>, <em>skip: int = None</em>, <em>skip_zeros: bool = False</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>sandbox_name: str = None</em>, <em>include_hierarchies: bool = False</em>, <em>use_compact_json: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.CellService.execute_mdx_raw" title="Permalink to this definition">¶</a></dt>
-<dd><p>Execute MDX and return the raw data from TM1</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.execute_mdx_raw
+__execute_mdx_raw__(`mdx: str`, `cell_properties: Iterable[str] = None`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `top: int = None`, `skip_contexts: bool = False`, `skip: int = None`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `include_hierarchies: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → Dict[KT, VT]
+**Execute MDX and return the raw data from TM1**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -812,24 +446,12 @@ Dimensions on rows can be stacked. One dimension must be placed on columns. Titl
 |`sandbox_name`|str|
 |`include_hierarchies`|retrieve Hierarchies property on Axes|
 |`use_compact_json`|bool|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">Raw format from TM1.</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+Raw format from TM1.
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_mdx_rows_and_values">
-<code class="descname">execute_mdx_rows_and_values</code><span class="sig-paren">(</span><em>mdx: str</em>, <em>element_unique_names: bool = True</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict<a class="headerlink" href="#TM1py.CellService.execute_mdx_rows_and_values" title="Permalink to this definition">¶</a></dt>
-<dd><p>Execute MDX and retrieve row element names and values in a case and space insensitive dictionary</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.execute_mdx_rows_and_values
+__execute_mdx_rows_and_values__(`mdx: str`, `element_unique_names: bool = True`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict
+**Execute MDX and retrieve row element names and values in a case and space insensitive dictionary**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -837,43 +459,23 @@ Dimensions on rows can be stacked. One dimension must be placed on columns. Titl
 |`element_unique_names`||
 |`sandbox_name`|str|
 |`kwargs`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_mdx_rows_and_values_string_set">
-<code class="descname">execute_mdx_rows_and_values_string_set</code><span class="sig-paren">(</span><em>mdx: str</em>, <em>exclude_empty_cells: bool = True</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet<a class="headerlink" href="#TM1py.CellService.execute_mdx_rows_and_values_string_set" title="Permalink to this definition">¶</a></dt>
-<dd><p>Retrieve row element names and <strong>string</strong> cell values in a case and space insensitive set</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## CellService.execute_mdx_rows_and_values_string_set
+__execute_mdx_rows_and_values_string_set__(`mdx: str`, `exclude_empty_cells: bool = True`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet
+**Retrieve row element names and <strong>string</strong> cell values in a case and space insensitive set**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`exclude_empty_cells`||
 |`mdx`||
 |`sandbox_name`|str|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_mdx_ui_array">
-<code class="descname">execute_mdx_ui_array</code><span class="sig-paren">(</span><em>mdx: str</em>, <em>elem_properties: Iterable[str] = None</em>, <em>member_properties: Iterable[str] = None</em>, <em>value_precision: int = 2</em>, <em>top: int = None</em>, <em>skip: int = None</em>, <em>sandbox_name: str = None</em>, <em>use_compact_json: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.CellService.execute_mdx_ui_array" title="Permalink to this definition">¶</a></dt>
+
+## CellService.execute_mdx_ui_array
+__execute_mdx_ui_array__(`mdx: str`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `value_precision: int = 2`, `top: int = None`, `skip: int = None`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `**kwargs`)
 <dd><p>Useful for grids or charting libraries that want an array of cell values per row.
 Returns 3-dimensional cell structure for tabbed grids or multiple charts.
 Rows and pages are dicts, addressable by their name. Proper order of rows can be obtained in headers[1]
@@ -910,11 +512,7 @@ Example ‘cells’ return format:</p>
 </dd>
 </dl>
 <p>},</p>
-</div></blockquote>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+</blockquote>
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -926,19 +524,11 @@ Example ‘cells’ return format:</p>
 |`value_precision`|Integer (optional) specifying number of decimal places to return|
 |`sandbox_name`|str|
 |`use_compact_json`|bool|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">dict :{ titles: [], headers: [axis][], cells:{ Page0:{ Row0:{ [row values], Row1: [], …}, …}, …}}</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+dict :{ titles: [], headers: [axis][], cells:{ Page0:{ Row0:{ [row values], Row1: [], …}, …}, …}}
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_mdx_ui_dygraph">
-<code class="descname">execute_mdx_ui_dygraph</code><span class="sig-paren">(</span><em>mdx: str</em>, <em>elem_properties: Iterable[str] = None</em>, <em>member_properties: Iterable[str] = None</em>, <em>value_precision: int = 2</em>, <em>top: int = None</em>, <em>skip: int = None</em>, <em>sandbox_name: str = None</em>, <em>use_compact_json: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.CellService.execute_mdx_ui_dygraph" title="Permalink to this definition">¶</a></dt>
+## CellService.execute_mdx_ui_dygraph
+__execute_mdx_ui_dygraph__(`mdx: str`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `value_precision: int = 2`, `top: int = None`, `skip: int = None`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `**kwargs`) → Dict[KT, VT]
 <dd><p>Execute MDX get dygraph dictionary
 Useful for grids or charting libraries that want an array of cell values per column
 Returns 3-dimensional cell structure for tabbed grids or multiple charts
@@ -961,11 +551,7 @@ Example ‘cells’ return format:</p>
 </dd>
 </dl>
 <p>},</p>
-</div></blockquote>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+</blockquote>
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -977,25 +563,13 @@ Example ‘cells’ return format:</p>
 |`value_precision`|Integer (optional) specifying number of decimal places to return|
 |`sandbox_name`|str|
 |`use_compact_json`|bool|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">dict: { titles: [], headers: [axis][], cells: { Page0: [ [column name, column values], [], … ], …}}</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+dict: { titles: [], headers: [axis][], cells: { Page0: [ [column name, column values], [], … ], …}}
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_mdx_values">
-<code class="descname">execute_mdx_values</code><span class="sig-paren">(</span><em>mdx: str</em>, <em>sandbox_name: str = None</em>, <em>use_compact_json: bool = False</em>, <em>skip_zeros: bool = False</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[Union[str, float]]<a class="headerlink" href="#TM1py.CellService.execute_mdx_values" title="Permalink to this definition">¶</a></dt>
+## CellService.execute_mdx_values
+__execute_mdx_values__(`mdx: str`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `**kwargs`) → List[Union[str, float]]
 <dd><p>Optimized for performance. Query only raw cell values.
 Coordinates are omitted !</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1005,32 +579,17 @@ Coordinates are omitted !</p>
 |`skip_zeros`|bool|
 |`skip_consolidated_cells`|bool|
 |`skip_rule_derived_cells`|bool|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">List of cell values</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+List of cell values
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_unbound_process">
-<code class="descname">execute_unbound_process</code><span class="sig-paren">(</span><em>process: TM1py.Objects.Process.Process</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Tuple[bool, str, str]<a class="headerlink" href="#TM1py.CellService.execute_unbound_process" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CellService.execute_view">
-<code class="descname">execute_view</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private: bool = False</em>, <em>cell_properties: Iterable[str] = None</em>, <em>top: int = None</em>, <em>skip_contexts: bool = False</em>, <em>skip: int = None</em>, <em>skip_zeros: bool = False</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>sandbox_name: str = None</em>, <em>element_unique_names: bool = True</em>, <em>skip_cell_properties: bool = False</em>, <em>use_compact_json: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict<a class="headerlink" href="#TM1py.CellService.execute_view" title="Permalink to this definition">¶</a></dt>
+## CellService.execute_unbound_process
+__execute_unbound_process__(`process: TM1py.Objects.Process.Process`, `**kwargs`) → Tuple[bool, str, str]
+## CellService.execute_view
+__execute_view__(`cube_name: str`, `view_name: str`, `private: bool = False`, `cell_properties: Iterable[str] = None`, `top: int = None`, `skip_contexts: bool = False`, `skip: int = None`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `element_unique_names: bool = True`, `skip_cell_properties: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict
 <dd><dl class="docutils">
 <dt>get view content as dictionary with sweet and concise structure.</dt>
 <dd>Works on NativeView and MDXView !</dd>
 </dl>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1049,25 +608,13 @@ Coordinates are omitted !</p>
 |`sandbox_name`|str|
 |`skip_cell_properties`|cell values in result dictionary, instead of cell_properties dictionary|
 |`use_compact_json`|bool|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">Dictionary : {([dim1].[elem1], [dim2][elem6]): {‘Value’:3127.312, ‘Ordinal’:12}   ….  }</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+Dictionary : {([dim1].[elem1], [dim2][elem6]): {‘Value’:3127.312, ‘Ordinal’:12}   ….  }
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_view_cellcount">
-<code class="descname">execute_view_cellcount</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private: bool = False</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → int<a class="headerlink" href="#TM1py.CellService.execute_view_cellcount" title="Permalink to this definition">¶</a></dt>
+## CellService.execute_view_cellcount
+__execute_view_cellcount__(`cube_name: str`, `view_name: str`, `private: bool = False`, `sandbox_name: str = None`, `**kwargs`) → int
 <dd><p>Execute cube view in order to understand how many cells are in a cellset.
 Only return number of cells in the cellset. FAST!</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1075,24 +622,12 @@ Only return number of cells in the cellset. FAST!</p>
 |`view_name`|String, name of the view|
 |`private`|True (private) or False (public)|
 |`sandbox_name`|str|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_view_csv">
-<code class="descname">execute_view_csv</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private: bool = False</em>, <em>top: int = None</em>, <em>skip: int = None</em>, <em>skip_zeros: bool = True</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>csv_dialect: Optional[csv.Dialect] = None</em>, <em>line_separator: str = '\r\n'</em>, <em>value_separator: str = '</em>, <em>'</em>, <em>sandbox_name: str = None</em>, <em>use_iterative_json: bool = False</em>, <em>use_compact_json: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.CellService.execute_view_csv" title="Permalink to this definition">¶</a></dt>
-<dd><p>Optimized for performance. Get csv string of coordinates and values.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## CellService.execute_view_csv
+__execute_view_csv__(`cube_name: str`, `view_name: str`, `private: bool = False`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `csv_dialect: Optional[csv.Dialect] = None`, `line_separator: str = '\r\n'`, `value_separator: str = '`, `'`, `sandbox_name: str = None`, `use_iterative_json: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → str
+**Optimized for performance. Get csv string of coordinates and values.**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1110,28 +645,17 @@ If not provided dialect is created based on line_separator and value_separator a
 |`value_separator`||
 |`sandbox_name`|str|
 |`use_iterative_json`|use iterative json parsing to reduce memory consumption significantly.|
-</ul>
-</td>
-</tr>
-</tbody>
-</table>
 <p>Comes at a cost of 3-5% performance.
 :param use_compact_json: bool
 :return: String</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_view_dataframe">
-<code class="descname">execute_view_dataframe</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private: bool = False</em>, <em>top: int = None</em>, <em>skip: int = None</em>, <em>skip_zeros: bool = True</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>sandbox_name: str = None</em>, <em>use_iterative_json: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → pandas.core.frame.DataFrame<a class="headerlink" href="#TM1py.CellService.execute_view_dataframe" title="Permalink to this definition">¶</a></dt>
+## CellService.execute_view_dataframe
+__execute_view_dataframe__(`cube_name: str`, `view_name: str`, `private: bool = False`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `use_iterative_json: bool = False`, `**kwargs`) → pandas.core.frame.DataFrame
 <dd><p>Optimized for performance. Get Pandas DataFrame from an existing Cube View
 Context dimensions are omitted in the resulting Dataframe !
 Cells with Zero/null are omitted !</p>
 <p>Takes all arguments from the pandas.read_csv method:
 <a class="reference external" href="https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html">https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html</a></p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1145,23 +669,12 @@ Cells with Zero/null are omitted !</p>
 |`skip_rule_derived_cells`|skip rule derived cells in cellset|
 |`sandbox_name`|str|
 |`use_iterative_json`|use iterative json parsing to reduce memory consumption significantly.|
-</ul>
-</td>
-</tr>
-</tbody>
-</table>
 <p>Comes at a cost of 3-5% performance.
 :return: Pandas Dataframe</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_view_dataframe_pivot">
-<code class="descname">execute_view_dataframe_pivot</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private: bool = False</em>, <em>dropna: bool = False</em>, <em>fill_value: bool = None</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → pandas.core.frame.DataFrame<a class="headerlink" href="#TM1py.CellService.execute_view_dataframe_pivot" title="Permalink to this definition">¶</a></dt>
-<dd><p>Execute a cube view to get a pandas pivot dataframe, in the shape of the cube view</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.execute_view_dataframe_pivot
+__execute_view_dataframe_pivot__(`cube_name: str`, `view_name: str`, `private: bool = False`, `dropna: bool = False`, `fill_value: bool = None`, `sandbox_name: str = None`, `**kwargs`) → pandas.core.frame.DataFrame
+**Execute a cube view to get a pandas pivot dataframe, in the shape of the cube view**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1171,25 +684,13 @@ Cells with Zero/null are omitted !</p>
 |`dropna`||
 |`fill_value`||
 |`sandbox_name`|str|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_view_dataframe_shaped">
-<code class="descname">execute_view_dataframe_shaped</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private: bool = False</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → pandas.core.frame.DataFrame<a class="headerlink" href="#TM1py.CellService.execute_view_dataframe_shaped" title="Permalink to this definition">¶</a></dt>
+
+## CellService.execute_view_dataframe_shaped
+__execute_view_dataframe_shaped__(`cube_name: str`, `view_name: str`, `private: bool = False`, `sandbox_name: str = None`, `**kwargs`) → pandas.core.frame.DataFrame
 <dd><p>Retrieves data from cube in the shape of the query.
 Dimensions on rows can be stacked. One dimension must be placed on columns. Title selections are ignored.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1198,26 +699,14 @@ Dimensions on rows can be stacked. One dimension must be placed on columns. Titl
 |`private`||
 |`sandbox_name`|str|
 |`kwargs`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_view_elements_value_dict">
-<code class="descname">execute_view_elements_value_dict</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private: bool = False</em>, <em>top: int = None</em>, <em>skip: int = None</em>, <em>skip_zeros: bool = True</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>element_separator: str = '|'</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Utils.Utils.CaseAndSpaceInsensitiveDict<a class="headerlink" href="#TM1py.CellService.execute_view_elements_value_dict" title="Permalink to this definition">¶</a></dt>
+
+## CellService.execute_view_elements_value_dict
+__execute_view_elements_value_dict__(`cube_name: str`, `view_name: str`, `private: bool = False`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `element_separator: str = '|'`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveDict
 <dd><p>Optimized for performance. Get a Dict(tuple, value) from an existing Cube View
 Context dimensions are omitted in the resulting Dataframe !
 Cells with Zero/null are omitted by default, but still configurable!</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1231,24 +720,12 @@ Cells with Zero/null are omitted by default, but still configurable!</p>
 |`skip_rule_derived_cells`|skip rule derived cells in cellset|
 |`element_separator`|separator for the dimension element combination|
 |`sandbox_name`|str|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">CaseAndSpaceInsensitiveDict {‘2020|Jan|Sales’: 2000, ‘2020|Feb|Sales’: 3000}</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+CaseAndSpaceInsensitiveDict {‘2020|Jan|Sales’: 2000, ‘2020|Feb|Sales’: 3000}
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_view_raw">
-<code class="descname">execute_view_raw</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private: bool = False</em>, <em>cell_properties: Iterable[str] = None</em>, <em>elem_properties: Iterable[str] = None</em>, <em>member_properties: Iterable[str] = None</em>, <em>top: int = None</em>, <em>skip_contexts: bool = False</em>, <em>skip: int = None</em>, <em>skip_zeros: bool = False</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>sandbox_name: str = None</em>, <em>use_compact_json: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.CellService.execute_view_raw" title="Permalink to this definition">¶</a></dt>
-<dd><p>Execute a cube view and return the raw data from TM1</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.execute_view_raw
+__execute_view_raw__(`cube_name: str`, `view_name: str`, `private: bool = False`, `cell_properties: Iterable[str] = None`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `top: int = None`, `skip_contexts: bool = False`, `skip: int = None`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `**kwargs`) → Dict[KT, VT]
+**Execute a cube view and return the raw data from TM1**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1266,24 +743,12 @@ Cells with Zero/null are omitted by default, but still configurable!</p>
 |`skip_rule_derived_cells`|skip rule derived cells in cellset|
 |`sandbox_name`|str|
 |`use_compact_json`|bool|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">Raw format from TM1.</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+Raw format from TM1.
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_view_rows_and_values">
-<code class="descname">execute_view_rows_and_values</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private: bool = False</em>, <em>element_unique_names: bool = True</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict<a class="headerlink" href="#TM1py.CellService.execute_view_rows_and_values" title="Permalink to this definition">¶</a></dt>
-<dd><p>Execute cube view and retrieve row element names and values in a case and space insensitive dictionary</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.execute_view_rows_and_values
+__execute_view_rows_and_values__(`cube_name: str`, `view_name: str`, `private: bool = False`, `element_unique_names: bool = True`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict
+**Execute cube view and retrieve row element names and values in a case and space insensitive dictionary**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1293,24 +758,12 @@ Cells with Zero/null are omitted by default, but still configurable!</p>
 |`element_unique_names`||
 |`sandbox_name`|str|
 |`kwargs`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_view_rows_and_values_string_set">
-<code class="descname">execute_view_rows_and_values_string_set</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private: bool = False</em>, <em>exclude_empty_cells: bool = True</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet<a class="headerlink" href="#TM1py.CellService.execute_view_rows_and_values_string_set" title="Permalink to this definition">¶</a></dt>
-<dd><p>Retrieve row element names and <strong>string</strong> cell values in a case and space insensitive set</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## CellService.execute_view_rows_and_values_string_set
+__execute_view_rows_and_values_string_set__(`cube_name: str`, `view_name: str`, `private: bool = False`, `exclude_empty_cells: bool = True`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet
+**Retrieve row element names and <strong>string</strong> cell values in a case and space insensitive set**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1319,19 +772,11 @@ Cells with Zero/null are omitted by default, but still configurable!</p>
 |`private`|True (private) or False (public)|
 |`exclude_empty_cells`||
 |`sandbox_name`|str|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_view_ui_array">
-<code class="descname">execute_view_ui_array</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private: bool = False</em>, <em>elem_properties: Iterable[str] = None</em>, <em>member_properties: Iterable[str] = None</em>, <em>value_precision: int = 2</em>, <em>top: int = None</em>, <em>skip: int = None</em>, <em>sandbox_name: str = None</em>, <em>use_compact_json: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.CellService.execute_view_ui_array" title="Permalink to this definition">¶</a></dt>
+
+## CellService.execute_view_ui_array
+__execute_view_ui_array__(`cube_name: str`, `view_name: str`, `private: bool = False`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `value_precision: int = 2`, `top: int = None`, `skip: int = None`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `**kwargs`)
 <dd><p>Useful for grids or charting libraries that want an array of cell values per row.
 Returns 3-dimensional cell structure for tabbed grids or multiple charts.
 Rows and pages are dicts, addressable by their name. Proper order of rows can be obtained in headers[1]
@@ -1368,11 +813,7 @@ Example ‘cells’ return format:</p>
 </dd>
 </dl>
 <p>},</p>
-</div></blockquote>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+</blockquote>
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1386,19 +827,11 @@ Example ‘cells’ return format:</p>
 |`value_precision`|Integer (optional) specifying number of decimal places to return|
 |`sandbox_name`|str|
 |`use_compact_json`|bool|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">dict :{ titles: [], headers: [axis][], cells:{ Page0:{ Row0: {[row values], Row1: [], …}, …}, …}}</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+dict :{ titles: [], headers: [axis][], cells:{ Page0:{ Row0: {[row values], Row1: [], …}, …}, …}}
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_view_ui_dygraph">
-<code class="descname">execute_view_ui_dygraph</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private: bool = False</em>, <em>elem_properties: Iterable[str] = None</em>, <em>member_properties: Iterable[str] = None</em>, <em>value_precision: int = 2</em>, <em>top: int = None</em>, <em>skip: int = None</em>, <em>sandbox_name: str = None</em>, <em>use_compact_json: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.CellService.execute_view_ui_dygraph" title="Permalink to this definition">¶</a></dt>
+## CellService.execute_view_ui_dygraph
+__execute_view_ui_dygraph__(`cube_name: str`, `view_name: str`, `private: bool = False`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `value_precision: int = 2`, `top: int = None`, `skip: int = None`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `**kwargs`)
 <dd><p>Useful for grids or charting libraries that want an array of cell values per row.
 Returns 3-dimensional cell structure for tabbed grids or multiple charts.
 Rows and pages are dicts, addressable by their name. Proper order of rows can be obtained in headers[1]
@@ -1435,11 +868,7 @@ Example ‘cells’ return format:</p>
 </dd>
 </dl>
 <p>},</p>
-</div></blockquote>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+</blockquote>
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1453,24 +882,12 @@ Example ‘cells’ return format:</p>
 |`value_precision`|Integer (optional) specifying number of decimal places to return|
 |`sandbox_name`|str|
 |`use_compact_json`|bool|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.execute_view_values">
-<code class="descname">execute_view_values</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private: bool = False</em>, <em>sandbox_name: str = None</em>, <em>skip_zeros: bool = False</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>use_compact_json: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[Union[str, float]]<a class="headerlink" href="#TM1py.CellService.execute_view_values" title="Permalink to this definition">¶</a></dt>
-<dd><p>Execute view and retrieve only the cell values</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## CellService.execute_view_values
+__execute_view_values__(`cube_name: str`, `view_name: str`, `private: bool = False`, `sandbox_name: str = None`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → List[Union[str, float]]
+**Execute view and retrieve only the cell values**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1483,24 +900,12 @@ Example ‘cells’ return format:</p>
 |`skip_consolidated_cells`|bool|
 |`skip_rule_derived_cells`|bool|
 |`kwargs`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.extract_cellset">
-<code class="descname">extract_cellset</code><span class="sig-paren">(</span><em>cellset_id: str</em>, <em>cell_properties: Iterable[str] = None</em>, <em>top: int = None</em>, <em>skip: int = None</em>, <em>delete_cellset: bool = True</em>, <em>skip_contexts: bool = False</em>, <em>skip_zeros: bool = False</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>sandbox_name: str = None</em>, <em>element_unique_names: bool = True</em>, <em>skip_cell_properties: bool = False</em>, <em>use_compact_json: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict<a class="headerlink" href="#TM1py.CellService.extract_cellset" title="Permalink to this definition">¶</a></dt>
-<dd><p>Execute cellset and return the cells with their properties</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## CellService.extract_cellset
+__extract_cellset__(`cellset_id: str`, `cell_properties: Iterable[str] = None`, `top: int = None`, `skip: int = None`, `delete_cellset: bool = True`, `skip_contexts: bool = False`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `element_unique_names: bool = True`, `skip_cell_properties: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict
+**Execute cellset and return the cells with their properties**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1517,77 +922,38 @@ Example ‘cells’ return format:</p>
 |`element_unique_names`|‘[d1].[h1].[e1]’ or ‘e1’|
 |`skip_cell_properties`|cell values in result dictionary, instead of cell_properties dictionary|
 |`use_compact_json`|bool|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">Content in sweet concise strcuture.</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+Content in sweet concise strcuture.
 
-<dl class="method">
-<dt id="TM1py.CellService.extract_cellset_cellcount">
-<code class="descname">extract_cellset_cellcount</code><span class="sig-paren">(</span><em>cellset_id: str</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → int<a class="headerlink" href="#TM1py.CellService.extract_cellset_cellcount" title="Permalink to this definition">¶</a></dt>
-<dd><p>Retrieve number of cells in the cellset</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.extract_cellset_cellcount
+__extract_cellset_cellcount__(`cellset_id: str`, `sandbox_name: str = None`, `**kwargs`) → int
+**Retrieve number of cells in the cellset**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cellset_id`||
 |`sandbox_name`|str|
 |`kwargs`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.extract_cellset_cells_raw">
-<code class="descname">extract_cellset_cells_raw</code><span class="sig-paren">(</span><em>cellset_id: str</em>, <em>cell_properties: Iterable[str] = None</em>, <em>top: int = None</em>, <em>skip: int = None</em>, <em>skip_zeros: bool = False</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.CellService.extract_cellset_cells_raw" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.extract_cellset_composition">
-<code class="descname">extract_cellset_composition</code><span class="sig-paren">(</span><em>cellset_id: str</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.CellService.extract_cellset_composition" title="Permalink to this definition">¶</a></dt>
-<dd><p>Retrieve composition of dimensions on the axes in the cellset</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.extract_cellset_cells_raw
+__extract_cellset_cells_raw__(`cellset_id: str`, `cell_properties: Iterable[str] = None`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `**kwargs`)
+## CellService.extract_cellset_composition
+__extract_cellset_composition__(`cellset_id: str`, `sandbox_name: str = None`, `**kwargs`)
+**Retrieve composition of dimensions on the axes in the cellset**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cellset_id`||
 |`kwargs`||
 |`sandbox_name`|str|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.extract_cellset_csv">
-<code class="descname">extract_cellset_csv</code><span class="sig-paren">(</span><em>cellset_id: str</em>, <em>top: int = None</em>, <em>skip: int = None</em>, <em>skip_zeros: bool = True</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>csv_dialect: Optional[csv.Dialect] = None</em>, <em>line_separator: str = '\r\n'</em>, <em>value_separator: str = '</em>, <em>'</em>, <em>sandbox_name: str = None</em>, <em>include_attributes: bool = False</em>, <em>use_compact_json: bool = False</em>, <em>include_headers: bool = True</em>, <em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.CellService.extract_cellset_csv" title="Permalink to this definition">¶</a></dt>
-<dd><p>Execute cellset and return only the ‘Content’, in csv format</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## CellService.extract_cellset_csv
+__extract_cellset_csv__(`cellset_id: str`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `csv_dialect: Optional[csv.Dialect] = None`, `line_separator: str = '\r\n'`, `value_separator: str = '`, `'`, `sandbox_name: str = None`, `include_attributes: bool = False`, `use_compact_json: bool = False`, `include_headers: bool = True`, `**kwargs`) → str
+**Execute cellset and return only the ‘Content’, in csv format**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1600,27 +966,16 @@ Example ‘cells’ return format:</p>
 |`csv_dialect`|provide all csv output settings through standard library csv.Dialect
 If not provided dialect is created based on line_separator and value_separator arguments.|
 |`line_separator`||
-</ul>
-</td>
-</tr>
-</tbody>
-</table>
 <p>:param value_separator
 :param sandbox_name: str
 :param include_attributes: include attribute columns
 :param use_compact_json: bool
 :param include_headers: bool
 :return: Raw format from TM1.</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.extract_cellset_csv_iter_json">
-<code class="descname">extract_cellset_csv_iter_json</code><span class="sig-paren">(</span><em>cellset_id: str</em>, <em>top: int = None</em>, <em>skip: int = None</em>, <em>skip_zeros: bool = True</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>csv_dialect: Optional[csv.Dialect] = None</em>, <em>line_separator: str = '\r\n'</em>, <em>value_separator: str = '</em>, <em>'</em>, <em>sandbox_name: str = None</em>, <em>include_attributes: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.CellService.extract_cellset_csv_iter_json" title="Permalink to this definition">¶</a></dt>
-<dd><p>Execute cellset and return only the ‘Content’, in csv format</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.extract_cellset_csv_iter_json
+__extract_cellset_csv_iter_json__(`cellset_id: str`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `csv_dialect: Optional[csv.Dialect] = None`, `line_separator: str = '\r\n'`, `value_separator: str = '`, `'`, `sandbox_name: str = None`, `include_attributes: bool = False`, `**kwargs`) → str
+**Execute cellset and return only the ‘Content’, in csv format**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1633,25 +988,14 @@ If not provided dialect is created based on line_separator and value_separator a
 |`csv_dialect`|provide all csv output settings through standard library csv.Dialect
 If not provided dialect is created based on line_separator and value_separator arguments.|
 |`line_separator`||
-</ul>
-</td>
-</tr>
-</tbody>
-</table>
 <p>:param value_separator
 :param sandbox_name: str
 :param include_attributes: boolean
 :return: Raw format from TM1.</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.extract_cellset_dataframe">
-<code class="descname">extract_cellset_dataframe</code><span class="sig-paren">(</span><em>cellset_id: str</em>, <em>top: int = None</em>, <em>skip: int = None</em>, <em>skip_zeros: bool = True</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>sandbox_name: str = None</em>, <em>include_attributes: bool = False</em>, <em>use_iterative_json: bool = False</em>, <em>use_compact_json: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → pandas.core.frame.DataFrame<a class="headerlink" href="#TM1py.CellService.extract_cellset_dataframe" title="Permalink to this definition">¶</a></dt>
-<dd><p>Build pandas data frame from cellset_id</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.extract_cellset_dataframe
+__extract_cellset_dataframe__(`cellset_id: str`, `top: int = None`, `skip: int = None`, `skip_zeros: bool = True`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `include_attributes: bool = False`, `use_iterative_json: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → pandas.core.frame.DataFrame
+**Build pandas data frame from cellset_id**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1664,25 +1008,14 @@ If not provided dialect is created based on line_separator and value_separator a
 |`sandbox_name`|str|
 |`include_attributes`|include attribute columns|
 |`use_iterative_json`|use iterative json parsing to reduce memory consumption significantly.|
-</ul>
-</td>
-</tr>
-</tbody>
-</table>
 <p>Comes at a cost of 3-5% performance.
 :param use_compact_json: bool
 :param kwargs:
 :return:</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.extract_cellset_dataframe_pivot">
-<code class="descname">extract_cellset_dataframe_pivot</code><span class="sig-paren">(</span><em>cellset_id: str</em>, <em>dropna: bool = False</em>, <em>fill_value: bool = False</em>, <em>sandbox_name: str = None</em>, <em>use_compact_json: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → pandas.core.frame.DataFrame<a class="headerlink" href="#TM1py.CellService.extract_cellset_dataframe_pivot" title="Permalink to this definition">¶</a></dt>
-<dd><p>Extract a pivot table (pandas dataframe) from a cellset in TM1</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.extract_cellset_dataframe_pivot
+__extract_cellset_dataframe_pivot__(`cellset_id: str`, `dropna: bool = False`, `fill_value: bool = False`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `**kwargs`) → pandas.core.frame.DataFrame
+**Extract a pivot table (pandas dataframe) from a cellset in TM1**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1692,39 +1025,22 @@ If not provided dialect is created based on line_separator and value_separator a
 |`kwargs`||
 |`sandbox_name`|str|
 |`use_compact_json`|bool|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.extract_cellset_dataframe_shaped">
-<code class="descname">extract_cellset_dataframe_shaped</code><span class="sig-paren">(</span><em>cellset_id: str</em>, <em>sandbox_name: str = None</em>, <em>display_attribute: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → pandas.core.frame.DataFrame<a class="headerlink" href="#TM1py.CellService.extract_cellset_dataframe_shaped" title="Permalink to this definition">¶</a></dt>
+
+## CellService.extract_cellset_dataframe_shaped
+__extract_cellset_dataframe_shaped__(`cellset_id: str`, `sandbox_name: str = None`, `display_attribute: bool = False`, `**kwargs`) → pandas.core.frame.DataFrame
 <dd><p>Retrieves data from cellset in the shape of the query.
 Dimensions on rows can be stacked. One dimension must be placed on columns. Title selections are ignored.</p>
 <p>:param cellset_id
 :param sandbox_name: str
 :param display_attribute: bool, show element name or first attribute from MDX PROPERTIES clause</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.extract_cellset_metadata_raw">
-<code class="descname">extract_cellset_metadata_raw</code><span class="sig-paren">(</span><em>cellset_id: str</em>, <em>elem_properties: Iterable[str] = None</em>, <em>member_properties: Iterable[str] = None</em>, <em>top: int = None</em>, <em>skip: int = None</em>, <em>skip_contexts: bool = False</em>, <em>include_hierarchies: bool = False</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.CellService.extract_cellset_metadata_raw" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CellService.extract_cellset_raw">
-<code class="descname">extract_cellset_raw</code><span class="sig-paren">(</span><em>cellset_id: str</em>, <em>cell_properties: Iterable[str] = None</em>, <em>elem_properties: Iterable[str] = None</em>, <em>member_properties: Iterable[str] = None</em>, <em>top: int = None</em>, <em>skip: int = None</em>, <em>skip_contexts: bool = False</em>, <em>skip_zeros: bool = False</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>sandbox_name: str = None</em>, <em>include_hierarchies: bool = False</em>, <em>use_compact_json: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.CellService.extract_cellset_raw" title="Permalink to this definition">¶</a></dt>
-<dd><p>Extract full cellset data and return the raw data from TM1</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.extract_cellset_metadata_raw
+__extract_cellset_metadata_raw__(`cellset_id: str`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `top: int = None`, `skip: int = None`, `skip_contexts: bool = False`, `include_hierarchies: bool = False`, `sandbox_name: str = None`, `**kwargs`)
+## CellService.extract_cellset_raw
+__extract_cellset_raw__(`cellset_id: str`, `cell_properties: Iterable[str] = None`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `top: int = None`, `skip: int = None`, `skip_contexts: bool = False`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `include_hierarchies: bool = False`, `use_compact_json: bool = False`, `**kwargs`) → Dict[KT, VT]
+**Extract full cellset data and return the raw data from TM1**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1741,24 +1057,12 @@ Dimensions on rows can be stacked. One dimension must be placed on columns. Titl
 |`sandbox_name`|str|
 |`include_hierarchies`|retrieve Hierarchies property on Axes|
 |`use_compact_json`|bool|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">Raw format from TM1.</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+Raw format from TM1.
 
-<dl class="method">
-<dt id="TM1py.CellService.extract_cellset_raw_response">
-<code class="descname">extract_cellset_raw_response</code><span class="sig-paren">(</span><em>cellset_id: str</em>, <em>cell_properties: Iterable[str] = None</em>, <em>elem_properties: Iterable[str] = None</em>, <em>member_properties: Iterable[str] = None</em>, <em>top: int = None</em>, <em>skip: int = None</em>, <em>skip_contexts: bool = False</em>, <em>skip_zeros: bool = False</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>sandbox_name: str = None</em>, <em>include_hierarchies: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CellService.extract_cellset_raw_response" title="Permalink to this definition">¶</a></dt>
-<dd><p>Extract full cellset data and return the raw data from TM1</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.extract_cellset_raw_response
+__extract_cellset_raw_response__(`cellset_id: str`, `cell_properties: Iterable[str] = None`, `elem_properties: Iterable[str] = None`, `member_properties: Iterable[str] = None`, `top: int = None`, `skip: int = None`, `skip_contexts: bool = False`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `sandbox_name: str = None`, `include_hierarchies: bool = False`, `**kwargs`) → requests.models.Response
+**Extract full cellset data and return the raw data from TM1**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1774,24 +1078,12 @@ Dimensions on rows can be stacked. One dimension must be placed on columns. Titl
 |`skip_rule_derived_cells`|skip rule derived cells in cellset|
 |`sandbox_name`|str|
 |`include_hierarchies`|retrieve Hierarchies property on Axes|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">Raw format from TM1.</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+Raw format from TM1.
 
-<dl class="method">
-<dt id="TM1py.CellService.extract_cellset_rows_and_values">
-<code class="descname">extract_cellset_rows_and_values</code><span class="sig-paren">(</span><em>cellset_id: str</em>, <em>element_unique_names: bool = True</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict<a class="headerlink" href="#TM1py.CellService.extract_cellset_rows_and_values" title="Permalink to this definition">¶</a></dt>
-<dd><p>Retrieve row element names and values in a case and space insensitive dictionary</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.extract_cellset_rows_and_values
+__extract_cellset_rows_and_values__(`cellset_id: str`, `element_unique_names: bool = True`, `sandbox_name: str = None`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveTuplesDict
+**Retrieve row element names and values in a case and space insensitive dictionary**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1799,24 +1091,12 @@ Dimensions on rows can be stacked. One dimension must be placed on columns. Titl
 |`element_unique_names`||
 |`kwargs`||
 |`sandbox_name`|str|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.extract_cellset_values">
-<code class="descname">extract_cellset_values</code><span class="sig-paren">(</span><em>cellset_id: str</em>, <em>sandbox_name: str = None</em>, <em>use_compact_json: bool = False</em>, <em>skip_zeros: bool = False</em>, <em>skip_consolidated_cells: bool = False</em>, <em>skip_rule_derived_cells: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[Union[str, float]]<a class="headerlink" href="#TM1py.CellService.extract_cellset_values" title="Permalink to this definition">¶</a></dt>
-<dd><p>Extract cellset data and return only the cells and values</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## CellService.extract_cellset_values
+__extract_cellset_values__(`cellset_id: str`, `sandbox_name: str = None`, `use_compact_json: bool = False`, `skip_zeros: bool = False`, `skip_consolidated_cells: bool = False`, `skip_rule_derived_cells: bool = False`, `**kwargs`) → List[Union[str, float]]
+**Extract cellset data and return only the cells and values**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1826,91 +1106,41 @@ Dimensions on rows can be stacked. One dimension must be placed on columns. Titl
 |`skip_zeros`|bool|
 |`skip_consolidated_cells`|bool|
 |`skip_rule_derived_cells`|bool|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">Raw format from TM1.</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+Raw format from TM1.
 
-<dl class="method">
-<dt id="TM1py.CellService.generate_enable_sandbox_ti">
-<code class="descname">generate_enable_sandbox_ti</code><span class="sig-paren">(</span><em>sandbox_name</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.CellService.generate_enable_sandbox_ti" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CellService.get_cellset_cells_count">
-<code class="descname">get_cellset_cells_count</code><span class="sig-paren">(</span><em>mdx: str</em><span class="sig-paren">)</span> → int<a class="headerlink" href="#TM1py.CellService.get_cellset_cells_count" title="Permalink to this definition">¶</a></dt>
-<dd><p>Execute MDX in order to understand how many cells are in a cellset</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.generate_enable_sandbox_ti
+__generate_enable_sandbox_ti__(`sandbox_name`)
+## CellService.get_cellset_cells_count
+__get_cellset_cells_count__(`mdx: str`) → int
+**Execute MDX in order to understand how many cells are in a cellset**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`mdx`|MDX Query, as string|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">Number of Cells in the CellSet</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CellService.get_cube_service">
-<code class="descname">get_cube_service</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.CellService.get_cube_service" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CellService.get_dimension_names_for_writing">
-<code class="descname">get_dimension_names_for_writing</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.CellService.get_dimension_names_for_writing" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get dimensions of a cube. Skip sandbox dimension</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">Number of Cells in the CellSet
+## CellService.get_cube_service
+__get_cube_service__()
+## CellService.get_dimension_names_for_writing
+__get_dimension_names_for_writing__(`cube_name: str`, `**kwargs`) → List[str]
+**Get dimensions of a cube. Skip sandbox dimension**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`||
 |`kwargs`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.get_element_service">
-<code class="descname">get_element_service</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.CellService.get_element_service" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.get_elements_from_all_measure_hierarchies">
-<code class="descname">get_elements_from_all_measure_hierarchies</code><span class="sig-paren">(</span><em>cube_name: str</em><span class="sig-paren">)</span> → Dict[str, str]<a class="headerlink" href="#TM1py.CellService.get_elements_from_all_measure_hierarchies" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CellService.get_error_log_file_content">
-<code class="descname">get_error_log_file_content</code><span class="sig-paren">(</span><em>file_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.CellService.get_error_log_file_content" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CellService.get_value">
-<code class="descname">get_value</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>element_string: str</em>, <em>dimensions: List[str] = None</em>, <em>sandbox_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Union[str, float]<a class="headerlink" href="#TM1py.CellService.get_value" title="Permalink to this definition">¶</a></dt>
-<dd><p>Element_String describes the Dimension-Hierarchy-Element arrangement</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.get_element_service
+__get_element_service__()
+## CellService.get_elements_from_all_measure_hierarchies
+__get_elements_from_all_measure_hierarchies__(`cube_name: str`) → Dict[str, str]
+## CellService.get_error_log_file_content
+__get_error_log_file_content__(`file_name: str`, `**kwargs`) → str
+## CellService.get_value
+__get_value__(`cube_name: str`, `element_string: str`, `dimensions: List[str] = None`, `sandbox_name: str = None`, `**kwargs`) → Union[str, float]
+**Element_String describes the Dimension-Hierarchy-Element arrangement**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1922,29 +1152,14 @@ Dimensions on rows can be stacked. One dimension must be placed on columns. Titl
 - If no Hierarchy is specified. Default Hierarchy will be addressed|
 |`dimensions`|List of dimension names in correct order|
 |`sandbox_name`|str|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.get_view_content">
-<code class="descname">get_view_content</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>cell_properties: Iterable[str] = None</em>, <em>private: bool = False</em>, <em>top: int = None</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.CellService.get_view_content" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.relative_proportional_spread">
-<code class="descname">relative_proportional_spread</code><span class="sig-paren">(</span><em>value: float, cube: str, unique_element_names: Iterable[str], reference_unique_element_names: Iterable[str], reference_cube: str = None, sandbox_name: str = None, **kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CellService.relative_proportional_spread" title="Permalink to this definition">¶</a></dt>
-<dd><p>Execute relative proportional spread</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.get_view_content
+__get_view_content__(`cube_name: str`, `view_name: str`, `cell_properties: Iterable[str] = None`, `private: bool = False`, `top: int = None`)
+## CellService.relative_proportional_spread
+__relative_proportional_spread__(`value: float, cube: str, unique_element_names: Iterable[str], reference_unique_element_names: Iterable[str], reference_cube: str = None, sandbox_name: str = None, **kwargs`) → requests.models.Response
+**Execute relative proportional spread**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -1954,39 +1169,19 @@ Dimensions on rows can be stacked. One dimension must be placed on columns. Titl
 |`reference_cube`|name of the reference cube. Can be None|
 |`reference_unique_element_names`|reference cell coordinates as unique element names|
 |`sandbox_name`|str|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.sandbox_exists">
-<code class="descname">sandbox_exists</code><span class="sig-paren">(</span><em>sandbox_name</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.CellService.sandbox_exists" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.trace_cell_calculation">
-<code class="descname">trace_cell_calculation</code><span class="sig-paren">(</span><em>cube_name: str, elements: Union[Iterable[T_co], str], dimensions: Iterable[str] = None, sandbox_name: str = None, depth: int = 1, **kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.CellService.trace_cell_calculation" title="Permalink to this definition">¶</a></dt>
-<dd><p>Trace cell calculation at specified coordinates</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.sandbox_exists
+__sandbox_exists__(`sandbox_name`) → bool
+## CellService.trace_cell_calculation
+__trace_cell_calculation__(`cube_name: str, elements: Union[Iterable[T_co], str], dimensions: Iterable[str] = None, sandbox_name: str = None, depth: int = 1, **kwargs`) → Dict[KT, VT]
+**Trace cell calculation at specified coordinates**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`|name of the target cube|
 |`elements`||
-</ul>
-</td>
-</tr>
-</tbody>
-</table>
 <dl class="docutils">
 <dt>string “Hierarchy1::Element1 &amp;&amp; Hierarchy2::Element4, Element9, Element2”</dt>
 <dd><ul class="first last simple">
@@ -1994,7 +1189,6 @@ Dimensions on rows can be stacked. One dimension must be placed on columns. Titl
 <li>The , separates the element-selections|
 <li>If more than one hierarchy is selected per dimension &amp;&amp; splits the elementselections|
 <li>If no Hierarchy is specified. Default Hierarchy will be addressed|
-</ul>
 </dd>
 </dl>
 <p>or
@@ -2003,26 +1197,15 @@ Iterable [Element1, Element2, Element3]
 :param sandbox_name: str
 :param depth: optional. Depth of the component trace that will be returned. Deeper traces take longer
 :return: trace json string</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.trace_cell_feeders">
-<code class="descname">trace_cell_feeders</code><span class="sig-paren">(</span><em>cube_name: str, elements: Union[Iterable[T_co], str], dimensions: Iterable[str] = None, sandbox_name: str = None, **kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.CellService.trace_cell_feeders" title="Permalink to this definition">¶</a></dt>
-<dd><p>Trace feeders from a cell</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.trace_cell_feeders
+__trace_cell_feeders__(`cube_name: str, elements: Union[Iterable[T_co], str], dimensions: Iterable[str] = None, sandbox_name: str = None, **kwargs`) → Dict[KT, VT]
+**Trace feeders from a cell**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`|name of the target cube|
 |`elements`||
-</ul>
-</td>
-</tr>
-</tbody>
-</table>
 <dl class="docutils">
 <dt>string “Hierarchy1::Element1 &amp;&amp; Hierarchy2::Element4, Element9, Element2”</dt>
 <dd><ul class="first last simple">
@@ -2030,7 +1213,6 @@ Iterable [Element1, Element2, Element3]
 <li>The , separates the element-selections|
 <li>If more than one hierarchy is selected per dimension &amp;&amp; splits the elementselections|
 <li>If no Hierarchy is specified. Default Hierarchy will be addressed|
-</ul>
 </dd>
 </dl>
 <p>or
@@ -2038,36 +1220,17 @@ Iterable [Element1, Element2, Element3]
 :param dimensions: optional. Dimension names in their natural order. Will speed up the execution!
 :param sandbox_name: str
 :return: feeder trace</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.transaction_log_is_active">
-<code class="descname">transaction_log_is_active</code><span class="sig-paren">(</span><em>cube_name: str</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.CellService.transaction_log_is_active" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CellService.undo_changeset">
-<code class="descname">undo_changeset</code><span class="sig-paren">(</span><em>changeset: str</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CellService.undo_changeset" title="Permalink to this definition">¶</a></dt>
-<dd><p>undo a changeset. Similar to rolling back transactions.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">Change set ID</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CellService.update_cellset">
-<code class="descname">update_cellset</code><span class="sig-paren">(</span><em>cellset_id: str, values: Iterable[T_co], sandbox_name: str = None, changeset: str = None, **kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CellService.update_cellset" title="Permalink to this definition">¶</a></dt>
-<dd><p>Write values into cellset</p>
+## CellService.transaction_log_is_active
+__transaction_log_is_active__(`cube_name: str`) → bool
+## CellService.undo_changeset
+__undo_changeset__(`changeset: str`) → requests.models.Response
+**undo a changeset. Similar to rolling back transactions.**
+## Returns:</th><td class="field-body">Change set ID
+## CellService.update_cellset
+__update_cellset__(`cellset_id: str, values: Iterable[T_co], sandbox_name: str = None, changeset: str = None, **kwargs`) → requests.models.Response
+**Write values into cellset**
 <p>Number of values must match the number of cells in the cellset</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -2075,28 +1238,16 @@ Iterable [Element1, Element2, Element3]
 |`values`|iterable with Numeric and String values|
 |`sandbox_name`|str|
 |`changeset`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.CellService.write">
-<code class="descname">write</code><span class="sig-paren">(</span><em>cube_name: str, cellset_as_dict: Dict[KT, VT], dimensions: Iterable[str] = None, increment: bool = False, deactivate_transaction_log: bool = False, reactivate_transaction_log: bool = False, sandbox_name: str = None, use_ti=False, use_changeset: bool = False, precision: int = None, skip_non_updateable: bool = False, measure_dimension_elements: Dict[KT, VT] = None, **kwargs</em><span class="sig-paren">)</span> → Optional[str]<a class="headerlink" href="#TM1py.CellService.write" title="Permalink to this definition">¶</a></dt>
-<dd><p>Write values to a cube</p>
+
+## CellService.write
+__write__(`cube_name: str, cellset_as_dict: Dict[KT, VT], dimensions: Iterable[str] = None, increment: bool = False, deactivate_transaction_log: bool = False, reactivate_transaction_log: bool = False, sandbox_name: str = None, use_ti=False, use_changeset: bool = False, precision: int = None, skip_non_updateable: bool = False, measure_dimension_elements: Dict[KT, VT] = None, **kwargs`) → Optional[str]
+**Write values to a cube**
 <p>Same signature as <cite>write_values</cite> method, but faster since it uses <cite>write_values_through_cellset</cite>
 behind the scenes.</p>
 <p>Supports incrementing cell values through optional <cite>increment</cite> argument
 Spreading through spreading shortcuts is not supported!</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -2110,27 +1261,16 @@ Spreading through spreading shortcuts is not supported!</p>
 |`use_ti`|Use unbound process to write. Requires admin permissions. causes massive performance improvement.|
 |`use_changeset`|Enable ChangesetID: True or False|
 |`precision`|max precision when writhing through unbound process.|
-</ul>
-</td>
-</tr>
-</tbody>
-</table>
 <p>Necessary when dealing with large numbers to avoid “number too long” TI syntax error.
 :param skip_non_updateable skip cells that are not updateable (e.g. rule derived or consolidated)
 :param measure_dimension_elements: dictionary of measure elements and their types to improve
 performance when <cite>use_ti</cite> is <cite>True</cite>.
 When all written values are numeric you can pass a default dict with default key ‘Numeric’
 :return: changeset or None</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.write_async">
-<code class="descname">write_async</code><span class="sig-paren">(</span><em>cube_name: str, cells: Dict[KT, VT], slice_size: int, max_workers: int, dimensions: Iterable[str] = None, increment: bool = False, deactivate_transaction_log: bool = False, reactivate_transaction_log: bool = False, sandbox_name: str = None, precision: int = None, measure_dimension_elements: Dict[KT, VT] = None, **kwargs</em><span class="sig-paren">)</span> → Optional[str]<a class="headerlink" href="#TM1py.CellService.write_async" title="Permalink to this definition">¶</a></dt>
-<dd><p>Write asynchronously</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.write_async
+__write_async__(`cube_name: str, cells: Dict[KT, VT], slice_size: int, max_workers: int, dimensions: Iterable[str] = None, increment: bool = False, deactivate_transaction_log: bool = False, reactivate_transaction_log: bool = False, sandbox_name: str = None, precision: int = None, measure_dimension_elements: Dict[KT, VT] = None, **kwargs`) → Optional[str]
+**Write asynchronously**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -2144,21 +1284,14 @@ When all written values are numeric you can pass a default dict with default key
 |`reactivate_transaction_log`||
 |`sandbox_name`||
 |`precision`|max precision when writhing through unbound process.|
-</ul>
-</td>
-</tr>
-</tbody>
-</table>
 <p>Necessary to decrease when dealing with large numbers to avoid “number too long” TI syntax error.
 :param measure_dimension_elements: dictionary of measure elements and their types to improve
 performance when <cite>use_ti</cite> is <cite>True</cite>.
 :param kwargs:
 :return:</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.write_dataframe">
-<code class="descname">write_dataframe</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>data: pandas.core.frame.DataFrame</em>, <em>dimensions: Iterable[str] = None</em>, <em>increment: bool = False</em>, <em>deactivate_transaction_log: bool = False</em>, <em>reactivate_transaction_log: bool = False</em>, <em>sandbox_name: str = None</em>, <em>use_ti: bool = False</em>, <em>use_changeset: bool = False</em>, <em>precision: int = None</em>, <em>skip_non_updateable: bool = False</em>, <em>measure_dimension_elements: Dict[KT</em>, <em>VT] = None</em>, <em>sum_numeric_duplicates: bool = True</em>, <em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.CellService.write_dataframe" title="Permalink to this definition">¶</a></dt>
+## CellService.write_dataframe
+__write_dataframe__(`cube_name: str`, `data: pandas.core.frame.DataFrame`, `dimensions: Iterable[str] = None`, `increment: bool = False`, `deactivate_transaction_log: bool = False`, `reactivate_transaction_log: bool = False`, `sandbox_name: str = None`, `use_ti: bool = False`, `use_changeset: bool = False`, `precision: int = None`, `skip_non_updateable: bool = False`, `measure_dimension_elements: Dict[KT`, `VT] = None`, `sum_numeric_duplicates: bool = True`, `**kwargs`) → str
 <dd><p>Function expects same shape as <cite>execute_mdx_dataframe</cite> returns.
 Column order must match dimensions in the target cube with an additional column for the values.
 Column names are not relevant.
@@ -2179,11 +1312,9 @@ performance when <cite>use_ti</cite> is <cite>True</cite>.
 When all written values are numeric you can pass a default dict with default key ‘Numeric’
 :sum_numeric_duplicates: Aggregate numerical values for duplicated intersections
 :return: changeset or None</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.write_dataframe_async">
-<code class="descname">write_dataframe_async</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>data: pandas.core.frame.DataFrame</em>, <em>slice_size_of_dataframe: int</em>, <em>max_workers: int</em>, <em>dimensions: Iterable[str] = None</em>, <em>increment: bool = False</em>, <em>sandbox_name: str = None</em>, <em>deactivate_transaction_log: bool = False</em>, <em>reactivate_transaction_log: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.CellService.write_dataframe_async" title="Permalink to this definition">¶</a></dt>
+## CellService.write_dataframe_async
+__write_dataframe_async__(`cube_name: str`, `data: pandas.core.frame.DataFrame`, `slice_size_of_dataframe: int`, `max_workers: int`, `dimensions: Iterable[str] = None`, `increment: bool = False`, `sandbox_name: str = None`, `deactivate_transaction_log: bool = False`, `reactivate_transaction_log: bool = False`, `**kwargs`)
 <dd><p>Write DataFrame into a cube using unbound TI processes in a multi-threading way. Requires admin permissions.
 For a DataFrame with &gt; 1,000,000 rows, this function will at least save half of runtime compared with <cite>write_dataframe</cite> function.
 Column order must match dimensions in the target cube with an additional column for the values.
@@ -2198,16 +1329,11 @@ Column names are not relevant.
 :param deactivate_transaction_log:
 :param reactivate_transaction_log:
 :return: the Future’s result or raise exception.</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.write_through_cellset">
-<code class="descname">write_through_cellset</code><span class="sig-paren">(</span><em>cube_name: str, cellset_as_dict: Dict[KT, VT], dimensions: Iterable[str] = None, increment: bool = False, deactivate_transaction_log: bool = False, reactivate_transaction_log: bool = False, sandbox_name: str = None, use_changeset: bool = False, skip_non_updateable: bool = False, **kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.CellService.write_through_cellset" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CellService.write_through_unbound_process">
-<code class="descname">write_through_unbound_process</code><span class="sig-paren">(</span><em>cube_name: str, cellset_as_dict: Dict[KT, VT], increment: bool = False, sandbox_name: str = None, precision: int = None, skip_non_updateable: bool = False, measure_dimension_elements: Dict[KT, VT] = None, is_attribute_cube: bool = None, **kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.CellService.write_through_unbound_process" title="Permalink to this definition">¶</a></dt>
+## CellService.write_through_cellset
+__write_through_cellset__(`cube_name: str, cellset_as_dict: Dict[KT, VT], dimensions: Iterable[str] = None, increment: bool = False, deactivate_transaction_log: bool = False, reactivate_transaction_log: bool = False, sandbox_name: str = None, use_changeset: bool = False, skip_non_updateable: bool = False, **kwargs`) → str
+## CellService.write_through_unbound_process
+__write_through_unbound_process__(`cube_name: str, cellset_as_dict: Dict[KT, VT], increment: bool = False, sandbox_name: str = None, precision: int = None, skip_non_updateable: bool = False, measure_dimension_elements: Dict[KT, VT] = None, is_attribute_cube: bool = None, **kwargs`)
 <dd><p>Writes data back to TM1 via an unbound TI process
 :param cube_name: str
 :param cellset_as_dict:
@@ -2220,16 +1346,10 @@ When all written values are numeric you can pass a defaultdict with default key:
 :param is_attribute_cube bool or None
 :param kwargs:
 :return: Success: bool, Messages: list, ChangeSet: None</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CellService.write_value">
-<code class="descname">write_value</code><span class="sig-paren">(</span><em>value: Union[str, float], cube_name: str, element_tuple: Iterable[T_co], dimensions: Iterable[str] = None, sandbox_name: str = None, **kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CellService.write_value" title="Permalink to this definition">¶</a></dt>
-<dd><p>Write value into cube at specified coordinates</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CellService.write_value
+__write_value__(`value: Union[str, float], cube_name: str, element_tuple: Iterable[T_co], dimensions: Iterable[str] = None, sandbox_name: str = None, **kwargs`) → requests.models.Response
+**Write value into cube at specified coordinates**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -2238,26 +1358,14 @@ When all written values are numeric you can pass a defaultdict with default key:
 |`element_tuple`|target coordinates|
 |`dimensions`|optional. Dimension names in their natural order. Will speed up the execution!|
 |`sandbox_name`|str|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">response</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+response
 
-<dl class="method">
-<dt id="TM1py.CellService.write_values">
-<code class="descname">write_values</code><span class="sig-paren">(</span><em>cube_name: str, cellset_as_dict: Dict[KT, VT], dimensions: Iterable[str] = None, sandbox_name: str = None, changeset: str = None, **kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.CellService.write_values" title="Permalink to this definition">¶</a></dt>
-<dd><p>Write values to a cube</p>
+## CellService.write_values
+__write_values__(`cube_name: str, cellset_as_dict: Dict[KT, VT], dimensions: Iterable[str] = None, sandbox_name: str = None, changeset: str = None, **kwargs`) → str
+**Write values to a cube**
 <p>For cellsets with &gt; 1000 cells look into <cite>write</cite> or <cite>write_values_through_cellset</cite>
 Supports spreading shortcuts</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -2266,20 +1374,12 @@ Supports spreading shortcuts</p>
 |`dimensions`|optional. Dimension names in their natural order. Will speed up the execution!|
 |`sandbox_name`|str|
 |`changeset`|str|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">Response</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+Response
 
-<dl class="method">
-<dt id="TM1py.CellService.write_values_through_cellset">
-<code class="descname">write_values_through_cellset</code><span class="sig-paren">(</span><em>mdx: str, values: Iterable[T_co], increment: bool = False, sandbox_name: str = None, **kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.CellService.write_values_through_cellset" title="Permalink to this definition">¶</a></dt>
-<dd><p>Significantly faster than write_values function</p>
+## CellService.write_values_through_cellset
+__write_values_through_cellset__(`mdx: str, values: Iterable[T_co], increment: bool = False, sandbox_name: str = None, **kwargs`) → str
+**Significantly faster than write_values function**
 <p>Cellset gets created according to MDX Expression. For instance:
 [[61, 29 ,13],
 [42, 54, 15],
@@ -2295,10 +1395,6 @@ For instance:
 [68, 51, 42],
 [35, 28, 11]]</p>
 <p>When writing large datasets into TM1 Cubes it can be convenient to call this function asynchronously.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -2306,547 +1402,258 @@ For instance:
 |`values`|List of values. The Order of the List/ Iterable determines the insertion point in the cellset.|
 |`increment`|increment or update cells|
 |`sandbox_name`|str|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">changeset: str</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+changeset: str
 
-</dd></dl>
 
-<dl class="class">
-<dt id="TM1py.ChoreService">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">ChoreService</code><span class="sig-paren">(</span><em>rest: TM1py.Services.RestService.RestService</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ChoreService" title="Permalink to this definition">¶</a></dt>
-<dd><p>Service to handle Object Updates for TM1 Chores</p>
-<dl class="method">
-<dt id="TM1py.ChoreService.activate">
-<code class="descname">activate</code><span class="sig-paren">(</span><em>chore_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ChoreService.activate" title="Permalink to this definition">¶</a></dt>
+## ChoreService
+<em class="property">class `<code class="descclassname">TM1py.</code>__ChoreService__(`rest: TM1py.Services.RestService.RestService`)
+**Service to handle Object Updates for TM1 Chores**
+## ChoreService.activate
+__activate__(`chore_name: str`, `**kwargs`) → requests.models.Response
 <dd><p>activate chore on TM1 Server
 :param chore_name:
 :return: response</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ChoreService.create">
-<code class="descname">create</code><span class="sig-paren">(</span><em>chore: TM1py.Objects.Chore.Chore</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ChoreService.create" title="Permalink to this definition">¶</a></dt>
+## ChoreService.create
+__create__(`chore: TM1py.Objects.Chore.Chore`, `**kwargs`) → requests.models.Response
 <dd><p>create a chore
 :param chore: instance of TM1py.Chore
 :return:</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ChoreService.deactivate">
-<code class="descname">deactivate</code><span class="sig-paren">(</span><em>chore_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ChoreService.deactivate" title="Permalink to this definition">¶</a></dt>
+## ChoreService.deactivate
+__deactivate__(`chore_name: str`, `**kwargs`) → requests.models.Response
 <dd><p>deactivate chore on TM1 Server
 :param chore_name:
 :return: response</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ChoreService.delete">
-<code class="descname">delete</code><span class="sig-paren">(</span><em>chore_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ChoreService.delete" title="Permalink to this definition">¶</a></dt>
+## ChoreService.delete
+__delete__(`chore_name: str`, `**kwargs`) → requests.models.Response
 <dd><p>delete chore in TM1
 :param chore_name:
 :return: response</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ChoreService.execute_chore">
-<code class="descname">execute_chore</code><span class="sig-paren">(</span><em>chore_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ChoreService.execute_chore" title="Permalink to this definition">¶</a></dt>
+## ChoreService.execute_chore
+__execute_chore__(`chore_name: str`, `**kwargs`) → requests.models.Response
 <dd><p>Ask TM1 Server to execute a chore
 :param chore_name: String, name of the chore to be executed
 :return: the response</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ChoreService.exists">
-<code class="descname">exists</code><span class="sig-paren">(</span><em>chore_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.ChoreService.exists" title="Permalink to this definition">¶</a></dt>
-<dd><p>Check if Chore exists</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ChoreService.exists
+__exists__(`chore_name: str`, `**kwargs`) → bool
+**Check if Chore exists**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`chore_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ChoreService.get">
-<code class="descname">get</code><span class="sig-paren">(</span><em>chore_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Objects.Chore.Chore<a class="headerlink" href="#TM1py.ChoreService.get" title="Permalink to this definition">¶</a></dt>
+## Returns:</th><td class="field-body">
+## ChoreService.get
+__get__(`chore_name: str`, `**kwargs`) → TM1py.Objects.Chore.Chore
 <dd><p>Get a chore from the TM1 Server
 :param chore_name:
 :return: instance of TM1py.Chore</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ChoreService.get_all">
-<code class="descname">get_all</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → List[TM1py.Objects.Chore.Chore]<a class="headerlink" href="#TM1py.ChoreService.get_all" title="Permalink to this definition">¶</a></dt>
+## ChoreService.get_all
+__get_all__(`**kwargs`) → List[TM1py.Objects.Chore.Chore]
 <dd><p>get a List of all Chores
 :return: List of TM1py.Chore</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ChoreService.get_all_names">
-<code class="descname">get_all_names</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.ChoreService.get_all_names" title="Permalink to this definition">¶</a></dt>
+## ChoreService.get_all_names
+__get_all_names__(`**kwargs`) → List[str]
 <dd><p>get a List of all Chores
 :return: List of TM1py.Chore</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ChoreService.search_for_parameter_value">
-<code class="descname">search_for_parameter_value</code><span class="sig-paren">(</span><em>parameter_value: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[TM1py.Objects.Chore.Chore]<a class="headerlink" href="#TM1py.ChoreService.search_for_parameter_value" title="Permalink to this definition">¶</a></dt>
+## ChoreService.search_for_parameter_value
+__search_for_parameter_value__(`parameter_value: str`, `**kwargs`) → List[TM1py.Objects.Chore.Chore]
 <dd><dl class="docutils">
 <dt>Return chore details for any/all chores that have a specified value set in the chore parameter settings</dt>
-<dd><a href="#id7"><span class="problematic" id="id8">*</span></a>this will NOT check the process parameter default, rather the defined parameter value saved in the chore</dd>
+<dd><a href="#id7"><span class="problematic" id="id8">*</a>this will NOT check the process parameter default, rather the defined parameter value saved in the chore</dd>
 </dl>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`parameter_value`|string, will search wildcard for string in parameter value using Contains(string)|
-</tr>
-</tbody>
-</table>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ChoreService.search_for_process_name">
-<code class="descname">search_for_process_name</code><span class="sig-paren">(</span><em>process_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[TM1py.Objects.Chore.Chore]<a class="headerlink" href="#TM1py.ChoreService.search_for_process_name" title="Permalink to this definition">¶</a></dt>
-<dd><p>Return chore details for any/all chores that contain specified process name in tasks</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ChoreService.search_for_process_name
+__search_for_process_name__(`process_name: str`, `**kwargs`) → List[TM1py.Objects.Chore.Chore]
+**Return chore details for any/all chores that contain specified process name in tasks**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`process_name`|string, a valid ti process name; spaces will be elimniated|
-</tr>
-</tbody>
-</table>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ChoreService.set_local_start_time">
-<code class="descname">set_local_start_time</code><span class="sig-paren">(</span><em>chore_name: str</em>, <em>date_time: datetime.datetime</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ChoreService.set_local_start_time" title="Permalink to this definition">¶</a></dt>
+## ChoreService.set_local_start_time
+__set_local_start_time__(`chore_name: str`, `date_time: datetime.datetime`, `**kwargs`) → requests.models.Response
 <dd><p>Makes Server crash if chore is activated (10.2.2 FP6) :)
 :param chore_name:
 :param date_time:
 :return:</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ChoreService.update">
-<code class="descname">update</code><span class="sig-paren">(</span><em>chore: TM1py.Objects.Chore.Chore</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ChoreService.update" title="Permalink to this definition">¶</a></dt>
+## ChoreService.update
+__update__(`chore: TM1py.Objects.Chore.Chore`, `**kwargs`)
 <dd><p>update chore on TM1 Server
 does not update: DST Sensitivity!
 :param chore:
 :return:</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ChoreService.update_or_create">
-<code class="descname">update_or_create</code><span class="sig-paren">(</span><em>chore: TM1py.Objects.Chore.Chore</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ChoreService.update_or_create" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ChoreService.update_or_create
+__update_or_create__(`chore: TM1py.Objects.Chore.Chore`, `**kwargs`) → requests.models.Response
 <dl class="staticmethod">
-<dt id="TM1py.ChoreService.zfill_two">
-<em class="property">static </em><code class="descname">zfill_two</code><span class="sig-paren">(</span><em>number: int</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.ChoreService.zfill_two" title="Permalink to this definition">¶</a></dt>
-<dd><p>Pad an int with zeros on the left two create two digit string</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ChoreService.zfill_two
+<em class="property">static `__zfill_two__(`number: int`) → str
+**Pad an int with zeros on the left two create two digit string**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`number`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns:</th><td class="field-body">
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.CubeService">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">CubeService</code><span class="sig-paren">(</span><em>rest: TM1py.Services.RestService.RestService</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.CubeService" title="Permalink to this definition">¶</a></dt>
-<dd><p>Service to handle Object Updates for TM1 Cubes</p>
-<dl class="method">
-<dt id="TM1py.CubeService.check_rules">
-<code class="descname">check_rules</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CubeService.check_rules" title="Permalink to this definition">¶</a></dt>
-<dd><p>Check rules syntax for existing cube on TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CubeService
+<em class="property">class `<code class="descclassname">TM1py.</code>__CubeService__(`rest: TM1py.Services.RestService.RestService`)
+**Service to handle Object Updates for TM1 Cubes**
+## CubeService.check_rules
+__check_rules__(`cube_name: str`, `**kwargs`) → requests.models.Response
+**Check rules syntax for existing cube on TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`|name of a cube|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.create">
-<code class="descname">create</code><span class="sig-paren">(</span><em>cube: TM1py.Objects.Cube.Cube</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CubeService.create" title="Permalink to this definition">¶</a></dt>
-<dd><p>create new cube on TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">response
+## CubeService.create
+__create__(`cube: TM1py.Objects.Cube.Cube`, `**kwargs`) → requests.models.Response
+**create new cube on TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube`|instance of TM1py.Cube|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.delete">
-<code class="descname">delete</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CubeService.delete" title="Permalink to this definition">¶</a></dt>
-<dd><p>Delete a cube in TM1</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">response
+## CubeService.delete
+__delete__(`cube_name: str`, `**kwargs`) → requests.models.Response
+**Delete a cube in TM1**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.exists">
-<code class="descname">exists</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.CubeService.exists" title="Permalink to this definition">¶</a></dt>
-<dd><p>Check if a cube exists. Return boolean.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">response
+## CubeService.exists
+__exists__(`cube_name: str`, `**kwargs`) → bool
+**Check if a cube exists. Return boolean.**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">Boolean</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.get">
-<code class="descname">get</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Objects.Cube.Cube<a class="headerlink" href="#TM1py.CubeService.get" title="Permalink to this definition">¶</a></dt>
-<dd><p>get cube from TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">Boolean
+## CubeService.get
+__get__(`cube_name: str`, `**kwargs`) → TM1py.Objects.Cube.Cube
+**get cube from TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">instance of TM1py.Cube</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.get_all">
-<code class="descname">get_all</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → List[TM1py.Objects.Cube.Cube]<a class="headerlink" href="#TM1py.CubeService.get_all" title="Permalink to this definition">¶</a></dt>
-<dd><p>get all cubes from TM1 Server as TM1py.Cube instances</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">List of TM1py.Cube instances</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.get_all_names">
-<code class="descname">get_all_names</code><span class="sig-paren">(</span><em>skip_control_cubes: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.CubeService.get_all_names" title="Permalink to this definition">¶</a></dt>
-<dd><p>Ask TM1 Server for list of all cube names</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-<tr class="field-odd field"><th class="field-name" colspan="2">Skip_control_cubes:</th></tr>
-<tr class="field-odd field"><td>&nbsp;</td><td class="field-body">bool, True will exclude control cubes from list</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">List of Strings</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.get_all_names_with_rules">
-<code class="descname">get_all_names_with_rules</code><span class="sig-paren">(</span><em>skip_control_cubes: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.CubeService.get_all_names_with_rules" title="Permalink to this definition">¶</a></dt>
-<dd><p>Ask TM1 Server for list of all cube names that have rules</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-<tr class="field-odd field"><th class="field-name" colspan="2">Skip_control_cubes:</th></tr>
-<tr class="field-odd field"><td>&nbsp;</td><td class="field-body">bool, True will exclude control cubes from list</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">List of Strings</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.get_all_names_without_rules">
-<code class="descname">get_all_names_without_rules</code><span class="sig-paren">(</span><em>skip_control_cubes: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.CubeService.get_all_names_without_rules" title="Permalink to this definition">¶</a></dt>
+## Returns:</th><td class="field-body">instance of TM1py.Cube
+## CubeService.get_all
+__get_all__(`**kwargs`) → List[TM1py.Objects.Cube.Cube]
+**get all cubes from TM1 Server as TM1py.Cube instances**
+## Returns:</th><td class="field-body">List of TM1py.Cube instances
+## CubeService.get_all_names
+__get_all_names__(`skip_control_cubes: bool = False`, `**kwargs`) → List[str]
+**Ask TM1 Server for list of all cube names**
+## Returns:</th><td class="field-body">List of Strings
+## CubeService.get_all_names_with_rules
+__get_all_names_with_rules__(`skip_control_cubes: bool = False`, `**kwargs`) → List[str]
+**Ask TM1 Server for list of all cube names that have rules**
+## Returns:</th><td class="field-body">List of Strings
+## CubeService.get_all_names_without_rules
+__get_all_names_without_rules__(`skip_control_cubes: bool = False`, `**kwargs`) → List[str]
 <dd><p>Ask TM1 Server for list of all cube names that do not have rules
 :skip_control_cubes: bool, True will exclude control cubes from list
 :return: List of Strings</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CubeService.get_control_cubes">
-<code class="descname">get_control_cubes</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → List[TM1py.Objects.Cube.Cube]<a class="headerlink" href="#TM1py.CubeService.get_control_cubes" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get all Cubes with } prefix from TM1 Server as TM1py.Cube instances</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">List of TM1py.Cube instances</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.get_dimension_names">
-<code class="descname">get_dimension_names</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>skip_sandbox_dimension: bool = True</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.CubeService.get_dimension_names" title="Permalink to this definition">¶</a></dt>
-<dd><p>get name of the dimensions of a cube in their correct order</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CubeService.get_control_cubes
+__get_control_cubes__(`**kwargs`) → List[TM1py.Objects.Cube.Cube]
+**Get all Cubes with } prefix from TM1 Server as TM1py.Cube instances**
+## Returns:</th><td class="field-body">List of TM1py.Cube instances
+## CubeService.get_dimension_names
+__get_dimension_names__(`cube_name: str`, `skip_sandbox_dimension: bool = True`, `**kwargs`) → List[str]
+**get name of the dimensions of a cube in their correct order**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`||
 |`skip_sandbox_dimension`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">List : [dim1, dim2, dim3, etc.]</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+List : [dim1, dim2, dim3, etc.]
 
-<dl class="method">
-<dt id="TM1py.CubeService.get_last_data_update">
-<code class="descname">get_last_data_update</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.CubeService.get_last_data_update" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.get_measure_dimension">
-<code class="descname">get_measure_dimension</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.CubeService.get_measure_dimension" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.get_model_cubes">
-<code class="descname">get_model_cubes</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → List[TM1py.Objects.Cube.Cube]<a class="headerlink" href="#TM1py.CubeService.get_model_cubes" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get all Cubes without } prefix from TM1 Server as TM1py.Cube instances</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">List of TM1py.Cube instances</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.get_number_of_cubes">
-<code class="descname">get_number_of_cubes</code><span class="sig-paren">(</span><em>skip_control_cubes: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → int<a class="headerlink" href="#TM1py.CubeService.get_number_of_cubes" title="Permalink to this definition">¶</a></dt>
-<dd><p>Ask TM1 Server for count of cubes</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-<tr class="field-odd field"><th class="field-name" colspan="2">Skip_control_cubes:</th></tr>
-<tr class="field-odd field"><td>&nbsp;</td><td class="field-body">bool, True will exclude control cubes from count</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">int, count</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.get_random_intersection">
-<code class="descname">get_random_intersection</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>unique_names: bool = False</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.CubeService.get_random_intersection" title="Permalink to this definition">¶</a></dt>
+## CubeService.get_last_data_update
+__get_last_data_update__(`cube_name: str`, `**kwargs`) → str
+## CubeService.get_measure_dimension
+__get_measure_dimension__(`cube_name: str`, `**kwargs`) → str
+## CubeService.get_model_cubes
+__get_model_cubes__(`**kwargs`) → List[TM1py.Objects.Cube.Cube]
+**Get all Cubes without } prefix from TM1 Server as TM1py.Cube instances**
+## Returns:</th><td class="field-body">List of TM1py.Cube instances
+## CubeService.get_number_of_cubes
+__get_number_of_cubes__(`skip_control_cubes: bool = False`, `**kwargs`) → int
+**Ask TM1 Server for count of cubes**
+## Returns:</th><td class="field-body">int, count
+## CubeService.get_random_intersection
+__get_random_intersection__(`cube_name: str`, `unique_names: bool = False`) → List[str]
 <dd><p>Get a random Intersection in a cube
 used mostly for regression testing.
 Not optimized, in terms of performance. Function Loads ALL elements for EACH dim…</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`||
 |`unique_names`|unique names instead of plain element names|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">List of elements</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+List of elements
 
-<dl class="method">
-<dt id="TM1py.CubeService.get_storage_dimension_order">
-<code class="descname">get_storage_dimension_order</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.CubeService.get_storage_dimension_order" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get the storage dimension order of a cube</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CubeService.get_storage_dimension_order
+__get_storage_dimension_order__(`cube_name: str`, `**kwargs`) → List[str]
+**Get the storage dimension order of a cube**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">List of dimension names</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.load">
-<code class="descname">load</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CubeService.load" title="Permalink to this definition">¶</a></dt>
-<dd><p>Load the cube into memory on the server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">List of dimension names
+## CubeService.load
+__load__(`cube_name: str`, `**kwargs`) → requests.models.Response
+**Load the cube into memory on the server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.lock">
-<code class="descname">lock</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CubeService.lock" title="Permalink to this definition">¶</a></dt>
-<dd><p>Locks the cube to prevent any users from modifying it</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## CubeService.lock
+__lock__(`cube_name: str`, `**kwargs`) → requests.models.Response
+**Locks the cube to prevent any users from modifying it**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.search_for_dimension">
-<code class="descname">search_for_dimension</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>skip_control_cubes: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.CubeService.search_for_dimension" title="Permalink to this definition">¶</a></dt>
-<dd><p>Ask TM1 Server for list of cube names that contain specific dimension</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## CubeService.search_for_dimension
+__search_for_dimension__(`dimension_name: str`, `skip_control_cubes: bool = False`, `**kwargs`) → List[str]
+**Ask TM1 Server for list of cube names that contain specific dimension**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`|string, valid dimension name (case insensitive)|
 |`skip_control_cubes`|bool, True will exclude control cubes from result|
-</ul>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CubeService.search_for_dimension_substring">
-<code class="descname">search_for_dimension_substring</code><span class="sig-paren">(</span><em>substring: str</em>, <em>skip_control_cubes: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Dict[str, List[str]]<a class="headerlink" href="#TM1py.CubeService.search_for_dimension_substring" title="Permalink to this definition">¶</a></dt>
-<dd><p>Ask TM1 Server for a dictinary of cube names with the dimension whose name contains the substring</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CubeService.search_for_dimension_substring
+__search_for_dimension_substring__(`substring: str`, `skip_control_cubes: bool = False`, `**kwargs`) → Dict[str, List[str]]
+**Ask TM1 Server for a dictinary of cube names with the dimension whose name contains the substring**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`substring`|string to search for in dim name|
 |`skip_control_cubes`|bool, True will exclude control cubes from result|
-</ul>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.CubeService.search_for_rule_substring">
-<code class="descname">search_for_rule_substring</code><span class="sig-paren">(</span><em>substring: str</em>, <em>skip_control_cubes: bool = False</em>, <em>case_insensitive=True</em>, <em>space_insensitive=True</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[TM1py.Objects.Cube.Cube]<a class="headerlink" href="#TM1py.CubeService.search_for_rule_substring" title="Permalink to this definition">¶</a></dt>
-<dd><p>get all cubes from TM1 Server as TM1py.Cube instances where rules for given cube contain specified substring</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CubeService.search_for_rule_substring
+__search_for_rule_substring__(`substring: str`, `skip_control_cubes: bool = False`, `case_insensitive=True`, `space_insensitive=True`, `**kwargs`) → List[TM1py.Objects.Cube.Cube]
+**get all cubes from TM1 Server as TM1py.Cube instances where rules for given cube contain specified substring**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -2854,440 +1661,198 @@ Not optimized, in terms of performance. Function Loads ALL elements for EACH dim
 |`skip_control_cubes`|bool, True will exclude control cubes from result|
 |`case_insensitive`|case agnostic search|
 |`space_insensitive`|space agnostic search|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">List of TM1py.Cube instances</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+List of TM1py.Cube instances
 
-<dl class="method">
-<dt id="TM1py.CubeService.unload">
-<code class="descname">unload</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CubeService.unload" title="Permalink to this definition">¶</a></dt>
-<dd><p>Unload the cube from memory</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## CubeService.unload
+__unload__(`cube_name: str`, `**kwargs`) → requests.models.Response
+**Unload the cube from memory**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.unlock">
-<code class="descname">unlock</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CubeService.unlock" title="Permalink to this definition">¶</a></dt>
-<dd><p>Unlocks the cube to allow modifications</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## CubeService.unlock
+__unlock__(`cube_name: str`, `**kwargs`) → requests.models.Response
+**Unlocks the cube to allow modifications**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.update">
-<code class="descname">update</code><span class="sig-paren">(</span><em>cube: TM1py.Objects.Cube.Cube</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CubeService.update" title="Permalink to this definition">¶</a></dt>
-<dd><p>Update existing cube on TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## CubeService.update
+__update__(`cube: TM1py.Objects.Cube.Cube`, `**kwargs`) → requests.models.Response
+**Update existing cube on TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube`|instance of TM1py.Cube|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.update_or_create">
-<code class="descname">update_or_create</code><span class="sig-paren">(</span><em>cube: TM1py.Objects.Cube.Cube</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.CubeService.update_or_create" title="Permalink to this definition">¶</a></dt>
-<dd><p>update if exists else create</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">response
+## CubeService.update_or_create
+__update_or_create__(`cube: TM1py.Objects.Cube.Cube`, `**kwargs`) → requests.models.Response
+**update if exists else create**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.CubeService.update_storage_dimension_order">
-<code class="descname">update_storage_dimension_order</code><span class="sig-paren">(</span><em>cube_name: str, dimension_names: Iterable[str]</em><span class="sig-paren">)</span> → float<a class="headerlink" href="#TM1py.CubeService.update_storage_dimension_order" title="Permalink to this definition">¶</a></dt>
-<dd><p>Update the storage dimension order of a cube</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## CubeService.update_storage_dimension_order
+__update_storage_dimension_order__(`cube_name: str, dimension_names: Iterable[str]`) → float
+**Update the storage dimension order of a cube**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`||
 |`dimension_names`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">Float: -23.076489699337078 (percent change in memory usage)</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+Float: -23.076489699337078 (percent change in memory usage)
 
-</dd></dl>
 
-<dl class="class">
-<dt id="TM1py.DimensionService">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">DimensionService</code><span class="sig-paren">(</span><em>rest: TM1py.Services.RestService.RestService</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.DimensionService" title="Permalink to this definition">¶</a></dt>
-<dd><p>Service to handle Object Updates for TM1 Dimensions</p>
-<dl class="method">
-<dt id="TM1py.DimensionService.create">
-<code class="descname">create</code><span class="sig-paren">(</span><em>dimension: TM1py.Objects.Dimension.Dimension</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.DimensionService.create" title="Permalink to this definition">¶</a></dt>
-<dd><p>Create a dimension</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## DimensionService
+<em class="property">class `<code class="descclassname">TM1py.</code>__DimensionService__(`rest: TM1py.Services.RestService.RestService`)
+**Service to handle Object Updates for TM1 Dimensions**
+## DimensionService.create
+__create__(`dimension: TM1py.Objects.Dimension.Dimension`, `**kwargs`) → requests.models.Response
+**Create a dimension**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension`|instance of TM1py.Dimension|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.DimensionService.create_element_attributes_through_ti">
-<code class="descname">create_element_attributes_through_ti</code><span class="sig-paren">(</span><em>dimension: TM1py.Objects.Dimension.Dimension</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.DimensionService.create_element_attributes_through_ti" title="Permalink to this definition">¶</a></dt>
+## Returns:</th><td class="field-body">response
+## DimensionService.create_element_attributes_through_ti
+__create_element_attributes_through_ti__(`dimension: TM1py.Objects.Dimension.Dimension`, `**kwargs`)
 <dd><p>:param dimension. Instance of TM1py.Objects.Dimension class
 :return:</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.DimensionService.delete">
-<code class="descname">delete</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.DimensionService.delete" title="Permalink to this definition">¶</a></dt>
-<dd><p>Delete a dimension</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## DimensionService.delete
+__delete__(`dimension_name: str`, `**kwargs`) → requests.models.Response
+**Delete a dimension**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`|Name of the dimension|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.DimensionService.execute_mdx">
-<code class="descname">execute_mdx</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>mdx: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[T]<a class="headerlink" href="#TM1py.DimensionService.execute_mdx" title="Permalink to this definition">¶</a></dt>
+## Returns:</th><td class="field-body">
+## DimensionService.execute_mdx
+__execute_mdx__(`dimension_name: str`, `mdx: str`, `**kwargs`) → List[T]
 <dd><p>Execute MDX against Dimension. 
 Requires }ElementAttributes_ Cube of the dimension to exist !</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`|Name of the Dimension|
 |`mdx`|valid Dimension-MDX Statement|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">List of Element names</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+List of Element names
 
-<dl class="method">
-<dt id="TM1py.DimensionService.exists">
-<code class="descname">exists</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.DimensionService.exists" title="Permalink to this definition">¶</a></dt>
-<dd><p>Check if dimension exists</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.DimensionService.get">
-<code class="descname">get</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Objects.Dimension.Dimension<a class="headerlink" href="#TM1py.DimensionService.get" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get a Dimension</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## DimensionService.exists
+__exists__(`dimension_name: str`, `**kwargs`) → bool
+**Check if dimension exists**
+## Returns:</th><td class="field-body">
+## DimensionService.get
+__get__(`dimension_name: str`, `**kwargs`) → TM1py.Objects.Dimension.Dimension
+**Get a Dimension**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.DimensionService.get_all_names">
-<code class="descname">get_all_names</code><span class="sig-paren">(</span><em>skip_control_dims: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.DimensionService.get_all_names" title="Permalink to this definition">¶</a></dt>
-<dd><p>Ask TM1 Server for list of all dimension names</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-<tr class="field-odd field"><th class="field-name" colspan="2">Skip_control_dims:</th></tr>
-<tr class="field-odd field"><td>&nbsp;</td><td class="field-body">bool, True to skip control dims</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">List of Strings</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.DimensionService.get_number_of_dimensions">
-<code class="descname">get_number_of_dimensions</code><span class="sig-paren">(</span><em>skip_control_dims: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → int<a class="headerlink" href="#TM1py.DimensionService.get_number_of_dimensions" title="Permalink to this definition">¶</a></dt>
-<dd><p>Ask TM1 Server for number of dimensions</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-<tr class="field-odd field"><th class="field-name" colspan="2">Skip_control_dims:</th></tr>
-<tr class="field-odd field"><td>&nbsp;</td><td class="field-body">bool, True to exclude control dims from count</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">Number of dimensions</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.DimensionService.update">
-<code class="descname">update</code><span class="sig-paren">(</span><em>dimension: TM1py.Objects.Dimension.Dimension</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.DimensionService.update" title="Permalink to this definition">¶</a></dt>
-<dd><p>Update an existing dimension</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## DimensionService.get_all_names
+__get_all_names__(`skip_control_dims: bool = False`, `**kwargs`) → List[str]
+**Ask TM1 Server for list of all dimension names**
+## Returns:</th><td class="field-body">List of Strings
+## DimensionService.get_number_of_dimensions
+__get_number_of_dimensions__(`skip_control_dims: bool = False`, `**kwargs`) → int
+**Ask TM1 Server for number of dimensions**
+## Returns:</th><td class="field-body">Number of dimensions
+## DimensionService.update
+__update__(`dimension: TM1py.Objects.Dimension.Dimension`, `**kwargs`)
+**Update an existing dimension**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension`|instance of TM1py.Dimension|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">None</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.DimensionService.update_or_create">
-<code class="descname">update_or_create</code><span class="sig-paren">(</span><em>dimension: TM1py.Objects.Dimension.Dimension</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.DimensionService.update_or_create" title="Permalink to this definition">¶</a></dt>
-<dd><p>update if exists else create</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">None
+## DimensionService.update_or_create
+__update_or_create__(`dimension: TM1py.Objects.Dimension.Dimension`, `**kwargs`)
+**update if exists else create**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns:</th><td class="field-body">
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.ElementService">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">ElementService</code><span class="sig-paren">(</span><em>rest: TM1py.Services.RestService.RestService</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ElementService" title="Permalink to this definition">¶</a></dt>
-<dd><p>Service to handle Object Updates for TM1 Dimension (resp. Hierarchy) Elements</p>
-<dl class="method">
-<dt id="TM1py.ElementService.add_edges">
-<code class="descname">add_edges</code><span class="sig-paren">(</span><em>dimension_name: str, hierarchy_name: str = None, edges: Dict[Tuple[str, str], int] = None, **kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ElementService.add_edges" title="Permalink to this definition">¶</a></dt>
-<dd><p>Add Edges to hierarchy. Fails if one edge already exists.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ElementService
+<em class="property">class `<code class="descclassname">TM1py.</code>__ElementService__(`rest: TM1py.Services.RestService.RestService`)
+**Service to handle Object Updates for TM1 Dimension (resp. Hierarchy) Elements**
+## ElementService.add_edges
+__add_edges__(`dimension_name: str, hierarchy_name: str = None, edges: Dict[Tuple[str, str], int] = None, **kwargs`) → requests.models.Response
+**Add Edges to hierarchy. Fails if one edge already exists.**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
 |`edges`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ElementService.add_element_attributes">
-<code class="descname">add_element_attributes</code><span class="sig-paren">(</span><em>dimension_name: str, hierarchy_name: str, element_attributes: List[TM1py.Objects.ElementAttribute.ElementAttribute], **kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ElementService.add_element_attributes" title="Permalink to this definition">¶</a></dt>
-<dd><p>Add element attributes to hierarchy. Fails if one element attribute already exists.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## ElementService.add_element_attributes
+__add_element_attributes__(`dimension_name: str, hierarchy_name: str, element_attributes: List[TM1py.Objects.ElementAttribute.ElementAttribute], **kwargs`)
+**Add element attributes to hierarchy. Fails if one element attribute already exists.**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
 |`element_attributes`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ElementService.add_elements">
-<code class="descname">add_elements</code><span class="sig-paren">(</span><em>dimension_name: str, hierarchy_name: str, elements: List[TM1py.Objects.Element.Element], **kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ElementService.add_elements" title="Permalink to this definition">¶</a></dt>
-<dd><p>Add elements to hierarchy. Fails if one element already exists.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## ElementService.add_elements
+__add_elements__(`dimension_name: str, hierarchy_name: str, elements: List[TM1py.Objects.Element.Element], **kwargs`)
+**Add elements to hierarchy. Fails if one element already exists.**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
 |`elements`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ElementService.attribute_cube_exists">
-<code class="descname">attribute_cube_exists</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.ElementService.attribute_cube_exists" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ElementService.create">
-<code class="descname">create</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>element: TM1py.Objects.Element.Element</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ElementService.create" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.create_element_attribute">
-<code class="descname">create_element_attribute</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>element_attribute: TM1py.Objects.ElementAttribute.ElementAttribute</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ElementService.create_element_attribute" title="Permalink to this definition">¶</a></dt>
-<dd><p>like AttrInsert</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ElementService.attribute_cube_exists
+__attribute_cube_exists__(`dimension_name: str`, `**kwargs`) → bool
+## ElementService.create
+__create__(`dimension_name: str`, `hierarchy_name: str`, `element: TM1py.Objects.Element.Element`, `**kwargs`) → requests.models.Response
+## ElementService.create_element_attribute
+__create_element_attribute__(`dimension_name: str`, `hierarchy_name: str`, `element_attribute: TM1py.Objects.ElementAttribute.ElementAttribute`, `**kwargs`) → requests.models.Response
+**like AttrInsert**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
 |`element_attribute`|instance of TM1py.ElementAttribute|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ElementService.delete">
-<code class="descname">delete</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>element_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ElementService.delete" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ElementService.delete_element_attribute">
-<code class="descname">delete_element_attribute</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>element_attribute: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ElementService.delete_element_attribute" title="Permalink to this definition">¶</a></dt>
-<dd><p>like AttrDelete</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ElementService.delete
+__delete__(`dimension_name: str`, `hierarchy_name: str`, `element_name: str`, `**kwargs`) → requests.models.Response
+## ElementService.delete_element_attribute
+__delete_element_attribute__(`dimension_name: str`, `hierarchy_name: str`, `element_attribute: str`, `**kwargs`) → requests.models.Response
+**like AttrDelete**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
 |`element_attribute`|instance of TM1py.ElementAttribute|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ElementService.element_is_ancestor">
-<code class="descname">element_is_ancestor</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>ancestor_name: str</em>, <em>element_name: str</em>, <em>method: str = None</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.ElementService.element_is_ancestor" title="Permalink to this definition">¶</a></dt>
-<dd><p>Element is Ancestor</p>
+
+## ElementService.element_is_ancestor
+__element_is_ancestor__(`dimension_name: str`, `hierarchy_name: str`, `ancestor_name: str`, `element_name: str`, `method: str = None`) → bool
+**Element is Ancestor**
 <p>:Note, unlike the related function in TM1 (<cite>ELISANC</cite> or <cite>ElementIsAncestor</cite>), this function will return False
 if an invalid element is passed; but will raise an exception if an invalid dimension, or hierarchy is passed</p>
 <p>For <cite>method</cite> you can pass 3 three values
@@ -3296,20 +1861,16 @@ Value ‘TM1DrillDownMember’ performs well when element is a leaf.
 Value ‘Descendants’ performs well when <cite>ancestor_name</cite> and <cite>element_name</cite> are Consolidations.</p>
 <p>If no value is passed, function defaults to ‘TI’ for user with admin permissions
 and ‘TM1DrillDownMember’ for users without admin permissions</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ElementService.element_is_parent">
-<code class="descname">element_is_parent</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>parent_name: str</em>, <em>element_name: str</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.ElementService.element_is_parent" title="Permalink to this definition">¶</a></dt>
+## ElementService.element_is_parent
+__element_is_parent__(`dimension_name: str`, `hierarchy_name: str`, `parent_name: str`, `element_name: str`) → bool
 <dd><p>Element is Parent
 :Note, unlike the related function in TM1 (ELISPAR or ElementIsParent), this function will return False
 :if an invalid element is passed;
 :but will raise an exception if an invalid dimension, or hierarchy is passed</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ElementService.execute_set_mdx">
-<code class="descname">execute_set_mdx</code><span class="sig-paren">(</span><em>mdx: str</em>, <em>top_records: Optional[int] = None</em>, <em>member_properties: Optional[Iterable[str]] = ('Name'</em>, <em>'Weight')</em>, <em>parent_properties: Optional[Iterable[str]] = ('Name'</em>, <em>'UniqueName')</em>, <em>element_properties: Optional[Iterable[str]] = ('Type'</em>, <em>'Level')</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[T]<a class="headerlink" href="#TM1py.ElementService.execute_set_mdx" title="Permalink to this definition">¶</a></dt>
+## ElementService.execute_set_mdx
+__execute_set_mdx__(`mdx: str`, `top_records: Optional[int] = None`, `member_properties: Optional[Iterable[str]] = ('Name'`, `'Weight')`, `parent_properties: Optional[Iterable[str]] = ('Name'`, `'UniqueName')`, `element_properties: Optional[Iterable[str]] = ('Type'`, `'Level')`, `**kwargs`) → List[T]
 <dd><p>:method to execute an MDX statement against a dimension
 :param mdx: valid dimension mdx statement
 :param top_records: number of records to return, default: all elements no limit
@@ -3317,109 +1878,54 @@ and ‘TM1DrillDownMember’ for users without admin permissions</p>
 to return, will always return the Name property
 :param parent_properties: list of parent properties (e.g., Name, UniqueName, Type, Weight, Attributes/Color)</p>
 <blockquote>
-<div>to return, can be None or empty</div></blockquote>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+<div>to return, can be None or empty</blockquote>
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`element_properties`|list of element properties (e.g., Name, UniqueName, Type, Level, Index,|
-</tr>
-</tbody>
-</table>
 <p>Attributes/Color) to return, can be empty
 :return: dictionary of members, unique names, weights, types, and parents</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ElementService.exists">
-<code class="descname">exists</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>element_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.ElementService.exists" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## ElementService.exists
+__exists__(`dimension_name: str`, `hierarchy_name: str`, `element_name: str`, `**kwargs`) → bool
+## ElementService.get
+__get__(`dimension_name: str`, `hierarchy_name: str`, `element_name: str`, `**kwargs`) → TM1py.Objects.Element.Element
+## ElementService.get_alias_element_attributes
+__get_alias_element_attributes__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+<dd>## Parameters:
+|Parameter|Description|
+|---|---|
+|`dimension_name`||
+|`hierarchy_name`||
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ElementService.get">
-<code class="descname">get</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>element_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Objects.Element.Element<a class="headerlink" href="#TM1py.ElementService.get" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ElementService.get_alias_element_attributes">
-<code class="descname">get_alias_element_attributes</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.ElementService.get_alias_element_attributes" title="Permalink to this definition">¶</a></dt>
-<dd><table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ElementService.get_all_element_identifiers
+__get_all_element_identifiers__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet
+**Get all element names and alias values in a hierarchy**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ElementService.get_all_element_identifiers">
-<code class="descname">get_all_element_identifiers</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet<a class="headerlink" href="#TM1py.ElementService.get_all_element_identifiers" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get all element names and alias values in a hierarchy</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## ElementService.get_all_leaf_element_identifiers
+__get_all_leaf_element_identifiers__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet
+**Get all element names and alias values for leaf elements in a hierarchy**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ElementService.get_all_leaf_element_identifiers">
-<code class="descname">get_all_leaf_element_identifiers</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet<a class="headerlink" href="#TM1py.ElementService.get_all_leaf_element_identifiers" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get all element names and alias values for leaf elements in a hierarchy</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Parameters:
-|Parameter|Description|
-|---|---|
-|`dimension_name`||
-|`hierarchy_name`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ElementService.get_attribute_of_elements">
-<code class="descname">get_attribute_of_elements</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>attribute: str</em>, <em>elements: Union[str</em>, <em>List[str]] = None</em>, <em>exclude_empty_cells: bool = True</em>, <em>element_unique_names: bool = False</em><span class="sig-paren">)</span> → dict<a class="headerlink" href="#TM1py.ElementService.get_attribute_of_elements" title="Permalink to this definition">¶</a></dt>
+## ElementService.get_attribute_of_elements
+__get_attribute_of_elements__(`dimension_name: str`, `hierarchy_name: str`, `attribute: str`, `elements: Union[str`, `List[str]] = None`, `exclude_empty_cells: bool = True`, `element_unique_names: bool = False`) → dict
 <dd><blockquote>
-<div>Get element name and attribute value for a set of elements in a hierarchy</div></blockquote>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+<div>Get element name and attribute value for a set of elements in a hierarchy</blockquote>
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -3429,176 +1935,83 @@ to return, will always return the Name property
 |`elements`|MDX (Set) expression or iterable of elements|
 |`exclude_empty_cells`|Boolean|
 |`element_unique_names`|Boolean|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">Dict {‘01’:’Jan’, ‘02’:’Feb’}</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+Dict {‘01’:’Jan’, ‘02’:’Feb’}
 
-<dl class="method">
-<dt id="TM1py.ElementService.get_consolidated_element_names">
-<code class="descname">get_consolidated_element_names</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.ElementService.get_consolidated_element_names" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_consolidated_elements">
-<code class="descname">get_consolidated_elements</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[TM1py.Objects.Element.Element]<a class="headerlink" href="#TM1py.ElementService.get_consolidated_elements" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_edges">
-<code class="descname">get_edges</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Dict[Tuple[str, str], int]<a class="headerlink" href="#TM1py.ElementService.get_edges" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_element_attribute_names">
-<code class="descname">get_element_attribute_names</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.ElementService.get_element_attribute_names" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get element attributes from hierarchy</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ElementService.get_consolidated_element_names
+__get_consolidated_element_names__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+## ElementService.get_consolidated_elements
+__get_consolidated_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[TM1py.Objects.Element.Element]
+## ElementService.get_edges
+__get_edges__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → Dict[Tuple[str, str], int]
+## ElementService.get_element_attribute_names
+__get_element_attribute_names__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+**Get element attributes from hierarchy**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ElementService.get_element_attributes">
-<code class="descname">get_element_attributes</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[TM1py.Objects.ElementAttribute.ElementAttribute]<a class="headerlink" href="#TM1py.ElementService.get_element_attributes" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get element attributes from hierarchy</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## ElementService.get_element_attributes
+__get_element_attributes__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[TM1py.Objects.ElementAttribute.ElementAttribute]
+**Get element attributes from hierarchy**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ElementService.get_element_identifiers">
-<code class="descname">get_element_identifiers</code><span class="sig-paren">(</span><em>dimension_name: str, hierarchy_name: str, elements: Union[str, List[str]], **kwargs</em><span class="sig-paren">)</span> → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet<a class="headerlink" href="#TM1py.ElementService.get_element_identifiers" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get all element names and alias values for a set of elements in a hierarchy</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## ElementService.get_element_identifiers
+__get_element_identifiers__(`dimension_name: str, hierarchy_name: str, elements: Union[str, List[str]], **kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveSet
+**Get all element names and alias values for a set of elements in a hierarchy**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
 |`elements`|MDX (Set) expression or iterable of elements|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ElementService.get_element_names">
-<code class="descname">get_element_names</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.ElementService.get_element_names" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get all element names</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## ElementService.get_element_names
+__get_element_names__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+**Get all element names**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">Generator of element-names</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+Generator of element-names
 
-<dl class="method">
-<dt id="TM1py.ElementService.get_element_principal_name">
-<code class="descname">get_element_principal_name</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>element_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.ElementService.get_element_principal_name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_element_types">
-<code class="descname">get_element_types</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>skip_consolidations: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Utils.Utils.CaseAndSpaceInsensitiveDict<a class="headerlink" href="#TM1py.ElementService.get_element_types" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_element_types_from_all_hierarchies">
-<code class="descname">get_element_types_from_all_hierarchies</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>skip_consolidations: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Utils.Utils.CaseAndSpaceInsensitiveDict<a class="headerlink" href="#TM1py.ElementService.get_element_types_from_all_hierarchies" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_elements">
-<code class="descname">get_elements</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[TM1py.Objects.Element.Element]<a class="headerlink" href="#TM1py.ElementService.get_elements" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_elements_by_level">
-<code class="descname">get_elements_by_level</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>level: int</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.ElementService.get_elements_by_level" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get all element names by level in a hierarchy</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ElementService.get_element_principal_name
+__get_element_principal_name__(`dimension_name: str`, `hierarchy_name: str`, `element_name: str`, `**kwargs`) → str
+## ElementService.get_element_types
+__get_element_types__(`dimension_name: str`, `hierarchy_name: str`, `skip_consolidations: bool = False`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveDict
+## ElementService.get_element_types_from_all_hierarchies
+__get_element_types_from_all_hierarchies__(`dimension_name: str`, `skip_consolidations: bool = False`, `**kwargs`) → TM1py.Utils.Utils.CaseAndSpaceInsensitiveDict
+## ElementService.get_elements
+__get_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[TM1py.Objects.Element.Element]
+## ElementService.get_elements_by_level
+__get_elements_by_level__(`dimension_name: str`, `hierarchy_name: str`, `level: int`, `**kwargs`) → List[str]
+**Get all element names by level in a hierarchy**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`|Name of the dimension|
 |`hierarchy_name`|Name of the hierarchy|
 |`level`|Level to filter|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">List of element names</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+List of element names
 
-<dl class="method">
-<dt id="TM1py.ElementService.get_elements_filtered_by_attribute">
-<code class="descname">get_elements_filtered_by_attribute</code><span class="sig-paren">(</span><em>dimension_name: str, hierarchy_name: str, attribute_name: str, attribute_value: Union[str, float], **kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.ElementService.get_elements_filtered_by_attribute" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get all elements from a hierarchy with given attribute value</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ElementService.get_elements_filtered_by_attribute
+__get_elements_filtered_by_attribute__(`dimension_name: str, hierarchy_name: str, attribute_name: str, attribute_value: Union[str, float], **kwargs`) → List[str]
+**Get all elements from a hierarchy with given attribute value**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -3606,24 +2019,12 @@ to return, will always return the Name property
 |`hierarchy_name`||
 |`attribute_name`||
 |`attribute_value`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">List of element names</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+List of element names
 
-<dl class="method">
-<dt id="TM1py.ElementService.get_elements_filtered_by_wildcard">
-<code class="descname">get_elements_filtered_by_wildcard</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>wildcard: str</em>, <em>level: int = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.ElementService.get_elements_filtered_by_wildcard" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get all element names filtered by wildcard (CaseAndSpaceInsensitive) and level in a hierarchy</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ElementService.get_elements_filtered_by_wildcard
+__get_elements_filtered_by_wildcard__(`dimension_name: str`, `hierarchy_name: str`, `wildcard: str`, `level: int = None`, `**kwargs`) → List[str]
+**Get all element names filtered by wildcard (CaseAndSpaceInsensitive) and level in a hierarchy**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -3631,34 +2032,16 @@ to return, will always return the Name property
 |`hierarchy_name`|Name of the hierarchy|
 |`wildcard`|wildcard to filter|
 |`level`|Level to filter|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">List of element names</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+List of element names
 
-<dl class="method">
-<dt id="TM1py.ElementService.get_leaf_element_names">
-<code class="descname">get_leaf_element_names</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.ElementService.get_leaf_element_names" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_leaf_elements">
-<code class="descname">get_leaf_elements</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[TM1py.Objects.Element.Element]<a class="headerlink" href="#TM1py.ElementService.get_leaf_elements" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_leaves_under_consolidation">
-<code class="descname">get_leaves_under_consolidation</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>consolidation: str</em>, <em>max_depth: int = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.ElementService.get_leaves_under_consolidation" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get all leaves under a consolidated element</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ElementService.get_leaf_element_names
+__get_leaf_element_names__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+## ElementService.get_leaf_elements
+__get_leaf_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[TM1py.Objects.Element.Element]
+## ElementService.get_leaves_under_consolidation
+__get_leaves_under_consolidation__(`dimension_name: str`, `hierarchy_name: str`, `consolidation: str`, `max_depth: int = None`, `**kwargs`) → List[str]
+**Get all leaves under a consolidated element**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -3666,34 +2049,16 @@ to return, will always return the Name property
 |`hierarchy_name`|name of hierarchy|
 |`consolidation`|name of consolidated Element|
 |`max_depth`|99 if not passed|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ElementService.get_level_names">
-<code class="descname">get_level_names</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>descending: bool = True</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.ElementService.get_level_names" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ElementService.get_levels_count">
-<code class="descname">get_levels_count</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → int<a class="headerlink" href="#TM1py.ElementService.get_levels_count" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_members_under_consolidation">
-<code class="descname">get_members_under_consolidation</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>consolidation: str</em>, <em>max_depth: int = None</em>, <em>leaves_only: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.ElementService.get_members_under_consolidation" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get all members under a consolidated element</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ElementService.get_level_names
+__get_level_names__(`dimension_name: str`, `hierarchy_name: str`, `descending: bool = True`, `**kwargs`) → List[str]
+## ElementService.get_levels_count
+__get_levels_count__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → int
+## ElementService.get_members_under_consolidation
+__get_members_under_consolidation__(`dimension_name: str`, `hierarchy_name: str`, `consolidation: str`, `max_depth: int = None`, `leaves_only: bool = False`, `**kwargs`) → List[str]
+**Get all members under a consolidated element**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -3702,89 +2067,38 @@ to return, will always return the Name property
 |`consolidation`|name of consolidated Element|
 |`max_depth`|99 if not passed|
 |`leaves_only`|Only Leaf Elements or all Elements|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ElementService.get_number_of_consolidated_elements">
-<code class="descname">get_number_of_consolidated_elements</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → int<a class="headerlink" href="#TM1py.ElementService.get_number_of_consolidated_elements" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ElementService.get_number_of_elements">
-<code class="descname">get_number_of_elements</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → int<a class="headerlink" href="#TM1py.ElementService.get_number_of_elements" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_number_of_leaf_elements">
-<code class="descname">get_number_of_leaf_elements</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → int<a class="headerlink" href="#TM1py.ElementService.get_number_of_leaf_elements" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_number_of_numeric_elements">
-<code class="descname">get_number_of_numeric_elements</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → int<a class="headerlink" href="#TM1py.ElementService.get_number_of_numeric_elements" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_number_of_string_elements">
-<code class="descname">get_number_of_string_elements</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → int<a class="headerlink" href="#TM1py.ElementService.get_number_of_string_elements" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_numeric_element_names">
-<code class="descname">get_numeric_element_names</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.ElementService.get_numeric_element_names" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_numeric_elements">
-<code class="descname">get_numeric_elements</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[TM1py.Objects.Element.Element]<a class="headerlink" href="#TM1py.ElementService.get_numeric_elements" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_parents">
-<code class="descname">get_parents</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>element_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.ElementService.get_parents" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_parents_of_all_elements">
-<code class="descname">get_parents_of_all_elements</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Dict[str, List[str]]<a class="headerlink" href="#TM1py.ElementService.get_parents_of_all_elements" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_process_service">
-<code class="descname">get_process_service</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ElementService.get_process_service" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_string_element_names">
-<code class="descname">get_string_element_names</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.ElementService.get_string_element_names" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.get_string_elements">
-<code class="descname">get_string_elements</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[TM1py.Objects.Element.Element]<a class="headerlink" href="#TM1py.ElementService.get_string_elements" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.hierarchy_exists">
-<code class="descname">hierarchy_exists</code><span class="sig-paren">(</span><em>dimension_name</em>, <em>hierarchy_name</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ElementService.hierarchy_exists" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ElementService.remove_edge">
-<code class="descname">remove_edge</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>parent: str</em>, <em>component: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ElementService.remove_edge" title="Permalink to this definition">¶</a></dt>
-<dd><p>Remove one edge from hierarchy. Fails if parent or child element doesn’t exist.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ElementService.get_number_of_consolidated_elements
+__get_number_of_consolidated_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → int
+## ElementService.get_number_of_elements
+__get_number_of_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → int
+## ElementService.get_number_of_leaf_elements
+__get_number_of_leaf_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → int
+## ElementService.get_number_of_numeric_elements
+__get_number_of_numeric_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → int
+## ElementService.get_number_of_string_elements
+__get_number_of_string_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → int
+## ElementService.get_numeric_element_names
+__get_numeric_element_names__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+## ElementService.get_numeric_elements
+__get_numeric_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[TM1py.Objects.Element.Element]
+## ElementService.get_parents
+__get_parents__(`dimension_name: str`, `hierarchy_name: str`, `element_name: str`, `**kwargs`) → List[str]
+## ElementService.get_parents_of_all_elements
+__get_parents_of_all_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → Dict[str, List[str]]
+## ElementService.get_process_service
+__get_process_service__()
+## ElementService.get_string_element_names
+__get_string_element_names__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[str]
+## ElementService.get_string_elements
+__get_string_elements__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → List[TM1py.Objects.Element.Element]
+## ElementService.hierarchy_exists
+__hierarchy_exists__(`dimension_name`, `hierarchy_name`)
+## ElementService.remove_edge
+__remove_edge__(`dimension_name: str`, `hierarchy_name: str`, `parent: str`, `component: str`, `**kwargs`) → requests.models.Response
+**Remove one edge from hierarchy. Fails if parent or child element doesn’t exist.**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -3792,48 +2106,29 @@ to return, will always return the Name property
 |`hierarchy_name`||
 |`parent`||
 |`component`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ElementService.update">
-<code class="descname">update</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>element: TM1py.Objects.Element.Element</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ElementService.update" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
 
-</dd></dl>
+## ElementService.update
+__update__(`dimension_name: str`, `hierarchy_name: str`, `element: TM1py.Objects.Element.Element`, `**kwargs`) → requests.models.Response
 
-<dl class="class">
-<dt id="TM1py.GitService">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">GitService</code><span class="sig-paren">(</span><em>rest: TM1py.Services.RestService.RestService</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.GitService" title="Permalink to this definition">¶</a></dt>
-<dd><p>Service to interact with GIT</p>
+## GitService
+<em class="property">class `<code class="descclassname">TM1py.</code>__GitService__(`rest: TM1py.Services.RestService.RestService`)
+**Service to interact with GIT**
 <dl class="attribute">
-<dt id="TM1py.GitService.COMMON_PARAMETERS">
-<code class="descname">COMMON_PARAMETERS</code><em class="property"> = {'author': 'Author', 'branch': 'Branch', 'config': 'Config', 'email': 'Email', 'force': 'Force', 'message': 'Message', 'new_branch': 'NewBranch', 'passphrase': 'Passphrase', 'password': 'Password', 'private_key': 'PrivateKey', 'public_key': 'PublicKey', 'username': 'Username'}</em><a class="headerlink" href="#TM1py.GitService.COMMON_PARAMETERS" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.GitService.git_execute_plan">
-<code class="descname">git_execute_plan</code><span class="sig-paren">(</span><em>plan_id: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.GitService.git_execute_plan" title="Permalink to this definition">¶</a></dt>
+## GitService.COMMON_PARAMETERS
+__COMMON_PARAMETERS__<em class="property"> = {'author': 'Author', 'branch': 'Branch', 'config': 'Config', 'email': 'Email', 'force': 'Force', 'message': 'Message', 'new_branch': 'NewBranch', 'passphrase': 'Passphrase', 'password': 'Password', 'private_key': 'PrivateKey', 'public_key': 'PublicKey', 'username': 'Username'}`
+## GitService.git_execute_plan
+__git_execute_plan__(`plan_id: str`, `**kwargs`) → requests.models.Response
 <dd><p>Executes a plan based on the planid
 :param plan_id: GitPlan id</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.GitService.git_get_plans">
-<code class="descname">git_get_plans</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → List[TM1py.Objects.GitPlan.GitPlan]<a class="headerlink" href="#TM1py.GitService.git_get_plans" title="Permalink to this definition">¶</a></dt>
-<dd><p>Gets a list of currently available GIT plans</p>
-</dd></dl>
+## GitService.git_get_plans
+__git_get_plans__(`**kwargs`) → List[TM1py.Objects.GitPlan.GitPlan]
+**Gets a list of currently available GIT plans**
 
-<dl class="method">
-<dt id="TM1py.GitService.git_init">
-<code class="descname">git_init</code><span class="sig-paren">(</span><em>git_url: str</em>, <em>deployment: str</em>, <em>username: str = None</em>, <em>password: str = None</em>, <em>public_key: str = None</em>, <em>private_key: str = None</em>, <em>passphrase: str = None</em>, <em>force: bool = None</em>, <em>config: dict = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Objects.Git.Git<a class="headerlink" href="#TM1py.GitService.git_init" title="Permalink to this definition">¶</a></dt>
+## GitService.git_init
+__git_init__(`git_url: str`, `deployment: str`, `username: str = None`, `password: str = None`, `public_key: str = None`, `private_key: str = None`, `passphrase: str = None`, `force: bool = None`, `config: dict = None`, `**kwargs`) → TM1py.Objects.Git.Git
 <dd><p>Initialize GIT service, returns Git object
 :param git_url: file or http(s) path to GIT repository
 :param deployment: name of selected deployment group
@@ -3844,11 +2139,9 @@ to return, will always return the Name property
 :param passphrase: Passphrase for decrypting private key, if set
 :param force: reset git context on True
 :param config: Dictionary containing git configuration parameters</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.GitService.git_pull">
-<code class="descname">git_pull</code><span class="sig-paren">(</span><em>branch: str</em>, <em>force: bool = None</em>, <em>execute: bool = None</em>, <em>username: str = None</em>, <em>password: str = None</em>, <em>public_key: str = None</em>, <em>private_key: str = None</em>, <em>passphrase: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.GitService.git_pull" title="Permalink to this definition">¶</a></dt>
+## GitService.git_pull
+__git_pull__(`branch: str`, `force: bool = None`, `execute: bool = None`, `username: str = None`, `password: str = None`, `public_key: str = None`, `private_key: str = None`, `passphrase: str = None`, `**kwargs`) → requests.models.Response
 <dd><p>Creates a gitpull plan, returns response
 :param branch: The name of source branch
 :param force: A flag passed in for evaluating preconditions
@@ -3858,11 +2151,9 @@ to return, will always return the Name property
 :param public_key: SSH public key, available from PAA V2.0.9.4
 :param private_key: SSH private key, available from PAA V2.0.9.4
 :param passphrase: Passphrase for decrypting private key, if set</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.GitService.git_push">
-<code class="descname">git_push</code><span class="sig-paren">(</span><em>message: str</em>, <em>author: str</em>, <em>email: str</em>, <em>branch: str = None</em>, <em>new_branch: str = None</em>, <em>force: bool = False</em>, <em>username: str = None</em>, <em>password: str = None</em>, <em>public_key: str = None</em>, <em>private_key: str = None</em>, <em>passphrase: str = None</em>, <em>execute: bool = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.GitService.git_push" title="Permalink to this definition">¶</a></dt>
+## GitService.git_push
+__git_push__(`message: str`, `author: str`, `email: str`, `branch: str = None`, `new_branch: str = None`, `force: bool = False`, `username: str = None`, `password: str = None`, `public_key: str = None`, `private_key: str = None`, `passphrase: str = None`, `execute: bool = None`, `**kwargs`) → requests.models.Response
 <dd><p>Creates a gitpush plan, returns response
 :param message: Commit message
 :param author: Name of commit author
@@ -3878,552 +2169,257 @@ pushes to the branch specified in “Branch”
 :param private_key: SSH private key, available from PAA V2.0.9.4
 :param passphrase: Passphrase for decrypting private key, if set
 :param execute: Executes the plan right away if True</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.GitService.git_status">
-<code class="descname">git_status</code><span class="sig-paren">(</span><em>username: str = None</em>, <em>password: str = None</em>, <em>public_key: str = None</em>, <em>private_key: str = None</em>, <em>passphrase: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Objects.Git.Git<a class="headerlink" href="#TM1py.GitService.git_status" title="Permalink to this definition">¶</a></dt>
+## GitService.git_status
+__git_status__(`username: str = None`, `password: str = None`, `public_key: str = None`, `private_key: str = None`, `passphrase: str = None`, `**kwargs`) → TM1py.Objects.Git.Git
 <dd><p>Get GIT status, returns Git object
 :param username: GIT username
 :param password: GIT password
 :param public_key: SSH public key, available from PAA V2.0.9.4
 :param private_key: SSH private key, available from PAA V2.0.9.4
 :param passphrase: Passphrase for decrypting private key, if set</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.GitService.git_uninit">
-<code class="descname">git_uninit</code><span class="sig-paren">(</span><em>force: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.GitService.git_uninit" title="Permalink to this definition">¶</a></dt>
-<dd><p>Unitialize GIT service</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## GitService.git_uninit
+__git_uninit__(`force: bool = False`, `**kwargs`)
+**Unitialize GIT service**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`force`|clean up git context when True|
-</tr>
-</tbody>
-</table>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.GitService.tm1project_delete">
-<code class="descname">tm1project_delete</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.GitService.tm1project_delete" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## GitService.tm1project_delete
+__tm1project_delete__()
+## GitService.tm1project_get
+__tm1project_get__() → TM1py.Objects.GitProject.TM1Project
+**_summary_**
 
-<dl class="method">
-<dt id="TM1py.GitService.tm1project_get">
-<code class="descname">tm1project_get</code><span class="sig-paren">(</span><span class="sig-paren">)</span> → TM1py.Objects.GitProject.TM1Project<a class="headerlink" href="#TM1py.GitService.tm1project_get" title="Permalink to this definition">¶</a></dt>
-<dd><p>_summary_</p>
-</dd></dl>
+## GitService.tm1project_put
+__tm1project_put__(`tm1_project: TM1py.Objects.GitProject.TM1Project`) → requests.models.Response
 
-<dl class="method">
-<dt id="TM1py.GitService.tm1project_put">
-<code class="descname">tm1project_put</code><span class="sig-paren">(</span><em>tm1_project: TM1py.Objects.GitProject.TM1Project</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.GitService.tm1project_put" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.HierarchyService">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">HierarchyService</code><span class="sig-paren">(</span><em>rest: TM1py.Services.RestService.RestService</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.HierarchyService" title="Permalink to this definition">¶</a></dt>
-<dd><p>Service to handle Object Updates for TM1 Hierarchies</p>
+## HierarchyService
+<em class="property">class `<code class="descclassname">TM1py.</code>__HierarchyService__(`rest: TM1py.Services.RestService.RestService`)
+**Service to handle Object Updates for TM1 Hierarchies**
 <dl class="attribute">
-<dt id="TM1py.HierarchyService.EDGES_WORKAROUND_VERSIONS">
-<code class="descname">EDGES_WORKAROUND_VERSIONS</code><em class="property"> = ('11.0.002', '11.0.003', '11.1.000')</em><a class="headerlink" href="#TM1py.HierarchyService.EDGES_WORKAROUND_VERSIONS" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.HierarchyService.add_edges">
-<code class="descname">add_edges</code><span class="sig-paren">(</span><em>dimension_name: str, hierarchy_name: str = None, edges: Dict[Tuple[str, str], int] = None, **kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.HierarchyService.add_edges" title="Permalink to this definition">¶</a></dt>
-<dd><p>Add Edges to hierarchy. Fails if one edge already exists.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## HierarchyService.EDGES_WORKAROUND_VERSIONS
+__EDGES_WORKAROUND_VERSIONS__<em class="property"> = ('11.0.002', '11.0.003', '11.1.000')`
+## HierarchyService.add_edges
+__add_edges__(`dimension_name: str, hierarchy_name: str = None, edges: Dict[Tuple[str, str], int] = None, **kwargs`) → requests.models.Response
+**Add Edges to hierarchy. Fails if one edge already exists.**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
 |`edges`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.HierarchyService.add_element_attributes">
-<code class="descname">add_element_attributes</code><span class="sig-paren">(</span><em>dimension_name: str, hierarchy_name: str, element_attributes: List[TM1py.Objects.ElementAttribute.ElementAttribute], **kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.HierarchyService.add_element_attributes" title="Permalink to this definition">¶</a></dt>
-<dd><p>Add element attributes to hierarchy. Fails if one element attribute already exists.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## HierarchyService.add_element_attributes
+__add_element_attributes__(`dimension_name: str, hierarchy_name: str, element_attributes: List[TM1py.Objects.ElementAttribute.ElementAttribute], **kwargs`)
+**Add element attributes to hierarchy. Fails if one element attribute already exists.**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
 |`element_attributes`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.HierarchyService.add_elements">
-<code class="descname">add_elements</code><span class="sig-paren">(</span><em>dimension_name: str, hierarchy_name: str, elements: List[TM1py.Objects.Element.Element], **kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.HierarchyService.add_elements" title="Permalink to this definition">¶</a></dt>
-<dd><p>Add elements to hierarchy. Fails if one element already exists.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## HierarchyService.add_elements
+__add_elements__(`dimension_name: str, hierarchy_name: str, elements: List[TM1py.Objects.Element.Element], **kwargs`)
+**Add elements to hierarchy. Fails if one element already exists.**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
 |`elements`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.HierarchyService.create">
-<code class="descname">create</code><span class="sig-paren">(</span><em>hierarchy: TM1py.Objects.Hierarchy.Hierarchy</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.HierarchyService.create" title="Permalink to this definition">¶</a></dt>
-<dd><p>Create a hierarchy in an existing dimension</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## HierarchyService.create
+__create__(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`)
+**Create a hierarchy in an existing dimension**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`hierarchy`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.HierarchyService.delete">
-<code class="descname">delete</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.HierarchyService.delete" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.HierarchyService.exists">
-<code class="descname">exists</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.HierarchyService.exists" title="Permalink to this definition">¶</a></dt>
-<dd><table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Parameters:
+## Returns:</th><td class="field-body">
+## HierarchyService.delete
+__delete__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → requests.models.Response
+## HierarchyService.exists
+__exists__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → bool
+<dd>## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.HierarchyService.get">
-<code class="descname">get</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Objects.Hierarchy.Hierarchy<a class="headerlink" href="#TM1py.HierarchyService.get" title="Permalink to this definition">¶</a></dt>
-<dd><p>get hierarchy</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## HierarchyService.get
+__get__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → TM1py.Objects.Hierarchy.Hierarchy
+**get hierarchy**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`|name of the dimension|
 |`hierarchy_name`|name of the hierarchy|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.HierarchyService.get_all_names">
-<code class="descname">get_all_names</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.HierarchyService.get_all_names" title="Permalink to this definition">¶</a></dt>
-<dd><p>get all names of existing Hierarchies in a dimension</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## HierarchyService.get_all_names
+__get_all_names__(`dimension_name: str`, `**kwargs`) → List[str]
+**get all names of existing Hierarchies in a dimension**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.HierarchyService.get_default_member">
-<code class="descname">get_default_member</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Optional[str]<a class="headerlink" href="#TM1py.HierarchyService.get_default_member" title="Permalink to this definition">¶</a></dt>
+## Returns:</th><td class="field-body">
+## HierarchyService.get_default_member
+__get_default_member__(`dimension_name: str`, `hierarchy_name: str = None`, `**kwargs`) → Optional[str]
 <dd><p>Get the defined default_member for a Hierarchy.
 Will return the element with index 1, if default member is not specified explicitly in }HierarchyProperty Cube</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">String, name of Member</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+String, name of Member
 
-<dl class="method">
-<dt id="TM1py.HierarchyService.get_hierarchy_summary">
-<code class="descname">get_hierarchy_summary</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Dict[str, int]<a class="headerlink" href="#TM1py.HierarchyService.get_hierarchy_summary" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.HierarchyService.is_balanced">
-<code class="descname">is_balanced</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.HierarchyService.is_balanced" title="Permalink to this definition">¶</a></dt>
-<dd><p>Check if hierarchy is balanced</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## HierarchyService.get_hierarchy_summary
+__get_hierarchy_summary__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → Dict[str, int]
+## HierarchyService.is_balanced
+__is_balanced__(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`)
+**Check if hierarchy is balanced**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.HierarchyService.remove_all_edges">
-<code class="descname">remove_all_edges</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.HierarchyService.remove_all_edges" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
 
-<dl class="method">
-<dt id="TM1py.HierarchyService.remove_edges_under_consolidation">
-<code class="descname">remove_edges_under_consolidation</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>consolidation_element: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[requests.models.Response]<a class="headerlink" href="#TM1py.HierarchyService.remove_edges_under_consolidation" title="Permalink to this definition">¶</a></dt>
-<dd><table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Parameters:
+## HierarchyService.remove_all_edges
+__remove_all_edges__(`dimension_name: str`, `hierarchy_name: str = None`, `**kwargs`) → requests.models.Response
+## HierarchyService.remove_edges_under_consolidation
+__remove_edges_under_consolidation__(`dimension_name: str`, `hierarchy_name: str`, `consolidation_element: str`, `**kwargs`) → List[requests.models.Response]
+<dd>## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`|Name of the dimension|
 |`hierarchy_name`|Name of the hierarchy|
 |`consolidation_element`|Name of the Consolidated element|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">response</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+response
 
-<dl class="method">
-<dt id="TM1py.HierarchyService.update">
-<code class="descname">update</code><span class="sig-paren">(</span><em>hierarchy: TM1py.Objects.Hierarchy.Hierarchy</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[requests.models.Response]<a class="headerlink" href="#TM1py.HierarchyService.update" title="Permalink to this definition">¶</a></dt>
+## HierarchyService.update
+__update__(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`) → List[requests.models.Response]
 <dd><p>update a hierarchy. It’s a two step process: 
 1. Update Hierarchy
 2. Update Element-Attributes</p>
 <p>Function caters for Bug with Edge Creation:
 <a class="reference external" href="https://www.ibm.com/developerworks/community/forums/html/topic?id=75f2b99e-6961-4c71-9364-1d5e1e083eff">https://www.ibm.com/developerworks/community/forums/html/topic?id=75f2b99e-6961-4c71-9364-1d5e1e083eff</a></p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`hierarchy`|instance of TM1py.Hierarchy|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">list of responses</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.HierarchyService.update_default_member">
-<code class="descname">update_default_member</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str = None</em>, <em>member_name: str = ''</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.HierarchyService.update_default_member" title="Permalink to this definition">¶</a></dt>
+## Returns:</th><td class="field-body">list of responses
+## HierarchyService.update_default_member
+__update_default_member__(`dimension_name: str`, `hierarchy_name: str = None`, `member_name: str = ''`, `**kwargs`) → requests.models.Response
 <dd><p>Update the default member of a hierarchy.
 Currently implemented through TI, since TM1 API does not supports default member updates yet.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
 |`member_name`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.HierarchyService.update_element_attributes">
-<code class="descname">update_element_attributes</code><span class="sig-paren">(</span><em>hierarchy: TM1py.Objects.Hierarchy.Hierarchy</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.HierarchyService.update_element_attributes" title="Permalink to this definition">¶</a></dt>
-<dd><p>Update the elementattributes of a hierarchy</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## HierarchyService.update_element_attributes
+__update_element_attributes__(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`)
+**Update the elementattributes of a hierarchy**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`hierarchy`|Instance of TM1py.Hierarchy|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.HierarchyService.update_or_create">
-<code class="descname">update_or_create</code><span class="sig-paren">(</span><em>hierarchy: TM1py.Objects.Hierarchy.Hierarchy</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.HierarchyService.update_or_create" title="Permalink to this definition">¶</a></dt>
-<dd><p>update if exists else create</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## HierarchyService.update_or_create
+__update_or_create__(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`)
+**update if exists else create**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`Hierarchy`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns:</th><td class="field-body">
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.MonitoringService">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">MonitoringService</code><span class="sig-paren">(</span><em>rest: TM1py.Services.RestService.RestService</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.MonitoringService" title="Permalink to this definition">¶</a></dt>
-<dd><p>Service to Query and Cancel Threads in TM1</p>
-<dl class="method">
-<dt id="TM1py.MonitoringService.cancel_all_running_threads">
-<code class="descname">cancel_all_running_threads</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → list<a class="headerlink" href="#TM1py.MonitoringService.cancel_all_running_threads" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.MonitoringService.cancel_thread">
-<code class="descname">cancel_thread</code><span class="sig-paren">(</span><em>thread_id: int</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.MonitoringService.cancel_thread" title="Permalink to this definition">¶</a></dt>
-<dd><p>Kill a running thread</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## MonitoringService
+<em class="property">class `<code class="descclassname">TM1py.</code>__MonitoringService__(`rest: TM1py.Services.RestService.RestService`)
+**Service to Query and Cancel Threads in TM1**
+## MonitoringService.cancel_all_running_threads
+__cancel_all_running_threads__(`**kwargs`) → list
+## MonitoringService.cancel_thread
+__cancel_thread__(`thread_id: int`, `**kwargs`) → requests.models.Response
+**Kill a running thread**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`thread_id`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.MonitoringService.close_all_sessions">
-<code class="descname">close_all_sessions</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → list<a class="headerlink" href="#TM1py.MonitoringService.close_all_sessions" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.MonitoringService.close_session">
-<code class="descname">close_session</code><span class="sig-paren">(</span><em>session_id</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.MonitoringService.close_session" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.MonitoringService.disconnect_all_users">
-<code class="descname">disconnect_all_users</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → list<a class="headerlink" href="#TM1py.MonitoringService.disconnect_all_users" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.MonitoringService.disconnect_user">
-<code class="descname">disconnect_user</code><span class="sig-paren">(</span><em>user_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.MonitoringService.disconnect_user" title="Permalink to this definition">¶</a></dt>
-<dd><p>Disconnect User</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## MonitoringService.close_all_sessions
+__close_all_sessions__(`**kwargs`) → list
+## MonitoringService.close_session
+__close_session__(`session_id`, `**kwargs`) → requests.models.Response
+## MonitoringService.disconnect_all_users
+__disconnect_all_users__(`**kwargs`) → list
+## MonitoringService.disconnect_user
+__disconnect_user__(`user_name: str`, `**kwargs`) → requests.models.Response
+**Disconnect User**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`user_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.MonitoringService.get_active_session_threads">
-<code class="descname">get_active_session_threads</code><span class="sig-paren">(</span><em>exclude_idle: bool = True</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.MonitoringService.get_active_session_threads" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.MonitoringService.get_active_threads">
-<code class="descname">get_active_threads</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.MonitoringService.get_active_threads" title="Permalink to this definition">¶</a></dt>
-<dd><p>Return a list of non-idle threads from the TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">list: TM1 threads as dict</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.MonitoringService.get_active_users">
-<code class="descname">get_active_users</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → List[TM1py.Objects.User.User]<a class="headerlink" href="#TM1py.MonitoringService.get_active_users" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get the activate users in TM1</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">List of TM1py.User instances</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.MonitoringService.get_current_user">
-<code class="descname">get_current_user</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.MonitoringService.get_current_user" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.MonitoringService.get_sessions">
-<code class="descname">get_sessions</code><span class="sig-paren">(</span><em>include_user: bool = True</em>, <em>include_threads: bool = True</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[T]<a class="headerlink" href="#TM1py.MonitoringService.get_sessions" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.MonitoringService.get_threads">
-<code class="descname">get_threads</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → List[T]<a class="headerlink" href="#TM1py.MonitoringService.get_threads" title="Permalink to this definition">¶</a></dt>
-<dd><p>Return a dict of the currently running threads from the TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">dict: the response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.MonitoringService.user_is_active">
-<code class="descname">user_is_active</code><span class="sig-paren">(</span><em>user_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.MonitoringService.user_is_active" title="Permalink to this definition">¶</a></dt>
-<dd><p>Check if user is currently active in TM1</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## MonitoringService.get_active_session_threads
+__get_active_session_threads__(`exclude_idle: bool = True`, `**kwargs`)
+## MonitoringService.get_active_threads
+__get_active_threads__(`**kwargs`)
+**Return a list of non-idle threads from the TM1 Server**
+## Returns:</th><td class="field-body">list: TM1 threads as dict
+## MonitoringService.get_active_users
+__get_active_users__(`**kwargs`) → List[TM1py.Objects.User.User]
+**Get the activate users in TM1**
+## Returns:</th><td class="field-body">List of TM1py.User instances
+## MonitoringService.get_current_user
+__get_current_user__(`**kwargs`)
+## MonitoringService.get_sessions
+__get_sessions__(`include_user: bool = True`, `include_threads: bool = True`, `**kwargs`) → List[T]
+## MonitoringService.get_threads
+__get_threads__(`**kwargs`) → List[T]
+**Return a dict of the currently running threads from the TM1 Server**
+## Returns:</th><td class="field-body">dict: the response
+## MonitoringService.user_is_active
+__user_is_active__(`user_name: str`, `**kwargs`) → bool
+**Check if user is currently active in TM1**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`user_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">Boolean</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns:</th><td class="field-body">Boolean
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.PowerBiService">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">PowerBiService</code><span class="sig-paren">(</span><em>tm1_rest</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.PowerBiService" title="Permalink to this definition">¶</a></dt>
-<dd><dl class="method">
-<dt id="TM1py.PowerBiService.execute_mdx">
-<code class="descname">execute_mdx</code><span class="sig-paren">(</span><em>mdx</em>, <em>**kwargs</em><span class="sig-paren">)</span> → pandas.core.frame.DataFrame<a class="headerlink" href="#TM1py.PowerBiService.execute_mdx" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.PowerBiService.execute_view">
-<code class="descname">execute_view</code><span class="sig-paren">(</span><em>cube_name</em>, <em>view_name</em>, <em>private</em>, <em>**kwargs</em><span class="sig-paren">)</span> → pandas.core.frame.DataFrame<a class="headerlink" href="#TM1py.PowerBiService.execute_view" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.PowerBiService.get_member_properties">
-<code class="descname">get_member_properties</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>member_selection: collections.abc.Iterable = None</em>, <em>skip_consolidations: bool = True</em>, <em>attributes: collections.abc.Iterable = None</em>, <em>skip_parents: bool = False</em>, <em>level_names=None</em>, <em>parent_attribute: str = None</em><span class="sig-paren">)</span> → pandas.core.frame.DataFrame<a class="headerlink" href="#TM1py.PowerBiService.get_member_properties" title="Permalink to this definition">¶</a></dt>
-<dd><table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Parameters:
+## PowerBiService
+<em class="property">class `<code class="descclassname">TM1py.</code>__PowerBiService__(`tm1_rest`)
+<dd>## PowerBiService.execute_mdx
+__execute_mdx__(`mdx`, `**kwargs`) → pandas.core.frame.DataFrame
+## PowerBiService.execute_view
+__execute_view__(`cube_name`, `view_name`, `private`, `**kwargs`) → pandas.core.frame.DataFrame
+## PowerBiService.get_member_properties
+__get_member_properties__(`dimension_name: str`, `hierarchy_name: str`, `member_selection: collections.abc.Iterable = None`, `skip_consolidations: bool = True`, `attributes: collections.abc.Iterable = None`, `skip_parents: bool = False`, `level_names=None`, `parent_attribute: str = None`) → pandas.core.frame.DataFrame
+<dd>## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`|Name of the dimension|
@@ -4434,183 +2430,84 @@ Currently implemented through TI, since TM1 API does not supports default member
 |`level_names`|List of labels for parent columns. If None use level names from TM1.|
 |`skip_parents`|Boolean Flag to skip parent columns.|
 |`parent_attribute`|Attribute to be displayed in parent columns. If None, parent name is used.|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">pandas DataFrame</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+pandas DataFrame
 
-</dd></dl>
 
-<dl class="class">
-<dt id="TM1py.ProcessService">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">ProcessService</code><span class="sig-paren">(</span><em>rest: TM1py.Services.RestService.RestService</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ProcessService" title="Permalink to this definition">¶</a></dt>
-<dd><p>Service to handle Object Updates for TI Processes</p>
-<dl class="method">
-<dt id="TM1py.ProcessService.compile">
-<code class="descname">compile</code><span class="sig-paren">(</span><em>name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[T]<a class="headerlink" href="#TM1py.ProcessService.compile" title="Permalink to this definition">¶</a></dt>
-<dd><p>Compile a Process. Return List of Syntax errors.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ProcessService
+<em class="property">class `<code class="descclassname">TM1py.</code>__ProcessService__(`rest: TM1py.Services.RestService.RestService`)
+**Service to handle Object Updates for TI Processes**
+## ProcessService.compile
+__compile__(`name: str`, `**kwargs`) → List[T]
+**Compile a Process. Return List of Syntax errors.**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.compile_process">
-<code class="descname">compile_process</code><span class="sig-paren">(</span><em>process: TM1py.Objects.Process.Process</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[T]<a class="headerlink" href="#TM1py.ProcessService.compile_process" title="Permalink to this definition">¶</a></dt>
-<dd><p>Compile a Process. Return List of Syntax errors.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## ProcessService.compile_process
+__compile_process__(`process: TM1py.Objects.Process.Process`, `**kwargs`) → List[T]
+**Compile a Process. Return List of Syntax errors.**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`process`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.create">
-<code class="descname">create</code><span class="sig-paren">(</span><em>process: TM1py.Objects.Process.Process</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ProcessService.create" title="Permalink to this definition">¶</a></dt>
-<dd><p>Create a new process on TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## ProcessService.create
+__create__(`process: TM1py.Objects.Process.Process`, `**kwargs`) → requests.models.Response
+**Create a new process on TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`process`|Instance of TM1py.Process class|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">Response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns:</th><td class="field-body">Response
+## ProcessService.debug_add_breakpoint
+__debug_add_breakpoint__(`debug_id: str`, `break_point: TM1py.Objects.ProcessDebugBreakpoint.ProcessDebugBreakpoint`, `**kwargs`) → requests.models.Response
+## ProcessService.debug_continue
+__debug_continue__(`debug_id: str`, `**kwargs`) → Dict[KT, VT]
+## ProcessService.debug_get_breakpoints
+__debug_get_breakpoints__(`debug_id: str`, `**kwargs`) → List[T]
+## ProcessService.debug_get_variable_values
+__debug_get_variable_values__(`debug_id: str`, `**kwargs`) → Dict[KT, VT]
+## ProcessService.debug_process
+__debug_process__(`process_name: str`, `timeout: float = None`, `**kwargs`) → Dict[KT, VT]
+## ProcessService.debug_remove_breakpoint
+__debug_remove_breakpoint__(`debug_id: str`, `breakpoint_id: int`, `**kwargs`) → requests.models.Response
+## ProcessService.debug_step_out
+__debug_step_out__(`debug_id: str`, `**kwargs`) → Dict[KT, VT]
+**Resumes execution and runs until next breakpoint or current process has finished.**
 
-<dl class="method">
-<dt id="TM1py.ProcessService.debug_add_breakpoint">
-<code class="descname">debug_add_breakpoint</code><span class="sig-paren">(</span><em>debug_id: str</em>, <em>break_point: TM1py.Objects.ProcessDebugBreakpoint.ProcessDebugBreakpoint</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ProcessService.debug_add_breakpoint" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.debug_continue">
-<code class="descname">debug_continue</code><span class="sig-paren">(</span><em>debug_id: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.ProcessService.debug_continue" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.debug_get_breakpoints">
-<code class="descname">debug_get_breakpoints</code><span class="sig-paren">(</span><em>debug_id: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[T]<a class="headerlink" href="#TM1py.ProcessService.debug_get_breakpoints" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.debug_get_variable_values">
-<code class="descname">debug_get_variable_values</code><span class="sig-paren">(</span><em>debug_id: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.ProcessService.debug_get_variable_values" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.debug_process">
-<code class="descname">debug_process</code><span class="sig-paren">(</span><em>process_name: str</em>, <em>timeout: float = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.ProcessService.debug_process" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.debug_remove_breakpoint">
-<code class="descname">debug_remove_breakpoint</code><span class="sig-paren">(</span><em>debug_id: str</em>, <em>breakpoint_id: int</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ProcessService.debug_remove_breakpoint" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.debug_step_out">
-<code class="descname">debug_step_out</code><span class="sig-paren">(</span><em>debug_id: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.ProcessService.debug_step_out" title="Permalink to this definition">¶</a></dt>
-<dd><p>Resumes execution and runs until next breakpoint or current process has finished.</p>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.debug_step_over">
-<code class="descname">debug_step_over</code><span class="sig-paren">(</span><em>debug_id: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.ProcessService.debug_step_over" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.debug_update_breakpoint">
-<code class="descname">debug_update_breakpoint</code><span class="sig-paren">(</span><em>debug_id: str</em>, <em>break_point: TM1py.Objects.ProcessDebugBreakpoint.ProcessDebugBreakpoint</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ProcessService.debug_update_breakpoint" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.delete">
-<code class="descname">delete</code><span class="sig-paren">(</span><em>name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ProcessService.delete" title="Permalink to this definition">¶</a></dt>
-<dd><p>Delete a process in TM1</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ProcessService.debug_step_over
+__debug_step_over__(`debug_id: str`, `**kwargs`) → Dict[KT, VT]
+## ProcessService.debug_update_breakpoint
+__debug_update_breakpoint__(`debug_id: str`, `break_point: TM1py.Objects.ProcessDebugBreakpoint.ProcessDebugBreakpoint`, `**kwargs`) → requests.models.Response
+## ProcessService.delete
+__delete__(`name: str`, `**kwargs`) → requests.models.Response
+**Delete a process in TM1**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">Response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.evaluate_boolean_ti_expression">
-<code class="descname">evaluate_boolean_ti_expression</code><span class="sig-paren">(</span><em>formula: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ProcessService.evaluate_boolean_ti_expression" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.evaluate_ti_expression">
-<code class="descname">evaluate_ti_expression</code><span class="sig-paren">(</span><em>formula: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.ProcessService.evaluate_ti_expression" title="Permalink to this definition">¶</a></dt>
+## Returns:</th><td class="field-body">Response
+## ProcessService.evaluate_boolean_ti_expression
+__evaluate_boolean_ti_expression__(`formula: str`)
+## ProcessService.evaluate_ti_expression
+__evaluate_ti_expression__(`formula: str`, `**kwargs`) → str
 <dd><dl class="docutils">
 <dt>This function is same functionality as hitting “Evaluate” within variable formula editor in TI</dt>
 <dd>Function creates temporary TI and then starts a debug session on that TI
 EnableTIDebugging=T must be present in .cfg file
 Only suited for Deb and one-off uses, don’t incorporate into dataframe lambda function</dd>
 </dl>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`formula`|a valid tm1 variable formula (no double quotes, no equals sign, semicolon optional)
-e.g. “8*2;”, “CellGetN(‘c1’, ‘e1’, ‘e2);”, “ATTRS(‘Region’, ‘France’, ‘Currency’)”</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">string result from formula</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.execute">
-<code class="descname">execute</code><span class="sig-paren">(</span><em>process_name: str</em>, <em>parameters: Dict[KT</em>, <em>VT] = None</em>, <em>timeout: float = None</em>, <em>cancel_at_timeout: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ProcessService.execute" title="Permalink to this definition">¶</a></dt>
+## Returns:</th><td class="field-body">string result from formula
+## ProcessService.execute
+__execute__(`process_name: str`, `parameters: Dict[KT`, `VT] = None`, `timeout: float = None`, `cancel_at_timeout: bool = False`, `**kwargs`) → requests.models.Response
 <dd><p>Ask TM1 Server to execute a process. Call with parameter names as keyword arguments:
 tm1.processes.execute(“Bedrock.Server.Wait”, pLegalEntity=”UK01”)</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -4618,24 +2515,12 @@ tm1.processes.execute(“Bedrock.Server.Wait”, pLegalEntity=”UK01”)</p>
 |`parameters`|Deprecated! dictionary, e.g. {“Parameters”: [ { “Name”: “pLegalEntity”, “Value”: “UK01” }] }|
 |`timeout`|Number of seconds that the client will wait to receive the first byte.|
 |`cancel_at_timeout`|Abort operation in TM1 when timeout is reached|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ProcessService.execute_process_with_return">
-<code class="descname">execute_process_with_return</code><span class="sig-paren">(</span><em>process: TM1py.Objects.Process.Process</em>, <em>timeout: float = None</em>, <em>cancel_at_timeout: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Tuple[bool, str, str]<a class="headerlink" href="#TM1py.ProcessService.execute_process_with_return" title="Permalink to this definition">¶</a></dt>
-<dd><p>Run unbound TI code directly.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## ProcessService.execute_process_with_return
+__execute_process_with_return__(`process: TM1py.Objects.Process.Process`, `timeout: float = None`, `cancel_at_timeout: bool = False`, `**kwargs`) → Tuple[bool, str, str]
+**Run unbound TI code directly.**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -4643,39 +2528,20 @@ tm1.processes.execute(“Bedrock.Server.Wait”, pLegalEntity=”UK01”)</p>
 |`timeout`|Number of seconds that the client will wait to receive the first byte.|
 |`cancel_at_timeout`|Abort operation in TM1 when timeout is reached|
 |`kwargs`|dictionary of process parameters and values|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">success (boolean), status (String), error_log_file (String)</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+success (boolean), status (String), error_log_file (String)
 
-<dl class="method">
-<dt id="TM1py.ProcessService.execute_ti_code">
-<code class="descname">execute_ti_code</code><span class="sig-paren">(</span><em>lines_prolog: Iterable[str], lines_epilog: Iterable[str] = None, **kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ProcessService.execute_ti_code" title="Permalink to this definition">¶</a></dt>
-<dd><p>Execute lines of code on the TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ProcessService.execute_ti_code
+__execute_ti_code__(`lines_prolog: Iterable[str], lines_epilog: Iterable[str] = None, **kwargs`) → requests.models.Response
+**Execute lines of code on the TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`lines_prolog`|list - where each element is a valid statement of TI code.|
 |`lines_epilog`|list - where each element is a valid statement of TI code.|
-</ul>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ProcessService.execute_with_return">
-<code class="descname">execute_with_return</code><span class="sig-paren">(</span><em>process_name: str</em>, <em>timeout: float = None</em>, <em>cancel_at_timeout: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Tuple[bool, str, str]<a class="headerlink" href="#TM1py.ProcessService.execute_with_return" title="Permalink to this definition">¶</a></dt>
+## ProcessService.execute_with_return
+__execute_with_return__(`process_name: str`, `timeout: float = None`, `cancel_at_timeout: bool = False`, `**kwargs`) → Tuple[bool, str, str]
 <dd><p>Ask TM1 Server to execute a process.
 pass process parameters as keyword arguments to this function. E.g:</p>
 <dl class="docutils">
@@ -4683,10 +2549,6 @@ pass process parameters as keyword arguments to this function. E.g:</p>
 <dd>process_name=”Bedrock.Server.Wait”,
 pWaitSec=2)</dd>
 </dl>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -4694,182 +2556,81 @@ pWaitSec=2)</dd>
 |`timeout`|Number of seconds that the client will wait to receive the first byte.|
 |`cancel_at_timeout`|Abort operation in TM1 when timeout is reached|
 |`kwargs`|dictionary of process parameters and values|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">success (boolean), status (String), error_log_file (String)</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+success (boolean), status (String), error_log_file (String)
 
-<dl class="method">
-<dt id="TM1py.ProcessService.exists">
-<code class="descname">exists</code><span class="sig-paren">(</span><em>name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.ProcessService.exists" title="Permalink to this definition">¶</a></dt>
-<dd><p>Check if Process exists.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ProcessService.exists
+__exists__(`name: str`, `**kwargs`) → bool
+**Check if Process exists.**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.get">
-<code class="descname">get</code><span class="sig-paren">(</span><em>name_process: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Objects.Process.Process<a class="headerlink" href="#TM1py.ProcessService.get" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get a process from TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## ProcessService.get
+__get__(`name_process: str`, `**kwargs`) → TM1py.Objects.Process.Process
+**Get a process from TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`name_process`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">Instance of the TM1py.Process</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.get_all">
-<code class="descname">get_all</code><span class="sig-paren">(</span><em>skip_control_processes: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[TM1py.Objects.Process.Process]<a class="headerlink" href="#TM1py.ProcessService.get_all" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get a processes from TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">Instance of the TM1py.Process
+## ProcessService.get_all
+__get_all__(`skip_control_processes: bool = False`, `**kwargs`) → List[TM1py.Objects.Process.Process]
+**Get a processes from TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`skip_control_processes`|bool, True to exclude processes that begin with “}” or “{”|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">List, instances of the TM1py.Process</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.get_all_names">
-<code class="descname">get_all_names</code><span class="sig-paren">(</span><em>skip_control_processes: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.ProcessService.get_all_names" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get List with all process names from TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">List, instances of the TM1py.Process
+## ProcessService.get_all_names
+__get_all_names__(`skip_control_processes: bool = False`, `**kwargs`) → List[str]
+**Get List with all process names from TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`skip_control_processes`|bool, True to exclude processes that begin with “}” or “{”|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">List of Strings</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.get_error_log_file_content">
-<code class="descname">get_error_log_file_content</code><span class="sig-paren">(</span><em>file_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.ProcessService.get_error_log_file_content" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get content of error log file (e.g. TM1ProcessError_20180926213819_65708356_979b248b-232e622c6.log)</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">List of Strings
+## ProcessService.get_error_log_file_content
+__get_error_log_file_content__(`file_name: str`, `**kwargs`) → str
+**Get content of error log file (e.g. TM1ProcessError_20180926213819_65708356_979b248b-232e622c6.log)**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`file_name`|name of the error log file in the TM1 log directory|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">String, content of the file</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.get_last_message_from_processerrorlog">
-<code class="descname">get_last_message_from_processerrorlog</code><span class="sig-paren">(</span><em>process_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.ProcessService.get_last_message_from_processerrorlog" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get the latest ProcessErrorLog from a process entity</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">String, content of the file
+## ProcessService.get_last_message_from_processerrorlog
+__get_last_message_from_processerrorlog__(`process_name: str`, `**kwargs`) → str
+**Get the latest ProcessErrorLog from a process entity**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`process_name`|name of the process|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">String - the errorlog, e.g.:  “Error: Data procedure line (9): Invalid key:</td>
-</tr>
-</tbody>
-</table>
-<p>Dimension Name: “Product”, Element Name (Key): “ProductA””</p>
-</dd></dl>
+## Returns:</th><td class="field-body">String - the errorlog, e.g.:  “Error: Data procedure line (9): Invalid key:<p>Dimension Name: “Product”, Element Name (Key): “ProductA””</p>
 
-<dl class="method">
-<dt id="TM1py.ProcessService.get_processerrorlogs">
-<code class="descname">get_processerrorlogs</code><span class="sig-paren">(</span><em>process_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[T]<a class="headerlink" href="#TM1py.ProcessService.get_processerrorlogs" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get all ProcessErrorLog entries for a process</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ProcessService.get_processerrorlogs
+__get_processerrorlogs__(`process_name: str`, `**kwargs`) → List[T]
+**Get all ProcessErrorLog entries for a process**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`process_name`|name of the process|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">list - Collection of ProcessErrorLogs</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.search_string_in_code">
-<code class="descname">search_string_in_code</code><span class="sig-paren">(</span><em>search_string: str</em>, <em>skip_control_processes: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.ProcessService.search_string_in_code" title="Permalink to this definition">¶</a></dt>
+## Returns:</th><td class="field-body">list - Collection of ProcessErrorLogs
+## ProcessService.search_string_in_code
+__search_string_in_code__(`search_string: str`, `skip_control_processes: bool = False`, `**kwargs`) → List[str]
 <dd><p>Ask TM1 Server for list of process names that contain string anywhere in code tabs: Prolog,Metadata,Data,Epilog
 will not search DataSource, Parameters, Variables, or Attributes</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`search_string`|case insensitive string to search for|
 |`skip_control_processes`|bool, True to exclude processes that begin with “}” or “{”|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">List of strings</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+List of strings
 
-<dl class="method">
-<dt id="TM1py.ProcessService.search_string_in_name">
-<code class="descname">search_string_in_name</code><span class="sig-paren">(</span><em>name_startswith: str = None</em>, <em>name_contains: Iterable[T_co] = None</em>, <em>name_contains_operator: str = 'and'</em>, <em>skip_control_processes: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.ProcessService.search_string_in_name" title="Permalink to this definition">¶</a></dt>
-<dd><p>Ask TM1 Server for list of process names that contain or start with string</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ProcessService.search_string_in_name
+__search_string_in_name__(`name_startswith: str = None`, `name_contains: Iterable[T_co] = None`, `name_contains_operator: str = 'and'`, `skip_control_processes: bool = False`, `**kwargs`) → List[str]
+**Ask TM1 Server for list of process names that contain or start with string**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -4877,56 +2638,26 @@ will not search DataSource, Parameters, Variables, or Attributes</p>
 |`name_contains`|iterable, found anywhere in name (case insensitive)|
 |`name_contains_operator`|‘and’ or ‘or’|
 |`skip_control_processes`|bool, True to exclude processes that begin with “}” or “{”|
-</ul>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ProcessService.update">
-<code class="descname">update</code><span class="sig-paren">(</span><em>process: TM1py.Objects.Process.Process</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ProcessService.update" title="Permalink to this definition">¶</a></dt>
-<dd><p>Update an existing Process on TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ProcessService.update
+__update__(`process: TM1py.Objects.Process.Process`, `**kwargs`) → requests.models.Response
+**Update an existing Process on TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`process`|Instance of TM1py.Process class|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">Response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ProcessService.update_or_create">
-<code class="descname">update_or_create</code><span class="sig-paren">(</span><em>process: TM1py.Objects.Process.Process</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ProcessService.update_or_create" title="Permalink to this definition">¶</a></dt>
-<dd><p>Update or Create a Process on TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">Response
+## ProcessService.update_or_create
+__update_or_create__(`process: TM1py.Objects.Process.Process`, `**kwargs`) → requests.models.Response
+**Update or Create a Process on TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`process`|Instance of TM1py.Process class|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">Response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns:</th><td class="field-body">Response
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.RestService">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">RestService</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.RestService" title="Permalink to this definition">¶</a></dt>
+## RestService
+<em class="property">class `<code class="descclassname">TM1py.</code>__RestService__(`**kwargs`)
 <dd><p>Low level communication with TM1 instance through HTTP.
 Allows to execute HTTP Methods</p>
 <blockquote>
@@ -4935,8 +2666,7 @@ Allows to execute HTTP Methods</p>
 <li>POST|
 <li>PATCH|
 <li>DELETE|
-</ul>
-</div></blockquote>
+</blockquote>
 <dl class="docutils">
 <dt>Takes Care of</dt>
 <dd><ul class="first last simple">
@@ -4945,779 +2675,372 @@ Allows to execute HTTP Methods</p>
 <li>HTTP Headers|
 <li>HTTP Session Management|
 <li>Response Handling|
-</ul>
 </dd>
 </dl>
 <p>Based on requests module</p>
-<dl class="method">
-<dt id="TM1py.RestService.DELETE">
-<code class="descname">DELETE</code><span class="sig-paren">(</span><em>url: str, data: Union[str, bytes], headers: Dict[KT, VT] = None, timeout: float = None, **kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.RestService.DELETE" title="Permalink to this definition">¶</a></dt>
+## RestService.DELETE
+__DELETE__(`url: str, data: Union[str, bytes], headers: Dict[KT, VT] = None, timeout: float = None, **kwargs`)
 <dd><p>Delete request against TM1 instance
 :param url:  String, for instance : /api/v1/Dimensions(‘plan_business_unit’)
 :param data: the payload
 :param headers: custom headers
 :param timeout: Number of seconds that the client will wait to receive the first byte.
 :return: response object</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.RestService.GET">
-<code class="descname">GET</code><span class="sig-paren">(</span><em>url: str</em>, <em>data: Union[str</em>, <em>bytes] = ''</em>, <em>headers: Dict[KT</em>, <em>VT] = None</em>, <em>timeout: float = None</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.RestService.GET" title="Permalink to this definition">¶</a></dt>
+## RestService.GET
+__GET__(`url: str`, `data: Union[str`, `bytes] = ''`, `headers: Dict[KT`, `VT] = None`, `timeout: float = None`, `**kwargs`)
 <dd><p>Perform a GET request against TM1 instance
 :param url:
 :param data: the payload
 :param headers: custom headers
 :param timeout: Number of seconds that the client will wait to receive the first byte.
 :return: response object</p>
-</dd></dl>
 
 <dl class="attribute">
-<dt id="TM1py.RestService.HEADERS">
-<code class="descname">HEADERS</code><em class="property"> = {'Accept': 'application/json;odata.metadata=none,text/plain', 'Connection': 'keep-alive', 'Content-Type': 'application/json; odata.streaming=true; charset=utf-8', 'TM1-SessionContext': 'TM1py', 'User-Agent': 'TM1py'}</em><a class="headerlink" href="#TM1py.RestService.HEADERS" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.RestService.PATCH">
-<code class="descname">PATCH</code><span class="sig-paren">(</span><em>url: str, data: Union[str, bytes], headers: Dict[KT, VT] = None, timeout: float = None, **kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.RestService.PATCH" title="Permalink to this definition">¶</a></dt>
+## RestService.HEADERS
+__HEADERS__<em class="property"> = {'Accept': 'application/json;odata.metadata=none,text/plain', 'Connection': 'keep-alive', 'Content-Type': 'application/json; odata.streaming=true; charset=utf-8', 'TM1-SessionContext': 'TM1py', 'User-Agent': 'TM1py'}`
+## RestService.PATCH
+__PATCH__(`url: str, data: Union[str, bytes], headers: Dict[KT, VT] = None, timeout: float = None, **kwargs`)
 <dd><p>PATCH request against the TM1 instance
 :param url: String, for instance : /api/v1/Dimensions(‘plan_business_unit’)
 :param data: the payload
 :param headers: custom headers
 :param timeout: Number of seconds that the client will wait to receive the first byte.
 :return: response object</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.RestService.POST">
-<code class="descname">POST</code><span class="sig-paren">(</span><em>url: str, data: Union[str, bytes], headers: Dict[KT, VT] = None, timeout: float = None, **kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.RestService.POST" title="Permalink to this definition">¶</a></dt>
+## RestService.POST
+__POST__(`url: str, data: Union[str, bytes], headers: Dict[KT, VT] = None, timeout: float = None, **kwargs`)
 <dd><p>POST request against the TM1 instance
 :param url:
 :param data: the payload
 :param headers: custom headers
 :param timeout: Number of seconds that the client will wait to receive the first byte.
 :return: response object</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.RestService.PUT">
-<code class="descname">PUT</code><span class="sig-paren">(</span><em>url: str, data: Union[str, bytes], headers: Dict[KT, VT] = None, timeout: float = None, **kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.RestService.PUT" title="Permalink to this definition">¶</a></dt>
+## RestService.PUT
+__PUT__(`url: str, data: Union[str, bytes], headers: Dict[KT, VT] = None, timeout: float = None, **kwargs`)
 <dd><p>PUT request against the TM1 instance
 :param url: String, for instance : /api/v1/Dimensions(‘plan_business_unit’)
 :param data: the payload
 :param headers: custom headers
 :param timeout: Number of seconds that the client will wait to receive the first byte.
 :return: response object</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.RestService.add_compact_json_header">
-<code class="descname">add_compact_json_header</code><span class="sig-paren">(</span><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.RestService.add_compact_json_header" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.RestService.add_http_header">
-<code class="descname">add_http_header</code><span class="sig-paren">(</span><em>key: str</em>, <em>value: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.RestService.add_http_header" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## RestService.add_compact_json_header
+__add_compact_json_header__() → str
+## RestService.add_http_header
+__add_http_header__(`key: str`, `value: str`)
 <dl class="staticmethod">
-<dt id="TM1py.RestService.b64_decode_password">
-<em class="property">static </em><code class="descname">b64_decode_password</code><span class="sig-paren">(</span><em>encrypted_password: str</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.RestService.b64_decode_password" title="Permalink to this definition">¶</a></dt>
+## RestService.b64_decode_password
+<em class="property">static `__b64_decode_password__(`encrypted_password: str`) → str
 <dd><p>b64 decoding
 :param encrypted_password: encrypted password with b64
 :return: password in plain text</p>
-</dd></dl>
 
 <dl class="staticmethod">
-<dt id="TM1py.RestService.build_response_from_raw_bytes">
-<em class="property">static </em><code class="descname">build_response_from_raw_bytes</code><span class="sig-paren">(</span><em>data: bytes</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.RestService.build_response_from_raw_bytes" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.RestService.cancel_async_operation">
-<code class="descname">cancel_async_operation</code><span class="sig-paren">(</span><em>async_id: str</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.RestService.cancel_async_operation" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.RestService.cancel_running_operation">
-<code class="descname">cancel_running_operation</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.RestService.cancel_running_operation" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## RestService.build_response_from_raw_bytes
+<em class="property">static `__build_response_from_raw_bytes__(`data: bytes`) → requests.models.Response
+## RestService.cancel_async_operation
+__cancel_async_operation__(`async_id: str`, `**kwargs`)
+## RestService.cancel_running_operation
+__cancel_running_operation__()
 <dl class="staticmethod">
-<dt id="TM1py.RestService.disable_http_warnings">
-<em class="property">static </em><code class="descname">disable_http_warnings</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.RestService.disable_http_warnings" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.RestService.get_http_header">
-<code class="descname">get_http_header</code><span class="sig-paren">(</span><em>key: str</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.RestService.get_http_header" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.RestService.get_monitoring_service">
-<code class="descname">get_monitoring_service</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.RestService.get_monitoring_service" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## RestService.disable_http_warnings
+<em class="property">static `__disable_http_warnings__()
+## RestService.get_http_header
+__get_http_header__(`key: str`) → str
+## RestService.get_monitoring_service
+__get_monitoring_service__()
 <dl class="attribute">
-<dt id="TM1py.RestService.is_admin">
-<code class="descname">is_admin</code><a class="headerlink" href="#TM1py.RestService.is_admin" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.RestService.is_connected">
-<code class="descname">is_connected</code><span class="sig-paren">(</span><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.RestService.is_connected" title="Permalink to this definition">¶</a></dt>
+## RestService.is_admin
+__is_admin__
+## RestService.is_connected
+__is_connected__() → bool
 <dd><p>Check if Connection to TM1 Server is established.
-:Returns:</p>
+## Returns:</p>
 <blockquote>
-<div>Boolean</div></blockquote>
-</dd></dl>
+<div>Boolean</blockquote>
 
-<dl class="method">
-<dt id="TM1py.RestService.logout">
-<code class="descname">logout</code><span class="sig-paren">(</span><em>timeout: float = None</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.RestService.logout" title="Permalink to this definition">¶</a></dt>
-<dd><p>End TM1 Session and HTTP session</p>
-</dd></dl>
+## RestService.logout
+__logout__(`timeout: float = None`, `**kwargs`)
+**End TM1 Session and HTTP session**
 
-<dl class="method">
-<dt id="TM1py.RestService.remove_http_header">
-<code class="descname">remove_http_header</code><span class="sig-paren">(</span><em>key: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.RestService.remove_http_header" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.RestService.retrieve_async_response">
-<code class="descname">retrieve_async_response</code><span class="sig-paren">(</span><em>async_id: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.RestService.retrieve_async_response" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## RestService.remove_http_header
+__remove_http_header__(`key: str`)
+## RestService.retrieve_async_response
+__retrieve_async_response__(`async_id: str`, `**kwargs`) → requests.models.Response
 <dl class="attribute">
-<dt id="TM1py.RestService.sandboxing_disabled">
-<code class="descname">sandboxing_disabled</code><a class="headerlink" href="#TM1py.RestService.sandboxing_disabled" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## RestService.sandboxing_disabled
+__sandboxing_disabled__
 <dl class="attribute">
-<dt id="TM1py.RestService.session_id">
-<code class="descname">session_id</code><a class="headerlink" href="#TM1py.RestService.session_id" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.RestService.set_version">
-<code class="descname">set_version</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.RestService.set_version" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## RestService.session_id
+__session_id__
+## RestService.set_version
+__set_version__()
 <dl class="staticmethod">
-<dt id="TM1py.RestService.translate_to_boolean">
-<em class="property">static </em><code class="descname">translate_to_boolean</code><span class="sig-paren">(</span><em>value</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.RestService.translate_to_boolean" title="Permalink to this definition">¶</a></dt>
+## RestService.translate_to_boolean
+<em class="property">static `__translate_to_boolean__(`value`) → bool
 <dd><p>Takes a boolean or string (eg. true, True, FALSE, etc.) value and returns (boolean) True or False
 :param value: True, ‘true’, ‘false’ or ‘False’ …
 :return:</p>
-</dd></dl>
 
 <dl class="staticmethod">
-<dt id="TM1py.RestService.urllib3_response_from_bytes">
-<em class="property">static </em><code class="descname">urllib3_response_from_bytes</code><span class="sig-paren">(</span><em>data: bytes</em><span class="sig-paren">)</span> → http.client.HTTPResponse<a class="headerlink" href="#TM1py.RestService.urllib3_response_from_bytes" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## RestService.urllib3_response_from_bytes
+<em class="property">static `__urllib3_response_from_bytes__(`data: bytes`) → http.client.HTTPResponse
 <dl class="staticmethod">
-<dt id="TM1py.RestService.verify_response">
-<em class="property">static </em><code class="descname">verify_response</code><span class="sig-paren">(</span><em>response: requests.models.Response</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.RestService.verify_response" title="Permalink to this definition">¶</a></dt>
+## RestService.verify_response
+<em class="property">static `__verify_response__(`response: requests.models.Response`)
 <dd><p>check if Status Code is OK
-:Parameters:</p>
+## Parameters
 <blockquote>
 <div><dl class="docutils">
 <dt><cite>response</cite>: String</dt>
 <dd>the response that is returned from a method call</dd>
 </dl>
-</div></blockquote>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Exceptions:</th><td class="field-body">TM1pyException, raises TM1pyException when Code is not 200, 204 etc.</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
+</blockquote>
+## Exceptions:</th><td class="field-body">TM1pyException, raises TM1pyException when Code is not 200, 204 etc.
 <dl class="attribute">
-<dt id="TM1py.RestService.version">
-<code class="descname">version</code><a class="headerlink" href="#TM1py.RestService.version" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## RestService.version
+__version__
 <dl class="staticmethod">
-<dt id="TM1py.RestService.wait_time_generator">
-<em class="property">static </em><code class="descname">wait_time_generator</code><span class="sig-paren">(</span><em>timeout: int</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.RestService.wait_time_generator" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## RestService.wait_time_generator
+<em class="property">static `__wait_time_generator__(`timeout: int`)
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.SandboxService">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">SandboxService</code><span class="sig-paren">(</span><em>rest: TM1py.Services.RestService.RestService</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.SandboxService" title="Permalink to this definition">¶</a></dt>
-<dd><p>Service to handle sandboxes in TM1</p>
-<dl class="method">
-<dt id="TM1py.SandboxService.create">
-<code class="descname">create</code><span class="sig-paren">(</span><em>sandbox: TM1py.Objects.Sandbox.Sandbox</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SandboxService.create" title="Permalink to this definition">¶</a></dt>
-<dd><p>create a new sandbox in TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## SandboxService
+<em class="property">class `<code class="descclassname">TM1py.</code>__SandboxService__(`rest: TM1py.Services.RestService.RestService`)
+**Service to handle sandboxes in TM1**
+## SandboxService.create
+__create__(`sandbox: TM1py.Objects.Sandbox.Sandbox`, `**kwargs`) → requests.models.Response
+**create a new sandbox in TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`sandbox`|Sandbox|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SandboxService.delete">
-<code class="descname">delete</code><span class="sig-paren">(</span><em>sandbox_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SandboxService.delete" title="Permalink to this definition">¶</a></dt>
-<dd><p>delete a sandbox in TM1</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">response
+## SandboxService.delete
+__delete__(`sandbox_name: str`, `**kwargs`) → requests.models.Response
+**delete a sandbox in TM1**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`sandbox_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SandboxService.exists">
-<code class="descname">exists</code><span class="sig-paren">(</span><em>sandbox_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.SandboxService.exists" title="Permalink to this definition">¶</a></dt>
-<dd><p>check if the sandbox exists in TM1</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">response
+## SandboxService.exists
+__exists__(`sandbox_name: str`, `**kwargs`) → bool
+**check if the sandbox exists in TM1**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`sandbox_name`|String|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">bool</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SandboxService.get">
-<code class="descname">get</code><span class="sig-paren">(</span><em>sandbox_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Objects.Sandbox.Sandbox<a class="headerlink" href="#TM1py.SandboxService.get" title="Permalink to this definition">¶</a></dt>
-<dd><p>get a sandbox from TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">bool
+## SandboxService.get
+__get__(`sandbox_name: str`, `**kwargs`) → TM1py.Objects.Sandbox.Sandbox
+**get a sandbox from TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`sandbox_name`|str|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">instance of TM1py.Sandbox</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SandboxService.get_all">
-<code class="descname">get_all</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → List[TM1py.Objects.Sandbox.Sandbox]<a class="headerlink" href="#TM1py.SandboxService.get_all" title="Permalink to this definition">¶</a></dt>
-<dd><p>get all sandboxes from TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">List of TM1py.Sandbox instances</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SandboxService.get_all_names">
-<code class="descname">get_all_names</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.SandboxService.get_all_names" title="Permalink to this definition">¶</a></dt>
-<dd><p>get all sandbox names</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">instance of TM1py.Sandbox
+## SandboxService.get_all
+__get_all__(`**kwargs`) → List[TM1py.Objects.Sandbox.Sandbox]
+**get all sandboxes from TM1 Server**
+## Returns:</th><td class="field-body">List of TM1py.Sandbox instances
+## SandboxService.get_all_names
+__get_all_names__(`**kwargs`) → List[str]
+**get all sandbox names**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`kwargs`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SandboxService.merge">
-<code class="descname">merge</code><span class="sig-paren">(</span><em>source_sandbox_name: str</em>, <em>target_sandbox_name: str</em>, <em>clean_after: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SandboxService.merge" title="Permalink to this definition">¶</a></dt>
-<dd><p>merge one sandbox into another</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## SandboxService.merge
+__merge__(`source_sandbox_name: str`, `target_sandbox_name: str`, `clean_after: bool = False`, `**kwargs`) → requests.models.Response
+**merge one sandbox into another**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`source_sandbox_name`|str|
 |`target_sandbox_name`|str|
 |`clean_after`|bool: Reset source sandbox after merging|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">response</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+response
 
-<dl class="method">
-<dt id="TM1py.SandboxService.publish">
-<code class="descname">publish</code><span class="sig-paren">(</span><em>sandbox_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SandboxService.publish" title="Permalink to this definition">¶</a></dt>
-<dd><p>publish existing sandbox to base</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## SandboxService.publish
+__publish__(`sandbox_name: str`, `**kwargs`) → requests.models.Response
+**publish existing sandbox to base**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`sandbox_name`|str|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SandboxService.reset">
-<code class="descname">reset</code><span class="sig-paren">(</span><em>sandbox_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SandboxService.reset" title="Permalink to this definition">¶</a></dt>
-<dd><p>reset all changes in specified sandbox</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">response
+## SandboxService.reset
+__reset__(`sandbox_name: str`, `**kwargs`) → requests.models.Response
+**reset all changes in specified sandbox**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`sandbox_name`|str|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SandboxService.update">
-<code class="descname">update</code><span class="sig-paren">(</span><em>sandbox: TM1py.Objects.Sandbox.Sandbox</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SandboxService.update" title="Permalink to this definition">¶</a></dt>
-<dd><p>update a sandbox in TM1</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">response
+## SandboxService.update
+__update__(`sandbox: TM1py.Objects.Sandbox.Sandbox`, `**kwargs`) → requests.models.Response
+**update a sandbox in TM1**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`sandbox`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns:</th><td class="field-body">response
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.SecurityService">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">SecurityService</code><span class="sig-paren">(</span><em>rest: TM1py.Services.RestService.RestService</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.SecurityService" title="Permalink to this definition">¶</a></dt>
-<dd><p>Service to handle Security stuff</p>
-<dl class="method">
-<dt id="TM1py.SecurityService.add_user_to_groups">
-<code class="descname">add_user_to_groups</code><span class="sig-paren">(</span><em>user_name: str, groups: Iterable[str], **kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SecurityService.add_user_to_groups" title="Permalink to this definition">¶</a></dt>
-<dd><table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Parameters:
+## SecurityService
+<em class="property">class `<code class="descclassname">TM1py.</code>__SecurityService__(`rest: TM1py.Services.RestService.RestService`)
+**Service to handle Security stuff**
+## SecurityService.add_user_to_groups
+__add_user_to_groups__(`user_name: str, groups: Iterable[str], **kwargs`) → requests.models.Response
+<dd>## Parameters:
 |Parameter|Description|
 |---|---|
 |`user_name`|name of user|
 |`groups`|iterable of groups|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">response</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+response
 
-<dl class="method">
-<dt id="TM1py.SecurityService.create_group">
-<code class="descname">create_group</code><span class="sig-paren">(</span><em>group_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SecurityService.create_group" title="Permalink to this definition">¶</a></dt>
-<dd><p>Create a Security group in the TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## SecurityService.create_group
+__create_group__(`group_name: str`, `**kwargs`) → requests.models.Response
+**Create a Security group in the TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`group_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.create_user">
-<code class="descname">create_user</code><span class="sig-paren">(</span><em>user: TM1py.Objects.User.User</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SecurityService.create_user" title="Permalink to this definition">¶</a></dt>
-<dd><p>Create a user on TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## SecurityService.create_user
+__create_user__(`user: TM1py.Objects.User.User`, `**kwargs`) → requests.models.Response
+**Create a user on TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`user`|instance of TM1py.User|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.delete_group">
-<code class="descname">delete_group</code><span class="sig-paren">(</span><em>group_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SecurityService.delete_group" title="Permalink to this definition">¶</a></dt>
-<dd><p>Delete a group in the TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">response
+## SecurityService.delete_group
+__delete_group__(`group_name: str`, `**kwargs`) → requests.models.Response
+**Delete a group in the TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`group_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.delete_user">
-<code class="descname">delete_user</code><span class="sig-paren">(</span><em>user_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SecurityService.delete_user" title="Permalink to this definition">¶</a></dt>
-<dd><p>Delete user on TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## SecurityService.delete_user
+__delete_user__(`user_name: str`, `**kwargs`) → requests.models.Response
+**Delete user on TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`user_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.determine_actual_group_name">
-<code class="descname">determine_actual_group_name</code><span class="sig-paren">(</span><em>group_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.SecurityService.determine_actual_group_name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.determine_actual_user_name">
-<code class="descname">determine_actual_user_name</code><span class="sig-paren">(</span><em>user_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.SecurityService.determine_actual_user_name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.get_all_groups">
-<code class="descname">get_all_groups</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.SecurityService.get_all_groups" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get all groups from TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">List of strings</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.get_all_user_names">
-<code class="descname">get_all_user_names</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.SecurityService.get_all_user_names" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get all user names from TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">List of TM1py.User instances</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.get_all_users">
-<code class="descname">get_all_users</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.SecurityService.get_all_users" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get all users from TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">List of TM1py.User instances</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.get_current_user">
-<code class="descname">get_current_user</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Objects.User.User<a class="headerlink" href="#TM1py.SecurityService.get_current_user" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get user and group assignments of this session</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">instance of TM1py.User</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.get_custom_security_groups">
-<code class="descname">get_custom_security_groups</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.SecurityService.get_custom_security_groups" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.get_groups">
-<code class="descname">get_groups</code><span class="sig-paren">(</span><em>user_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.SecurityService.get_groups" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get the groups of a user in TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">response
+## SecurityService.determine_actual_group_name
+__determine_actual_group_name__(`group_name: str`, `**kwargs`) → str
+## SecurityService.determine_actual_user_name
+__determine_actual_user_name__(`user_name: str`, `**kwargs`) → str
+## SecurityService.get_all_groups
+__get_all_groups__(`**kwargs`) → List[str]
+**Get all groups from TM1 Server**
+## Returns:</th><td class="field-body">List of strings
+## SecurityService.get_all_user_names
+__get_all_user_names__(`**kwargs`)
+**Get all user names from TM1 Server**
+## Returns:</th><td class="field-body">List of TM1py.User instances
+## SecurityService.get_all_users
+__get_all_users__(`**kwargs`)
+**Get all users from TM1 Server**
+## Returns:</th><td class="field-body">List of TM1py.User instances
+## SecurityService.get_current_user
+__get_current_user__(`**kwargs`) → TM1py.Objects.User.User
+**Get user and group assignments of this session**
+## Returns:</th><td class="field-body">instance of TM1py.User
+## SecurityService.get_custom_security_groups
+__get_custom_security_groups__(`**kwargs`) → List[str]
+## SecurityService.get_groups
+__get_groups__(`user_name: str`, `**kwargs`) → List[str]
+**Get the groups of a user in TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`user_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">List of strings</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.get_read_only_users">
-<code class="descname">get_read_only_users</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.SecurityService.get_read_only_users" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.get_user">
-<code class="descname">get_user</code><span class="sig-paren">(</span><em>user_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Objects.User.User<a class="headerlink" href="#TM1py.SecurityService.get_user" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get user from TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">List of strings
+## SecurityService.get_read_only_users
+__get_read_only_users__(`**kwargs`) → List[str]
+## SecurityService.get_user
+__get_user__(`user_name: str`, `**kwargs`) → TM1py.Objects.User.User
+**Get user from TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`user_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">instance of TM1py.User</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.get_user_names_from_group">
-<code class="descname">get_user_names_from_group</code><span class="sig-paren">(</span><em>group_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.SecurityService.get_user_names_from_group" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get all users from group</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">instance of TM1py.User
+## SecurityService.get_user_names_from_group
+__get_user_names_from_group__(`group_name: str`, `**kwargs`) → List[str]
+**Get all users from group**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`group_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">List of strings</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.get_users_from_group">
-<code class="descname">get_users_from_group</code><span class="sig-paren">(</span><em>group_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.SecurityService.get_users_from_group" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get all users from group</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">List of strings
+## SecurityService.get_users_from_group
+__get_users_from_group__(`group_name: str`, `**kwargs`)
+**Get all users from group**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`group_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">List of TM1py.User instances</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.group_exists">
-<code class="descname">group_exists</code><span class="sig-paren">(</span><em>group_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.SecurityService.group_exists" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.remove_user_from_group">
-<code class="descname">remove_user_from_group</code><span class="sig-paren">(</span><em>group_name: str</em>, <em>user_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SecurityService.remove_user_from_group" title="Permalink to this definition">¶</a></dt>
-<dd><p>Remove user from group in TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">List of TM1py.User instances
+## SecurityService.group_exists
+__group_exists__(`group_name: str`, `**kwargs`) → bool
+## SecurityService.remove_user_from_group
+__remove_user_from_group__(`group_name: str`, `user_name: str`, `**kwargs`) → requests.models.Response
+**Remove user from group in TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`group_name`||
 |`user_name`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">response</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+response
 
-<dl class="method">
-<dt id="TM1py.SecurityService.security_refresh">
-<code class="descname">security_refresh</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SecurityService.security_refresh" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.update_user">
-<code class="descname">update_user</code><span class="sig-paren">(</span><em>user: TM1py.Objects.User.User</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SecurityService.update_user" title="Permalink to this definition">¶</a></dt>
-<dd><p>Update user on TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## SecurityService.security_refresh
+__security_refresh__(`**kwargs`) → requests.models.Response
+## SecurityService.update_user
+__update_user__(`user: TM1py.Objects.User.User`, `**kwargs`) → requests.models.Response
+**Update user on TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`user`|instance of TM1py.User|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns:</th><td class="field-body">response
+## SecurityService.update_user_password
+__update_user_password__(`user_name: str`, `password: str`, `**kwargs`) → requests.models.Response
+## SecurityService.user_exists
+__user_exists__(`user_name: str`, `**kwargs`) → bool
 
-<dl class="method">
-<dt id="TM1py.SecurityService.update_user_password">
-<code class="descname">update_user_password</code><span class="sig-paren">(</span><em>user_name: str</em>, <em>password: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SecurityService.update_user_password" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.SecurityService.user_exists">
-<code class="descname">user_exists</code><span class="sig-paren">(</span><em>user_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.SecurityService.user_exists" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.ServerService">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">ServerService</code><span class="sig-paren">(</span><em>rest: TM1py.Services.RestService.RestService</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ServerService" title="Permalink to this definition">¶</a></dt>
-<dd><p>Service to query common information from the TM1 Server</p>
-<dl class="method">
-<dt id="TM1py.ServerService.activate_audit_log">
-<code class="descname">activate_audit_log</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ServerService.activate_audit_log" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ServerService.deactivate_audit_log">
-<code class="descname">deactivate_audit_log</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ServerService.deactivate_audit_log" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ServerService.execute_audit_log_delta_request">
-<code class="descname">execute_audit_log_delta_request</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.ServerService.execute_audit_log_delta_request" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ServerService.execute_message_log_delta_request">
-<code class="descname">execute_message_log_delta_request</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.ServerService.execute_message_log_delta_request" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ServerService.execute_transaction_log_delta_request">
-<code class="descname">execute_transaction_log_delta_request</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.ServerService.execute_transaction_log_delta_request" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ServerService.get_active_configuration">
-<code class="descname">get_active_configuration</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.ServerService.get_active_configuration" title="Permalink to this definition">¶</a></dt>
-<dd><p>Read effective(!) TM1 config settings as dictionary from TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">config as dictionary</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ServerService.get_admin_host">
-<code class="descname">get_admin_host</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.ServerService.get_admin_host" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ServerService.get_audit_log_entries">
-<code class="descname">get_audit_log_entries</code><span class="sig-paren">(</span><em>user: str = None</em>, <em>object_type: str = None</em>, <em>object_name: str = None</em>, <em>since: datetime.datetime = None</em>, <em>until: datetime.datetime = None</em>, <em>top: int = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.ServerService.get_audit_log_entries" title="Permalink to this definition">¶</a></dt>
-<dd><table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Parameters:
+## ServerService
+<em class="property">class `<code class="descclassname">TM1py.</code>__ServerService__(`rest: TM1py.Services.RestService.RestService`)
+**Service to query common information from the TM1 Server**
+## ServerService.activate_audit_log
+__activate_audit_log__()
+## ServerService.deactivate_audit_log
+__deactivate_audit_log__()
+## ServerService.execute_audit_log_delta_request
+__execute_audit_log_delta_request__(`**kwargs`) → Dict[KT, VT]
+## ServerService.execute_message_log_delta_request
+__execute_message_log_delta_request__(`**kwargs`) → Dict[KT, VT]
+## ServerService.execute_transaction_log_delta_request
+__execute_transaction_log_delta_request__(`**kwargs`) → Dict[KT, VT]
+## ServerService.get_active_configuration
+__get_active_configuration__(`**kwargs`) → Dict[KT, VT]
+**Read effective(!) TM1 config settings as dictionary from TM1 Server**
+## Returns:</th><td class="field-body">config as dictionary
+## ServerService.get_admin_host
+__get_admin_host__(`**kwargs`) → str
+## ServerService.get_audit_log_entries
+__get_audit_log_entries__(`user: str = None`, `object_type: str = None`, `object_name: str = None`, `since: datetime.datetime = None`, `until: datetime.datetime = None`, `top: int = None`, `**kwargs`) → Dict[KT, VT]
+<dd>## Parameters:
 |Parameter|Description|
 |---|---|
 |`user`|UserName|
@@ -5726,53 +3049,24 @@ Allows to execute HTTP Methods</p>
 |`since`|of type datetime. If it doesn’t have tz information, UTC is assumed.|
 |`until`|of type datetime. If it doesn’t have tz information, UTC is assumed.|
 |`top`|int|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ServerService.get_configuration">
-<code class="descname">get_configuration</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.ServerService.get_configuration" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ServerService.get_data_directory">
-<code class="descname">get_data_directory</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.ServerService.get_data_directory" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ServerService.get_last_process_message_from_messagelog">
-<code class="descname">get_last_process_message_from_messagelog</code><span class="sig-paren">(</span><em>process_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Optional[str]<a class="headerlink" href="#TM1py.ServerService.get_last_process_message_from_messagelog" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get the latest message log entry for a process</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ServerService.get_configuration
+__get_configuration__(`**kwargs`) → Dict[KT, VT]
+## ServerService.get_data_directory
+__get_data_directory__(`**kwargs`) → str
+## ServerService.get_last_process_message_from_messagelog
+__get_last_process_message_from_messagelog__(`process_name: str`, `**kwargs`) → Optional[str]
+**Get the latest message log entry for a process**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`process_name`|name of the process|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">String - the message, for instance: “Ausführung normal beendet, verstrichene Zeit 0.03  Sekunden”</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ServerService.get_message_log_entries">
-<code class="descname">get_message_log_entries</code><span class="sig-paren">(</span><em>reverse: bool = True</em>, <em>since: datetime.datetime = None</em>, <em>until: datetime.datetime = None</em>, <em>top: int = None</em>, <em>logger: str = None</em>, <em>level: str = None</em>, <em>msg_contains: collections.abc.Iterable = None</em>, <em>msg_contains_operator: str = 'and'</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.ServerService.get_message_log_entries" title="Permalink to this definition">¶</a></dt>
-<dd><table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Parameters:
+## Returns:</th><td class="field-body">String - the message, for instance: “Ausführung normal beendet, verstrichene Zeit 0.03  Sekunden”
+## ServerService.get_message_log_entries
+__get_message_log_entries__(`reverse: bool = True`, `since: datetime.datetime = None`, `until: datetime.datetime = None`, `top: int = None`, `logger: str = None`, `level: str = None`, `msg_contains: collections.abc.Iterable = None`, `msg_contains_operator: str = 'and'`, `**kwargs`) → Dict[KT, VT]
+<dd>## Parameters:
 |Parameter|Description|
 |---|---|
 |`reverse`|Boolean|
@@ -5784,66 +3078,24 @@ Allows to execute HTTP Methods</p>
 |`msg_contains`|iterable, find substring in log message; list of substrings will be queried as AND statement|
 |`msg_contains_operator`|‘and’ or ‘or’|
 |`kwargs`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">Dict of server log</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+Dict of server log
 
-<dl class="method">
-<dt id="TM1py.ServerService.get_product_version">
-<code class="descname">get_product_version</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.ServerService.get_product_version" title="Permalink to this definition">¶</a></dt>
-<dd><p>Ask TM1 Server for its version</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">String, the version</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ServerService.get_server_name">
-<code class="descname">get_server_name</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.ServerService.get_server_name" title="Permalink to this definition">¶</a></dt>
-<dd><p>Ask TM1 Server for its name</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">String, the server name</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ServerService.get_static_configuration">
-<code class="descname">get_static_configuration</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.ServerService.get_static_configuration" title="Permalink to this definition">¶</a></dt>
-<dd><p>Read TM1 config settings as dictionary from TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">config as dictionary</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ServerService.get_transaction_log_entries">
-<code class="descname">get_transaction_log_entries</code><span class="sig-paren">(</span><em>reverse: bool = True</em>, <em>user: str = None</em>, <em>cube: str = None</em>, <em>since: datetime.datetime = None</em>, <em>until: datetime.datetime = None</em>, <em>top: int = None</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.ServerService.get_transaction_log_entries" title="Permalink to this definition">¶</a></dt>
-<dd><table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Parameters:
+## ServerService.get_product_version
+__get_product_version__(`**kwargs`) → str
+**Ask TM1 Server for its version**
+## Returns:</th><td class="field-body">String, the version
+## ServerService.get_server_name
+__get_server_name__(`**kwargs`) → str
+**Ask TM1 Server for its name**
+## Returns:</th><td class="field-body">String, the server name
+## ServerService.get_static_configuration
+__get_static_configuration__(`**kwargs`) → Dict[KT, VT]
+**Read TM1 config settings as dictionary from TM1 Server**
+## Returns:</th><td class="field-body">config as dictionary
+## ServerService.get_transaction_log_entries
+__get_transaction_log_entries__(`reverse: bool = True`, `user: str = None`, `cube: str = None`, `since: datetime.datetime = None`, `until: datetime.datetime = None`, `top: int = None`, `**kwargs`) → Dict[KT, VT]
+<dd>## Parameters:
 |Parameter|Description|
 |---|---|
 |`reverse`|Boolean|
@@ -5852,129 +3104,60 @@ Allows to execute HTTP Methods</p>
 |`since`|of type datetime. If it doesn’t have tz information, UTC is assumed.|
 |`until`|of type datetime. If it doesn’t have tz information, UTC is assumed.|
 |`top`|int|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.ServerService.initialize_audit_log_delta_requests">
-<code class="descname">initialize_audit_log_delta_requests</code><span class="sig-paren">(</span><em>filter=None</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ServerService.initialize_audit_log_delta_requests" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ServerService.initialize_message_log_delta_requests">
-<code class="descname">initialize_message_log_delta_requests</code><span class="sig-paren">(</span><em>filter=None</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ServerService.initialize_message_log_delta_requests" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ServerService.initialize_transaction_log_delta_requests">
-<code class="descname">initialize_transaction_log_delta_requests</code><span class="sig-paren">(</span><em>filter=None</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ServerService.initialize_transaction_log_delta_requests" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ServerService.save_data">
-<code class="descname">save_data</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ServerService.save_data" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ServerService.start_performance_monitor">
-<code class="descname">start_performance_monitor</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ServerService.start_performance_monitor" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ServerService.stop_performance_monitor">
-<code class="descname">stop_performance_monitor</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ServerService.stop_performance_monitor" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ServerService.update_static_configuration">
-<code class="descname">update_static_configuration</code><span class="sig-paren">(</span><em>configuration: Dict[KT, VT]</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ServerService.update_static_configuration" title="Permalink to this definition">¶</a></dt>
-<dd><p>Update the .cfg file and triggers TM1 to re-read the file.</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ServerService.initialize_audit_log_delta_requests
+__initialize_audit_log_delta_requests__(`filter=None`, `**kwargs`)
+## ServerService.initialize_message_log_delta_requests
+__initialize_message_log_delta_requests__(`filter=None`, `**kwargs`)
+## ServerService.initialize_transaction_log_delta_requests
+__initialize_transaction_log_delta_requests__(`filter=None`, `**kwargs`)
+## ServerService.save_data
+__save_data__(`**kwargs`) → requests.models.Response
+## ServerService.start_performance_monitor
+__start_performance_monitor__()
+## ServerService.stop_performance_monitor
+__stop_performance_monitor__()
+## ServerService.update_static_configuration
+__update_static_configuration__(`configuration: Dict[KT, VT]`) → requests.models.Response
+**Update the .cfg file and triggers TM1 to re-read the file.**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`configuration`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">Response</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
+## Returns:</th><td class="field-body">Response
 <dl class="staticmethod">
-<dt id="TM1py.ServerService.utc_localize_time">
-<em class="property">static </em><code class="descname">utc_localize_time</code><span class="sig-paren">(</span><em>timestamp</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ServerService.utc_localize_time" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ServerService.write_to_message_log">
-<code class="descname">write_to_message_log</code><span class="sig-paren">(</span><em>level: str</em>, <em>message: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → None<a class="headerlink" href="#TM1py.ServerService.write_to_message_log" title="Permalink to this definition">¶</a></dt>
-<dd><table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Parameters:
+## ServerService.utc_localize_time
+<em class="property">static `__utc_localize_time__(`timestamp`)
+## ServerService.write_to_message_log
+__write_to_message_log__(`level: str`, `message: str`, `**kwargs`) → None
+<dd>## Parameters:
 |Parameter|Description|
 |---|---|
 |`level`|string, FATAL, ERROR, WARN, INFO, DEBUG|
 |`message`|string|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-</dd></dl>
 
-<dl class="class">
-<dt id="TM1py.SubsetService">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">SubsetService</code><span class="sig-paren">(</span><em>rest: TM1py.Services.RestService.RestService</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.SubsetService" title="Permalink to this definition">¶</a></dt>
-<dd><p>Service to handle Object Updates for TM1 Subsets (dynamic and static)</p>
-<dl class="method">
-<dt id="TM1py.SubsetService.create">
-<code class="descname">create</code><span class="sig-paren">(</span><em>subset: TM1py.Objects.Subset.Subset</em>, <em>private: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SubsetService.create" title="Permalink to this definition">¶</a></dt>
-<dd><p>create subset on the TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## SubsetService
+<em class="property">class `<code class="descclassname">TM1py.</code>__SubsetService__(`rest: TM1py.Services.RestService.RestService`)
+**Service to handle Object Updates for TM1 Subsets (dynamic and static)**
+## SubsetService.create
+__create__(`subset: TM1py.Objects.Subset.Subset`, `private: bool = False`, `**kwargs`) → requests.models.Response
+**create subset on the TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`subset`|TM1py.Subset, the subset that shall be created|
 |`private`|boolean|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">string: the response</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+string: the response
 
-<dl class="method">
-<dt id="TM1py.SubsetService.delete">
-<code class="descname">delete</code><span class="sig-paren">(</span><em>subset_name: str</em>, <em>dimension_name: str</em>, <em>hierarchy_name: str = None</em>, <em>private: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SubsetService.delete" title="Permalink to this definition">¶</a></dt>
-<dd><p>Delete an existing subset on the TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## SubsetService.delete
+__delete__(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = None`, `private: bool = False`, `**kwargs`) → requests.models.Response
+**Delete an existing subset on the TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -5982,29 +3165,14 @@ Allows to execute HTTP Methods</p>
 |`dimension_name`|String, name of the dimension|
 |`hierarchy_name`|String, name of the hierarchy|
 |`private`|Boolean|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.SubsetService.delete_elements_from_static_subset">
-<code class="descname">delete_elements_from_static_subset</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>subset_name: str</em>, <em>private: bool</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SubsetService.delete_elements_from_static_subset" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
 
-<dl class="method">
-<dt id="TM1py.SubsetService.exists">
-<code class="descname">exists</code><span class="sig-paren">(</span><em>subset_name: str</em>, <em>dimension_name: str</em>, <em>hierarchy_name: str = None</em>, <em>private: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.SubsetService.exists" title="Permalink to this definition">¶</a></dt>
-<dd><p>checks if private or public subset exists</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## SubsetService.delete_elements_from_static_subset
+__delete_elements_from_static_subset__(`dimension_name: str`, `hierarchy_name: str`, `subset_name: str`, `private: bool`, `**kwargs`) → requests.models.Response
+## SubsetService.exists
+__exists__(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = None`, `private: bool = False`, `**kwargs`) → bool
+**checks if private or public subset exists**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -6012,24 +3180,12 @@ Allows to execute HTTP Methods</p>
 |`dimension_name`||
 |`hierarchy_name`||
 |`private`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">boolean</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+boolean
 
-<dl class="method">
-<dt id="TM1py.SubsetService.get">
-<code class="descname">get</code><span class="sig-paren">(</span><em>subset_name: str</em>, <em>dimension_name: str</em>, <em>hierarchy_name: str = None</em>, <em>private: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Objects.Subset.Subset<a class="headerlink" href="#TM1py.SubsetService.get" title="Permalink to this definition">¶</a></dt>
-<dd><p>get a subset from the TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## SubsetService.get
+__get__(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = None`, `private: bool = False`, `**kwargs`) → TM1py.Objects.Subset.Subset
+**get a subset from the TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -6037,48 +3193,24 @@ Allows to execute HTTP Methods</p>
 |`dimension_name`|string, name of the dimension|
 |`hierarchy_name`|string, name of the hierarchy|
 |`private`|Boolean|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">instance of TM1py.Subset</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+instance of TM1py.Subset
 
-<dl class="method">
-<dt id="TM1py.SubsetService.get_all_names">
-<code class="descname">get_all_names</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str = None</em>, <em>private: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → List[str]<a class="headerlink" href="#TM1py.SubsetService.get_all_names" title="Permalink to this definition">¶</a></dt>
-<dd><p>get names of all private or public subsets in a hierarchy</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## SubsetService.get_all_names
+__get_all_names__(`dimension_name: str`, `hierarchy_name: str = None`, `private: bool = False`, `**kwargs`) → List[str]
+**get names of all private or public subsets in a hierarchy**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`hierarchy_name`||
 |`private`|Boolean|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">List of Strings</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+List of Strings
 
-<dl class="method">
-<dt id="TM1py.SubsetService.get_element_names">
-<code class="descname">get_element_names</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>hierarchy_name: str</em>, <em>subset_name: str</em>, <em>private: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.SubsetService.get_element_names" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get elements from existing (dynamic or static) subset</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## SubsetService.get_element_names
+__get_element_names__(`dimension_name: str`, `hierarchy_name: str`, `subset_name: str`, `private: bool = False`, `**kwargs`)
+**Get elements from existing (dynamic or static) subset**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -6087,278 +3219,144 @@ Allows to execute HTTP Methods</p>
 |`subset_name`||
 |`private`||
 |`kwargs`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.SubsetService.make_static">
-<code class="descname">make_static</code><span class="sig-paren">(</span><em>subset_name: str</em>, <em>dimension_name: str</em>, <em>hierarchy_name: str = None</em>, <em>private: bool = False</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SubsetService.make_static" title="Permalink to this definition">¶</a></dt>
+
+## SubsetService.make_static
+__make_static__(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = None`, `private: bool = False`) → requests.models.Response
 <dd><p>convert a dynamic subset into static subset on the TM1 Server
 :param subset_name: String, name of the subset
 :param dimension_name: String, name of the dimension
 :param hierarchy_name: String, name of the hierarchy
 :param private: Boolean
 :return: response</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.SubsetService.update">
-<code class="descname">update</code><span class="sig-paren">(</span><em>subset: TM1py.Objects.Subset.Subset</em>, <em>private: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SubsetService.update" title="Permalink to this definition">¶</a></dt>
-<dd><p>update a subset on the TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## SubsetService.update
+__update__(`subset: TM1py.Objects.Subset.Subset`, `private: bool = False`, `**kwargs`) → requests.models.Response
+**update a subset on the TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`subset`|instance of TM1py.Subset.|
 |`private`|Boolean|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">response</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+response
 
-<dl class="method">
-<dt id="TM1py.SubsetService.update_or_create">
-<code class="descname">update_or_create</code><span class="sig-paren">(</span><em>subset: TM1py.Objects.Subset.Subset</em>, <em>private: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.SubsetService.update_or_create" title="Permalink to this definition">¶</a></dt>
-<dd><p>update if exists else create</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## SubsetService.update_or_create
+__update_or_create__(`subset: TM1py.Objects.Subset.Subset`, `private: bool = False`, `**kwargs`) → requests.models.Response
+**update if exists else create**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`subset`||
 |`private`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-</dd></dl>
 
-<dl class="class">
-<dt id="TM1py.TM1Service">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">TM1Service</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.TM1Service" title="Permalink to this definition">¶</a></dt>
-<dd><p>All features of TM1py are exposed through this service</p>
+
+## TM1Service
+<em class="property">class `<code class="descclassname">TM1py.</code>__TM1Service__(`**kwargs`)
+**All features of TM1py are exposed through this service**
 <p>Can be saved and restored from File, to avoid multiple authentication with TM1.</p>
 <dl class="attribute">
-<dt id="TM1py.TM1Service.connection">
-<code class="descname">connection</code><a class="headerlink" href="#TM1py.TM1Service.connection" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.TM1Service.logout">
-<code class="descname">logout</code><span class="sig-paren">(</span><em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.TM1Service.logout" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.TM1Service.re_authenticate">
-<code class="descname">re_authenticate</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.TM1Service.re_authenticate" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## TM1Service.connection
+__connection__
+## TM1Service.logout
+__logout__(`**kwargs`)
+## TM1Service.re_authenticate
+__re_authenticate__()
 <dl class="classmethod">
-<dt id="TM1py.TM1Service.restore_from_file">
-<em class="property">classmethod </em><code class="descname">restore_from_file</code><span class="sig-paren">(</span><em>file_name</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.TM1Service.restore_from_file" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.TM1Service.save_to_file">
-<code class="descname">save_to_file</code><span class="sig-paren">(</span><em>file_name</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.TM1Service.save_to_file" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## TM1Service.restore_from_file
+<em class="property">classmethod `__restore_from_file__(`file_name`)
+## TM1Service.save_to_file
+__save_to_file__(`file_name`)
 <dl class="attribute">
-<dt id="TM1py.TM1Service.version">
-<code class="descname">version</code><a class="headerlink" href="#TM1py.TM1Service.version" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## TM1Service.version
+__version__
 <dl class="attribute">
-<dt id="TM1py.TM1Service.whoami">
-<code class="descname">whoami</code><a class="headerlink" href="#TM1py.TM1Service.whoami" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## TM1Service.whoami
+__whoami__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.ViewService">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">ViewService</code><span class="sig-paren">(</span><em>rest: TM1py.Services.RestService.RestService</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ViewService" title="Permalink to this definition">¶</a></dt>
-<dd><p>Service to handle Object Updates for cube views (NativeViews and MDXViews)</p>
-<dl class="method">
-<dt id="TM1py.ViewService.create">
-<code class="descname">create</code><span class="sig-paren">(</span><em>view: Union[TM1py.Objects.MDXView.MDXView, TM1py.Objects.NativeView.NativeView], private: bool = False, **kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ViewService.create" title="Permalink to this definition">¶</a></dt>
-<dd><p>create a new view on TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ViewService
+<em class="property">class `<code class="descclassname">TM1py.</code>__ViewService__(`rest: TM1py.Services.RestService.RestService`)
+**Service to handle Object Updates for cube views (NativeViews and MDXViews)**
+## ViewService.create
+__create__(`view: Union[TM1py.Objects.MDXView.MDXView, TM1py.Objects.NativeView.NativeView], private: bool = False, **kwargs`) → requests.models.Response
+**create a new view on TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`view`|instance of subclass of TM1py.View (TM1py.NativeView or TM1py.MDXView)|
 |`private`|boolean|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">Response</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+Response
 
-<dl class="method">
-<dt id="TM1py.ViewService.delete">
-<code class="descname">delete</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ViewService.delete" title="Permalink to this definition">¶</a></dt>
-<dd><p>Delete an existing view (MDXView or NativeView) on the TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ViewService.delete
+__delete__(`cube_name: str`, `view_name: str`, `private: bool = False`, `**kwargs`) → requests.models.Response
+**Delete an existing view (MDXView or NativeView) on the TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`|String, name of the cube|
 |`view_name`|String, name of the view|
 |`private`|Boolean|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">String, the response</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+String, the response
 
-<dl class="method">
-<dt id="TM1py.ViewService.exists">
-<code class="descname">exists</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private: bool = None</em>, <em>**kwargs</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ViewService.exists" title="Permalink to this definition">¶</a></dt>
-<dd><p>Checks if view exists as private, public or both</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ViewService.exists
+__exists__(`cube_name: str`, `view_name: str`, `private: bool = None`, `**kwargs`)
+**Checks if view exists as private, public or both**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`|string, name of the cube|
 |`view_name`|string, name of the view|
 |`private`|boolean, if None: check for private and public|
-</ul>
-</td>
-</tr>
-</tbody>
-</table>
 <p>:return boolean tuple</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ViewService.get">
-<code class="descname">get</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Objects.View.View<a class="headerlink" href="#TM1py.ViewService.get" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ViewService.get_all">
-<code class="descname">get_all</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>include_elements: bool = True</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Tuple[List[TM1py.Objects.View.View], List[TM1py.Objects.View.View]]<a class="headerlink" href="#TM1py.ViewService.get_all" title="Permalink to this definition">¶</a></dt>
+## ViewService.get
+__get__(`cube_name: str`, `view_name: str`, `private: bool = False`, `**kwargs`) → TM1py.Objects.View.View
+## ViewService.get_all
+__get_all__(`cube_name: str`, `include_elements: bool = True`, `**kwargs`) → Tuple[List[TM1py.Objects.View.View], List[TM1py.Objects.View.View]]
 <dd><p>Get all public and private views from cube.
 :param cube_name: String, name of the cube.
 :param include_elements: false to return view details without elements, faster
 :return: 2 Lists of TM1py.View instances: private views, public views</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.ViewService.get_all_names">
-<code class="descname">get_all_names</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Tuple[List[str], List[str]]<a class="headerlink" href="#TM1py.ViewService.get_all_names" title="Permalink to this definition">¶</a></dt>
-<dd><table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Parameters:
+## ViewService.get_all_names
+__get_all_names__(`cube_name: str`, `**kwargs`) → Tuple[List[str], List[str]]
+<dd>## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ViewService.get_mdx_view">
-<code class="descname">get_mdx_view</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Objects.MDXView.MDXView<a class="headerlink" href="#TM1py.ViewService.get_mdx_view" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get an MDXView from TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## ViewService.get_mdx_view
+__get_mdx_view__(`cube_name: str`, `view_name: str`, `private: bool = False`, `**kwargs`) → TM1py.Objects.MDXView.MDXView
+**Get an MDXView from TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`|String, name of the cube|
 |`view_name`|String, name of the MDX view|
 |`private`|boolean|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">instance of TM1py.MDXView</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+instance of TM1py.MDXView
 
-<dl class="method">
-<dt id="TM1py.ViewService.get_native_view">
-<code class="descname">get_native_view</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>private=False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → TM1py.Objects.NativeView.NativeView<a class="headerlink" href="#TM1py.ViewService.get_native_view" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get a NativeView from TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ViewService.get_native_view
+__get_native_view__(`cube_name: str`, `view_name: str`, `private=False`, `**kwargs`) → TM1py.Objects.NativeView.NativeView
+**Get a NativeView from TM1 Server**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_name`|string, name of the cube|
 |`view_name`|string, name of the native view|
 |`private`|boolean|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">instance of TM1py.NativeView</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+instance of TM1py.NativeView
 
-<dl class="method">
-<dt id="TM1py.ViewService.search_subset_in_native_views">
-<code class="descname">search_subset_in_native_views</code><span class="sig-paren">(</span><em>dimension_name: str = None</em>, <em>subset_name: str = None</em>, <em>cube_name: str = None</em>, <em>include_elements: bool = False</em>, <em>**kwargs</em><span class="sig-paren">)</span> → Tuple[List[TM1py.Objects.View.View], List[TM1py.Objects.View.View]]<a class="headerlink" href="#TM1py.ViewService.search_subset_in_native_views" title="Permalink to this definition">¶</a></dt>
-<dd><p>Get all public and private native views that utilize specified dimension subset</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ViewService.search_subset_in_native_views
+__search_subset_in_native_views__(`dimension_name: str = None`, `subset_name: str = None`, `cube_name: str = None`, `include_elements: bool = False`, `**kwargs`) → Tuple[List[TM1py.Objects.View.View], List[TM1py.Objects.View.View]]
+**Get all public and private native views that utilize specified dimension subset**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -6366,156 +3364,80 @@ Allows to execute HTTP Methods</p>
 |`subset_name`|string, valid subset name to search for in views|
 |`cube_name`|str, optionally specify cube to search, otherwise will search all cubes|
 |`include_elements`|false to return view details without elements, faster|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">2 Lists of TM1py.View instances: private views, public views</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+2 Lists of TM1py.View instances: private views, public views
 
-<dl class="method">
-<dt id="TM1py.ViewService.update">
-<code class="descname">update</code><span class="sig-paren">(</span><em>view: Union[TM1py.Objects.MDXView.MDXView, TM1py.Objects.NativeView.NativeView], private: bool = False, **kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ViewService.update" title="Permalink to this definition">¶</a></dt>
-<dd><p>Update an existing view</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ViewService.update
+__update__(`view: Union[TM1py.Objects.MDXView.MDXView, TM1py.Objects.NativeView.NativeView], private: bool = False, **kwargs`) → requests.models.Response
+**Update an existing view**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`view`|instance of TM1py.NativeView or TM1py.MDXView|
 |`private`|boolean|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last">response</p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+response
 
-<dl class="method">
-<dt id="TM1py.ViewService.update_or_create">
-<code class="descname">update_or_create</code><span class="sig-paren">(</span><em>view: Union[TM1py.Objects.MDXView.MDXView, TM1py.Objects.NativeView.NativeView], private: bool = False, **kwargs</em><span class="sig-paren">)</span> → requests.models.Response<a class="headerlink" href="#TM1py.ViewService.update_or_create" title="Permalink to this definition">¶</a></dt>
-<dd><p>update if exists, else create</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## ViewService.update_or_create
+__update_or_create__(`view: Union[TM1py.Objects.MDXView.MDXView, TM1py.Objects.NativeView.NativeView], private: bool = False, **kwargs`) → requests.models.Response
+**update if exists, else create**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`view`||
 |`private`||
 |`kwargs`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-</dd></dl>
 
-</div>
+
+
 <div class="section" id="tm1-objects">
-<h2>TM1 Objects<a class="headerlink" href="#tm1-objects" title="Permalink to this headline">¶</a></h2>
-<dl class="class">
-<dt id="TM1py.Annotation">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">Annotation</code><span class="sig-paren">(</span><em>comment_value: str, object_name: str, dimensional_context: Iterable[str], comment_type: str = 'ANNOTATION', annotation_id: str = None, text: str = '', creator: str = None, created: str = None, last_updated_by: str = None, last_updated: str = None</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Annotation" title="Permalink to this definition">¶</a></dt>
-<dd><p>Abtraction of TM1 Annotation</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## TM1 Objects
+## Annotation
+<em class="property">class `<code class="descclassname">TM1py.</code>__Annotation__(`comment_value: str, object_name: str, dimensional_context: Iterable[str], comment_type: str = 'ANNOTATION', annotation_id: str = None, text: str = '', creator: str = None, created: str = None, last_updated_by: str = None, last_updated: str = None`)
+**Abtraction of TM1 Annotation**
 ## Notes:
 <li>Class complete, functional and tested.|
 <li>doesn’t cover Attachments though|
-</ul>
-</td>
-</tr>
-</tbody>
-</table>
 <dl class="attribute">
-<dt id="TM1py.Annotation.body">
-<code class="descname">body</code><a class="headerlink" href="#TM1py.Annotation.body" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Annotation.body
+__body__
 <dl class="attribute">
-<dt id="TM1py.Annotation.body_as_dict">
-<code class="descname">body_as_dict</code><a class="headerlink" href="#TM1py.Annotation.body_as_dict" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Annotation.body_as_dict
+__body_as_dict__
 <dl class="attribute">
-<dt id="TM1py.Annotation.comment_value">
-<code class="descname">comment_value</code><a class="headerlink" href="#TM1py.Annotation.comment_value" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Annotation.construct_body_for_post">
-<code class="descname">construct_body_for_post</code><span class="sig-paren">(</span><em>cube_dimensions</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.Annotation.construct_body_for_post" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Annotation.comment_value
+__comment_value__
+## Annotation.construct_body_for_post
+__construct_body_for_post__(`cube_dimensions`) → Dict[KT, VT]
 <dl class="attribute">
-<dt id="TM1py.Annotation.created">
-<code class="descname">created</code><a class="headerlink" href="#TM1py.Annotation.created" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Annotation.created
+__created__
 <dl class="attribute">
-<dt id="TM1py.Annotation.dimensional_context">
-<code class="descname">dimensional_context</code><a class="headerlink" href="#TM1py.Annotation.dimensional_context" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Annotation.dimensional_context
+__dimensional_context__
 <dl class="classmethod">
-<dt id="TM1py.Annotation.from_json">
-<em class="property">classmethod </em><code class="descname">from_json</code><span class="sig-paren">(</span><em>annotation_as_json: str</em><span class="sig-paren">)</span> → TM1py.Objects.Annotation.Annotation<a class="headerlink" href="#TM1py.Annotation.from_json" title="Permalink to this definition">¶</a></dt>
-<dd><p>Alternative constructor</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Annotation.from_json
+<em class="property">classmethod `__from_json__(`annotation_as_json: str`) → TM1py.Objects.Annotation.Annotation
+**Alternative constructor**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`annotation_as_json`|String, JSON|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">instance of TM1py.Process</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
+## Returns:</th><td class="field-body">instance of TM1py.Process
 <dl class="attribute">
-<dt id="TM1py.Annotation.id">
-<code class="descname">id</code><a class="headerlink" href="#TM1py.Annotation.id" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Annotation.id
+__id__
 <dl class="attribute">
-<dt id="TM1py.Annotation.last_updated">
-<code class="descname">last_updated</code><a class="headerlink" href="#TM1py.Annotation.last_updated" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Annotation.last_updated
+__last_updated__
 <dl class="attribute">
-<dt id="TM1py.Annotation.last_updated_by">
-<code class="descname">last_updated_by</code><a class="headerlink" href="#TM1py.Annotation.last_updated_by" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Annotation.move">
-<code class="descname">move</code><span class="sig-paren">(</span><em>dimension_order: Iterable[str], dimension: str, target_element: str, source_element: str = None</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Annotation.move" title="Permalink to this definition">¶</a></dt>
-<dd><p>Move annotation on given dimension from source_element to target_element</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Annotation.last_updated_by
+__last_updated_by__
+## Annotation.move
+__move__(`dimension_order: Iterable[str], dimension: str, target_element: str, source_element: str = None`)
+**Move annotation on given dimension from source_element to target_element**
 ## Parameters:
 |Parameter|Description|
 |---|---|
@@ -6523,682 +3445,397 @@ Allows to execute HTTP Methods</p>
 |`dimension`|dimension name|
 |`target_element`|target element name|
 |`source_element`|source element name|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+
 
 <dl class="attribute">
-<dt id="TM1py.Annotation.object_name">
-<code class="descname">object_name</code><a class="headerlink" href="#TM1py.Annotation.object_name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Annotation.object_name
+__object_name__
 <dl class="attribute">
-<dt id="TM1py.Annotation.text">
-<code class="descname">text</code><a class="headerlink" href="#TM1py.Annotation.text" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## Annotation.text
+__text__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.Application">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">Application</code><span class="sig-paren">(</span><em>path: str, name: str, application_type: Union[TM1py.Objects.Application.ApplicationTypes, str]</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Application" title="Permalink to this definition">¶</a></dt>
+## Application
+<em class="property">class `<code class="descclassname">TM1py.</code>__Application__(`path: str, name: str, application_type: Union[TM1py.Objects.Application.ApplicationTypes, str]`)
 <dd><dl class="attribute">
-<dt id="TM1py.Application.application_id">
-<code class="descname">application_id</code><a class="headerlink" href="#TM1py.Application.application_id" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Application.application_id
+__application_id__
 <dl class="attribute">
-<dt id="TM1py.Application.body">
-<code class="descname">body</code><a class="headerlink" href="#TM1py.Application.body" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Application.body
+__body__
 <dl class="attribute">
-<dt id="TM1py.Application.body_as_dict">
-<code class="descname">body_as_dict</code><a class="headerlink" href="#TM1py.Application.body_as_dict" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## Application.body_as_dict
+__body_as_dict__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.Chore">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">Chore</code><span class="sig-paren">(</span><em>name: str, start_time: TM1py.Objects.ChoreStartTime.ChoreStartTime, dst_sensitivity: bool, active: bool, execution_mode: str, frequency: TM1py.Objects.ChoreFrequency.ChoreFrequency, tasks: Iterable[TM1py.Objects.ChoreTask.ChoreTask]</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Chore" title="Permalink to this definition">¶</a></dt>
-<dd><p>Abstraction of TM1 Chore</p>
+## Chore
+<em class="property">class `<code class="descclassname">TM1py.</code>__Chore__(`name: str, start_time: TM1py.Objects.ChoreStartTime.ChoreStartTime, dst_sensitivity: bool, active: bool, execution_mode: str, frequency: TM1py.Objects.ChoreFrequency.ChoreFrequency, tasks: Iterable[TM1py.Objects.ChoreTask.ChoreTask]`)
+**Abstraction of TM1 Chore**
 <dl class="attribute">
-<dt id="TM1py.Chore.MULTIPLE_COMMIT">
-<code class="descname">MULTIPLE_COMMIT</code><em class="property"> = 'MultipleCommit'</em><a class="headerlink" href="#TM1py.Chore.MULTIPLE_COMMIT" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Chore.MULTIPLE_COMMIT
+__MULTIPLE_COMMIT__<em class="property"> = 'MultipleCommit'`
 <dl class="attribute">
-<dt id="TM1py.Chore.SINGLE_COMMIT">
-<code class="descname">SINGLE_COMMIT</code><em class="property"> = 'SingleCommit'</em><a class="headerlink" href="#TM1py.Chore.SINGLE_COMMIT" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Chore.activate">
-<code class="descname">activate</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Chore.activate" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Chore.SINGLE_COMMIT
+__SINGLE_COMMIT__<em class="property"> = 'SingleCommit'`
+## Chore.activate
+__activate__()
 <dl class="attribute">
-<dt id="TM1py.Chore.active">
-<code class="descname">active</code><a class="headerlink" href="#TM1py.Chore.active" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Chore.add_task">
-<code class="descname">add_task</code><span class="sig-paren">(</span><em>task: TM1py.Objects.ChoreTask.ChoreTask</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Chore.add_task" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Chore.active
+__active__
+## Chore.add_task
+__add_task__(`task: TM1py.Objects.ChoreTask.ChoreTask`)
 <dl class="attribute">
-<dt id="TM1py.Chore.body">
-<code class="descname">body</code><a class="headerlink" href="#TM1py.Chore.body" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Chore.body
+__body__
 <dl class="attribute">
-<dt id="TM1py.Chore.body_as_dict">
-<code class="descname">body_as_dict</code><a class="headerlink" href="#TM1py.Chore.body_as_dict" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Chore.construct_body">
-<code class="descname">construct_body</code><span class="sig-paren">(</span><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.Chore.construct_body" title="Permalink to this definition">¶</a></dt>
+## Chore.body_as_dict
+__body_as_dict__
+## Chore.construct_body
+__construct_body__() → str
 <dd><p>construct self.body (json) from the class attributes
 :return: String, TM1 JSON representation of a chore</p>
-</dd></dl>
 
-<dl class="method">
-<dt id="TM1py.Chore.deactivate">
-<code class="descname">deactivate</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Chore.deactivate" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Chore.deactivate
+__deactivate__()
 <dl class="attribute">
-<dt id="TM1py.Chore.dst_sensitivity">
-<code class="descname">dst_sensitivity</code><a class="headerlink" href="#TM1py.Chore.dst_sensitivity" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Chore.dst_sensitivity
+__dst_sensitivity__
 <dl class="attribute">
-<dt id="TM1py.Chore.execution_mode">
-<code class="descname">execution_mode</code><a class="headerlink" href="#TM1py.Chore.execution_mode" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Chore.execution_mode
+__execution_mode__
 <dl class="attribute">
-<dt id="TM1py.Chore.frequency">
-<code class="descname">frequency</code><a class="headerlink" href="#TM1py.Chore.frequency" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Chore.frequency
+__frequency__
 <dl class="classmethod">
-<dt id="TM1py.Chore.from_dict">
-<em class="property">classmethod </em><code class="descname">from_dict</code><span class="sig-paren">(</span><em>chore_as_dict: Dict[KT, VT]</em><span class="sig-paren">)</span> → TM1py.Objects.Chore.Chore<a class="headerlink" href="#TM1py.Chore.from_dict" title="Permalink to this definition">¶</a></dt>
-<dd><p>Alternative constructor</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Chore.from_dict
+<em class="property">classmethod `__from_dict__(`chore_as_dict: Dict[KT, VT]`) → TM1py.Objects.Chore.Chore
+**Alternative constructor**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`chore_as_dict`|Chore as dict|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">Chore, an instance of this class</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
+## Returns:</th><td class="field-body">Chore, an instance of this class
 <dl class="classmethod">
-<dt id="TM1py.Chore.from_json">
-<em class="property">classmethod </em><code class="descname">from_json</code><span class="sig-paren">(</span><em>chore_as_json: str</em><span class="sig-paren">)</span> → TM1py.Objects.Chore.Chore<a class="headerlink" href="#TM1py.Chore.from_json" title="Permalink to this definition">¶</a></dt>
-<dd><p>Alternative constructor</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Chore.from_json
+<em class="property">classmethod `__from_json__(`chore_as_json: str`) → TM1py.Objects.Chore.Chore
+**Alternative constructor**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`chore_as_json`|string, JSON. Response of /api/v1/Chores(‘x’)/Tasks?$expand=*|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">Chore, an instance of this class</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
+## Returns:</th><td class="field-body">Chore, an instance of this class
 <dl class="attribute">
-<dt id="TM1py.Chore.name">
-<code class="descname">name</code><a class="headerlink" href="#TM1py.Chore.name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Chore.reschedule">
-<code class="descname">reschedule</code><span class="sig-paren">(</span><em>days: int = 0</em>, <em>hours: int = 0</em>, <em>minutes: int = 0</em>, <em>seconds: int = 0</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Chore.reschedule" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Chore.name
+__name__
+## Chore.reschedule
+__reschedule__(`days: int = 0`, `hours: int = 0`, `minutes: int = 0`, `seconds: int = 0`)
 <dl class="attribute">
-<dt id="TM1py.Chore.start_time">
-<code class="descname">start_time</code><a class="headerlink" href="#TM1py.Chore.start_time" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Chore.start_time
+__start_time__
 <dl class="attribute">
-<dt id="TM1py.Chore.tasks">
-<code class="descname">tasks</code><a class="headerlink" href="#TM1py.Chore.tasks" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## Chore.tasks
+__tasks__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.ChoreFrequency">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">ChoreFrequency</code><span class="sig-paren">(</span><em>days: Union[str, int], hours: Union[str, int], minutes: Union[str, int], seconds: Union[str, int]</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ChoreFrequency" title="Permalink to this definition">¶</a></dt>
-<dd><p>Utility class to handle time representation fore Chore Frequency</p>
+## ChoreFrequency
+<em class="property">class `<code class="descclassname">TM1py.</code>__ChoreFrequency__(`days: Union[str, int], hours: Union[str, int], minutes: Union[str, int], seconds: Union[str, int]`)
+**Utility class to handle time representation fore Chore Frequency**
 <dl class="attribute">
-<dt id="TM1py.ChoreFrequency.days">
-<code class="descname">days</code><a class="headerlink" href="#TM1py.ChoreFrequency.days" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ChoreFrequency.days
+__days__
 <dl class="attribute">
-<dt id="TM1py.ChoreFrequency.frequency_string">
-<code class="descname">frequency_string</code><a class="headerlink" href="#TM1py.ChoreFrequency.frequency_string" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ChoreFrequency.frequency_string
+__frequency_string__
 <dl class="classmethod">
-<dt id="TM1py.ChoreFrequency.from_string">
-<em class="property">classmethod </em><code class="descname">from_string</code><span class="sig-paren">(</span><em>frequency_string: str</em><span class="sig-paren">)</span> → TM1py.Objects.ChoreFrequency.ChoreFrequency<a class="headerlink" href="#TM1py.ChoreFrequency.from_string" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ChoreFrequency.from_string
+<em class="property">classmethod `__from_string__(`frequency_string: str`) → TM1py.Objects.ChoreFrequency.ChoreFrequency
 <dl class="attribute">
-<dt id="TM1py.ChoreFrequency.hours">
-<code class="descname">hours</code><a class="headerlink" href="#TM1py.ChoreFrequency.hours" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ChoreFrequency.hours
+__hours__
 <dl class="attribute">
-<dt id="TM1py.ChoreFrequency.minutes">
-<code class="descname">minutes</code><a class="headerlink" href="#TM1py.ChoreFrequency.minutes" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ChoreFrequency.minutes
+__minutes__
 <dl class="attribute">
-<dt id="TM1py.ChoreFrequency.seconds">
-<code class="descname">seconds</code><a class="headerlink" href="#TM1py.ChoreFrequency.seconds" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## ChoreFrequency.seconds
+__seconds__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.ChoreStartTime">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">ChoreStartTime</code><span class="sig-paren">(</span><em>year: int</em>, <em>month: int</em>, <em>day: int</em>, <em>hour: int</em>, <em>minute: int</em>, <em>second: int</em>, <em>tz: str = None</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ChoreStartTime" title="Permalink to this definition">¶</a></dt>
-<dd><p>Utility class to handle time representation for Chore Start Time</p>
-<dl class="method">
-<dt id="TM1py.ChoreStartTime.add">
-<code class="descname">add</code><span class="sig-paren">(</span><em>days: int = 0</em>, <em>hours: int = 0</em>, <em>minutes: int = 0</em>, <em>seconds: int = 0</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ChoreStartTime.add" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ChoreStartTime
+<em class="property">class `<code class="descclassname">TM1py.</code>__ChoreStartTime__(`year: int`, `month: int`, `day: int`, `hour: int`, `minute: int`, `second: int`, `tz: str = None`)
+**Utility class to handle time representation for Chore Start Time**
+## ChoreStartTime.add
+__add__(`days: int = 0`, `hours: int = 0`, `minutes: int = 0`, `seconds: int = 0`)
 <dl class="attribute">
-<dt id="TM1py.ChoreStartTime.datetime">
-<code class="descname">datetime</code><a class="headerlink" href="#TM1py.ChoreStartTime.datetime" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ChoreStartTime.datetime
+__datetime__
 <dl class="classmethod">
-<dt id="TM1py.ChoreStartTime.from_string">
-<em class="property">classmethod </em><code class="descname">from_string</code><span class="sig-paren">(</span><em>start_time_string: str</em><span class="sig-paren">)</span> → TM1py.Objects.ChoreStartTime.ChoreStartTime<a class="headerlink" href="#TM1py.ChoreStartTime.from_string" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.ChoreStartTime.set_time">
-<code class="descname">set_time</code><span class="sig-paren">(</span><em>year: int = None</em>, <em>month: int = None</em>, <em>day: int = None</em>, <em>hour: int = None</em>, <em>minute: int = None</em>, <em>second: int = None</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ChoreStartTime.set_time" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ChoreStartTime.from_string
+<em class="property">classmethod `__from_string__(`start_time_string: str`) → TM1py.Objects.ChoreStartTime.ChoreStartTime
+## ChoreStartTime.set_time
+__set_time__(`year: int = None`, `month: int = None`, `day: int = None`, `hour: int = None`, `minute: int = None`, `second: int = None`)
 <dl class="attribute">
-<dt id="TM1py.ChoreStartTime.start_time_string">
-<code class="descname">start_time_string</code><a class="headerlink" href="#TM1py.ChoreStartTime.start_time_string" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## ChoreStartTime.start_time_string
+__start_time_string__
+## ChoreStartTime.subtract
+__subtract__(`days: int = 0`, `hours: int = 0`, `minutes: int = 0`, `seconds: int = 0`)
 
-<dl class="method">
-<dt id="TM1py.ChoreStartTime.subtract">
-<code class="descname">subtract</code><span class="sig-paren">(</span><em>days: int = 0</em>, <em>hours: int = 0</em>, <em>minutes: int = 0</em>, <em>seconds: int = 0</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ChoreStartTime.subtract" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.ChoreTask">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">ChoreTask</code><span class="sig-paren">(</span><em>step: int, process_name: str, parameters: List[Dict[str, str]]</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ChoreTask" title="Permalink to this definition">¶</a></dt>
-<dd><p>Abstraction of a Chore Task</p>
+## ChoreTask
+<em class="property">class `<code class="descclassname">TM1py.</code>__ChoreTask__(`step: int, process_name: str, parameters: List[Dict[str, str]]`)
+**Abstraction of a Chore Task**
 <p>A Chore task always conistst of
 - The step integer ID: it’s order in the execution plan.</p>
 <blockquote>
-<div>1 to n, where n is the last Process in the Chore</div></blockquote>
+<div>1 to n, where n is the last Process in the Chore</blockquote>
 <ul class="simple">
 <li>The name of the process to execute|
 <li>The parameters for the process|
-</ul>
 <dl class="attribute">
-<dt id="TM1py.ChoreTask.body">
-<code class="descname">body</code><a class="headerlink" href="#TM1py.ChoreTask.body" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ChoreTask.body
+__body__
 <dl class="attribute">
-<dt id="TM1py.ChoreTask.body_as_dict">
-<code class="descname">body_as_dict</code><a class="headerlink" href="#TM1py.ChoreTask.body_as_dict" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ChoreTask.body_as_dict
+__body_as_dict__
 <dl class="classmethod">
-<dt id="TM1py.ChoreTask.from_dict">
-<em class="property">classmethod </em><code class="descname">from_dict</code><span class="sig-paren">(</span><em>chore_task_as_dict: Dict[KT, VT]</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ChoreTask.from_dict" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ChoreTask.from_dict
+<em class="property">classmethod `__from_dict__(`chore_task_as_dict: Dict[KT, VT]`)
 <dl class="attribute">
-<dt id="TM1py.ChoreTask.parameters">
-<code class="descname">parameters</code><a class="headerlink" href="#TM1py.ChoreTask.parameters" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ChoreTask.parameters
+__parameters__
 <dl class="attribute">
-<dt id="TM1py.ChoreTask.process_name">
-<code class="descname">process_name</code><a class="headerlink" href="#TM1py.ChoreTask.process_name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ChoreTask.process_name
+__process_name__
 <dl class="attribute">
-<dt id="TM1py.ChoreTask.step">
-<code class="descname">step</code><a class="headerlink" href="#TM1py.ChoreTask.step" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## ChoreTask.step
+__step__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.Cube">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">Cube</code><span class="sig-paren">(</span><em>name: str, dimensions: Iterable[str], rules: Union[str, TM1py.Objects.Rules.Rules, None] = None</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Cube" title="Permalink to this definition">¶</a></dt>
-<dd><p>Abstraction of a TM1 Cube</p>
+## Cube
+<em class="property">class `<code class="descclassname">TM1py.</code>__Cube__(`name: str, dimensions: Iterable[str], rules: Union[str, TM1py.Objects.Rules.Rules, None] = None`)
+**Abstraction of a TM1 Cube**
 <dl class="attribute">
-<dt id="TM1py.Cube.body">
-<code class="descname">body</code><a class="headerlink" href="#TM1py.Cube.body" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Cube.body
+__body__
 <dl class="attribute">
-<dt id="TM1py.Cube.dimensions">
-<code class="descname">dimensions</code><a class="headerlink" href="#TM1py.Cube.dimensions" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Cube.dimensions
+__dimensions__
 <dl class="attribute">
-<dt id="TM1py.Cube.feedstrings">
-<code class="descname">feedstrings</code><a class="headerlink" href="#TM1py.Cube.feedstrings" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Cube.feedstrings
+__feedstrings__
 <dl class="classmethod">
-<dt id="TM1py.Cube.from_dict">
-<em class="property">classmethod </em><code class="descname">from_dict</code><span class="sig-paren">(</span><em>cube_as_dict: Dict[KT, VT]</em><span class="sig-paren">)</span> → TM1py.Objects.Cube.Cube<a class="headerlink" href="#TM1py.Cube.from_dict" title="Permalink to this definition">¶</a></dt>
-<dd><p>Alternative constructor</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Cube.from_dict
+<em class="property">classmethod `__from_dict__(`cube_as_dict: Dict[KT, VT]`) → TM1py.Objects.Cube.Cube
+**Alternative constructor**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_as_dict`|user as dict|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">user, an instance of this class</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
+## Returns:</th><td class="field-body">user, an instance of this class
 <dl class="classmethod">
-<dt id="TM1py.Cube.from_json">
-<em class="property">classmethod </em><code class="descname">from_json</code><span class="sig-paren">(</span><em>cube_as_json: str</em><span class="sig-paren">)</span> → TM1py.Objects.Cube.Cube<a class="headerlink" href="#TM1py.Cube.from_json" title="Permalink to this definition">¶</a></dt>
-<dd><p>Alternative constructor</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Cube.from_json
+<em class="property">classmethod `__from_json__(`cube_as_json: str`) → TM1py.Objects.Cube.Cube
+**Alternative constructor**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`cube_as_json`|user as JSON string|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">cube, an instance of this class</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
+## Returns:</th><td class="field-body">cube, an instance of this class
 <dl class="attribute">
-<dt id="TM1py.Cube.has_rules">
-<code class="descname">has_rules</code><a class="headerlink" href="#TM1py.Cube.has_rules" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Cube.has_rules
+__has_rules__
 <dl class="attribute">
-<dt id="TM1py.Cube.name">
-<code class="descname">name</code><a class="headerlink" href="#TM1py.Cube.name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Cube.name
+__name__
 <dl class="attribute">
-<dt id="TM1py.Cube.rules">
-<code class="descname">rules</code><a class="headerlink" href="#TM1py.Cube.rules" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Cube.rules
+__rules__
 <dl class="attribute">
-<dt id="TM1py.Cube.skipcheck">
-<code class="descname">skipcheck</code><a class="headerlink" href="#TM1py.Cube.skipcheck" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Cube.skipcheck
+__skipcheck__
 <dl class="attribute">
-<dt id="TM1py.Cube.undefvals">
-<code class="descname">undefvals</code><a class="headerlink" href="#TM1py.Cube.undefvals" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## Cube.undefvals
+__undefvals__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.Dimension">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">Dimension</code><span class="sig-paren">(</span><em>name: str</em>, <em>hierarchies: Optional[Iterable[TM1py.Objects.Hierarchy.Hierarchy]] = None</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Dimension" title="Permalink to this definition">¶</a></dt>
-<dd><p>Abstraction of TM1 Dimension</p>
+## Dimension
+<em class="property">class `<code class="descclassname">TM1py.</code>__Dimension__(`name: str`, `hierarchies: Optional[Iterable[TM1py.Objects.Hierarchy.Hierarchy]] = None`)
+**Abstraction of TM1 Dimension**
 <p>A Dimension is a container for hierarchies.</p>
-<dl class="method">
-<dt id="TM1py.Dimension.add_hierarchy">
-<code class="descname">add_hierarchy</code><span class="sig-paren">(</span><em>hierarchy: TM1py.Objects.Hierarchy.Hierarchy</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Dimension.add_hierarchy" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Dimension.add_hierarchy
+__add_hierarchy__(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`)
 <dl class="attribute">
-<dt id="TM1py.Dimension.body">
-<code class="descname">body</code><a class="headerlink" href="#TM1py.Dimension.body" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Dimension.body
+__body__
 <dl class="attribute">
-<dt id="TM1py.Dimension.body_as_dict">
-<code class="descname">body_as_dict</code><a class="headerlink" href="#TM1py.Dimension.body_as_dict" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Dimension.contains_hierarchy">
-<code class="descname">contains_hierarchy</code><span class="sig-paren">(</span><em>hierarchy_name: str</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.Dimension.contains_hierarchy" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Dimension.body_as_dict
+__body_as_dict__
+## Dimension.contains_hierarchy
+__contains_hierarchy__(`hierarchy_name: str`) → bool
 <dl class="attribute">
-<dt id="TM1py.Dimension.default_hierarchy">
-<code class="descname">default_hierarchy</code><a class="headerlink" href="#TM1py.Dimension.default_hierarchy" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Dimension.default_hierarchy
+__default_hierarchy__
 <dl class="classmethod">
-<dt id="TM1py.Dimension.from_dict">
-<em class="property">classmethod </em><code class="descname">from_dict</code><span class="sig-paren">(</span><em>dimension_as_dict: Dict[KT, VT]</em><span class="sig-paren">)</span> → TM1py.Objects.Dimension.Dimension<a class="headerlink" href="#TM1py.Dimension.from_dict" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Dimension.from_dict
+<em class="property">classmethod `__from_dict__(`dimension_as_dict: Dict[KT, VT]`) → TM1py.Objects.Dimension.Dimension
 <dl class="classmethod">
-<dt id="TM1py.Dimension.from_json">
-<em class="property">classmethod </em><code class="descname">from_json</code><span class="sig-paren">(</span><em>dimension_as_json: str</em><span class="sig-paren">)</span> → TM1py.Objects.Dimension.Dimension<a class="headerlink" href="#TM1py.Dimension.from_json" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## Dimension.from_json
+<em class="property">classmethod `__from_json__(`dimension_as_json: str`) → TM1py.Objects.Dimension.Dimension
+## Dimension.get_hierarchy
+__get_hierarchy__(`hierarchy_name: str`) → TM1py.Objects.Hierarchy.Hierarchy
+<dl class="attribute">
+## Dimension.hierarchies
+__hierarchies__
+<dl class="attribute">
+## Dimension.hierarchy_names
+__hierarchy_names__
+<dl class="attribute">
+## Dimension.name
+__name__
+## Dimension.remove_hierarchy
+__remove_hierarchy__(`hierarchy_name: str`)
+<dl class="attribute">
+## Dimension.unique_name
+__unique_name__
 
-<dl class="method">
-<dt id="TM1py.Dimension.get_hierarchy">
-<code class="descname">get_hierarchy</code><span class="sig-paren">(</span><em>hierarchy_name: str</em><span class="sig-paren">)</span> → TM1py.Objects.Hierarchy.Hierarchy<a class="headerlink" href="#TM1py.Dimension.get_hierarchy" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## Element
+<em class="property">class `<code class="descclassname">TM1py.</code>__Element__(`name, element_type: Union[TM1py.Objects.Element.Element.Types, str], attributes: List[str] = None, unique_name: str = None, index: int = None`)
+**Abstraction of TM1 Element**
+<dl class="attribute">
+## Element.ELEMENT_ATTRIBUTES_PREFIX
+__ELEMENT_ATTRIBUTES_PREFIX__<em class="property"> = '}ElementAttributes_'`
+## Element.Types
+<em class="property">class `__Types__
+**An enumeration.**
+<dl class="attribute">
+## Element.Types.CONSOLIDATED
+__CONSOLIDATED__<em class="property"> = 3`
+<dl class="attribute">
+## Element.Types.NUMERIC
+__NUMERIC__<em class="property"> = 1`
+<dl class="attribute">
+## Element.Types.STRING
+__STRING__<em class="property"> = 2`
 
 <dl class="attribute">
-<dt id="TM1py.Dimension.hierarchies">
-<code class="descname">hierarchies</code><a class="headerlink" href="#TM1py.Dimension.hierarchies" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Element.body
+__body__
 <dl class="attribute">
-<dt id="TM1py.Dimension.hierarchy_names">
-<code class="descname">hierarchy_names</code><a class="headerlink" href="#TM1py.Dimension.hierarchy_names" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Element.body_as_dict
+__body_as_dict__
 <dl class="attribute">
-<dt id="TM1py.Dimension.name">
-<code class="descname">name</code><a class="headerlink" href="#TM1py.Dimension.name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Dimension.remove_hierarchy">
-<code class="descname">remove_hierarchy</code><span class="sig-paren">(</span><em>hierarchy_name: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Dimension.remove_hierarchy" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Element.element_attributes
+__element_attributes__
 <dl class="attribute">
-<dt id="TM1py.Dimension.unique_name">
-<code class="descname">unique_name</code><a class="headerlink" href="#TM1py.Dimension.unique_name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.Element">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">Element</code><span class="sig-paren">(</span><em>name, element_type: Union[TM1py.Objects.Element.Element.Types, str], attributes: List[str] = None, unique_name: str = None, index: int = None</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Element" title="Permalink to this definition">¶</a></dt>
-<dd><p>Abstraction of TM1 Element</p>
-<dl class="attribute">
-<dt id="TM1py.Element.ELEMENT_ATTRIBUTES_PREFIX">
-<code class="descname">ELEMENT_ATTRIBUTES_PREFIX</code><em class="property"> = '}ElementAttributes_'</em><a class="headerlink" href="#TM1py.Element.ELEMENT_ATTRIBUTES_PREFIX" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="class">
-<dt id="TM1py.Element.Types">
-<em class="property">class </em><code class="descname">Types</code><a class="headerlink" href="#TM1py.Element.Types" title="Permalink to this definition">¶</a></dt>
-<dd><p>An enumeration.</p>
-<dl class="attribute">
-<dt id="TM1py.Element.Types.CONSOLIDATED">
-<code class="descname">CONSOLIDATED</code><em class="property"> = 3</em><a class="headerlink" href="#TM1py.Element.Types.CONSOLIDATED" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="attribute">
-<dt id="TM1py.Element.Types.NUMERIC">
-<code class="descname">NUMERIC</code><em class="property"> = 1</em><a class="headerlink" href="#TM1py.Element.Types.NUMERIC" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="attribute">
-<dt id="TM1py.Element.Types.STRING">
-<code class="descname">STRING</code><em class="property"> = 2</em><a class="headerlink" href="#TM1py.Element.Types.STRING" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-</dd></dl>
-
-<dl class="attribute">
-<dt id="TM1py.Element.body">
-<code class="descname">body</code><a class="headerlink" href="#TM1py.Element.body" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="attribute">
-<dt id="TM1py.Element.body_as_dict">
-<code class="descname">body_as_dict</code><a class="headerlink" href="#TM1py.Element.body_as_dict" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="attribute">
-<dt id="TM1py.Element.element_attributes">
-<code class="descname">element_attributes</code><a class="headerlink" href="#TM1py.Element.element_attributes" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="attribute">
-<dt id="TM1py.Element.element_type">
-<code class="descname">element_type</code><a class="headerlink" href="#TM1py.Element.element_type" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Element.element_type
+__element_type__
 <dl class="staticmethod">
-<dt id="TM1py.Element.from_dict">
-<em class="property">static </em><code class="descname">from_dict</code><span class="sig-paren">(</span><em>element_as_dict: Dict[KT, VT]</em><span class="sig-paren">)</span> → TM1py.Objects.Element.Element<a class="headerlink" href="#TM1py.Element.from_dict" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## Element.from_dict
+<em class="property">static `__from_dict__(`element_as_dict: Dict[KT, VT]`) → TM1py.Objects.Element.Element
+<dl class="attribute">
+## Element.index
+__index__
+<dl class="attribute">
+## Element.name
+__name__
+<dl class="attribute">
+## Element.unique_name
+__unique_name__
+
+## ElementAttribute
+<em class="property">class `<code class="descclassname">TM1py.</code>__ElementAttribute__(`name: str, attribute_type: Union[TM1py.Objects.ElementAttribute.ElementAttribute.Types, str]`)
+**Abstraction of TM1 Element Attributes**
+## ElementAttribute.Types
+<em class="property">class `__Types__
+**An enumeration.**
+<dl class="attribute">
+## ElementAttribute.Types.ALIAS
+__ALIAS__<em class="property"> = 3`
+<dl class="attribute">
+## ElementAttribute.Types.NUMERIC
+__NUMERIC__<em class="property"> = 1`
+<dl class="attribute">
+## ElementAttribute.Types.STRING
+__STRING__<em class="property"> = 2`
 
 <dl class="attribute">
-<dt id="TM1py.Element.index">
-<code class="descname">index</code><a class="headerlink" href="#TM1py.Element.index" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ElementAttribute.attribute_type
+__attribute_type__
 <dl class="attribute">
-<dt id="TM1py.Element.name">
-<code class="descname">name</code><a class="headerlink" href="#TM1py.Element.name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ElementAttribute.body
+__body__
 <dl class="attribute">
-<dt id="TM1py.Element.unique_name">
-<code class="descname">unique_name</code><a class="headerlink" href="#TM1py.Element.unique_name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.ElementAttribute">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">ElementAttribute</code><span class="sig-paren">(</span><em>name: str, attribute_type: Union[TM1py.Objects.ElementAttribute.ElementAttribute.Types, str]</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ElementAttribute" title="Permalink to this definition">¶</a></dt>
-<dd><p>Abstraction of TM1 Element Attributes</p>
-<dl class="class">
-<dt id="TM1py.ElementAttribute.Types">
-<em class="property">class </em><code class="descname">Types</code><a class="headerlink" href="#TM1py.ElementAttribute.Types" title="Permalink to this definition">¶</a></dt>
-<dd><p>An enumeration.</p>
-<dl class="attribute">
-<dt id="TM1py.ElementAttribute.Types.ALIAS">
-<code class="descname">ALIAS</code><em class="property"> = 3</em><a class="headerlink" href="#TM1py.ElementAttribute.Types.ALIAS" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="attribute">
-<dt id="TM1py.ElementAttribute.Types.NUMERIC">
-<code class="descname">NUMERIC</code><em class="property"> = 1</em><a class="headerlink" href="#TM1py.ElementAttribute.Types.NUMERIC" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="attribute">
-<dt id="TM1py.ElementAttribute.Types.STRING">
-<code class="descname">STRING</code><em class="property"> = 2</em><a class="headerlink" href="#TM1py.ElementAttribute.Types.STRING" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-</dd></dl>
-
-<dl class="attribute">
-<dt id="TM1py.ElementAttribute.attribute_type">
-<code class="descname">attribute_type</code><a class="headerlink" href="#TM1py.ElementAttribute.attribute_type" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="attribute">
-<dt id="TM1py.ElementAttribute.body">
-<code class="descname">body</code><a class="headerlink" href="#TM1py.ElementAttribute.body" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="attribute">
-<dt id="TM1py.ElementAttribute.body_as_dict">
-<code class="descname">body_as_dict</code><a class="headerlink" href="#TM1py.ElementAttribute.body_as_dict" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ElementAttribute.body_as_dict
+__body_as_dict__
 <dl class="classmethod">
-<dt id="TM1py.ElementAttribute.from_dict">
-<em class="property">classmethod </em><code class="descname">from_dict</code><span class="sig-paren">(</span><em>element_attribute_as_dict: Dict[KT, VT]</em><span class="sig-paren">)</span> → TM1py.Objects.ElementAttribute.ElementAttribute<a class="headerlink" href="#TM1py.ElementAttribute.from_dict" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ElementAttribute.from_dict
+<em class="property">classmethod `__from_dict__(`element_attribute_as_dict: Dict[KT, VT]`) → TM1py.Objects.ElementAttribute.ElementAttribute
 <dl class="classmethod">
-<dt id="TM1py.ElementAttribute.from_json">
-<em class="property">classmethod </em><code class="descname">from_json</code><span class="sig-paren">(</span><em>element_attribute_as_json: str</em><span class="sig-paren">)</span> → TM1py.Objects.ElementAttribute.ElementAttribute<a class="headerlink" href="#TM1py.ElementAttribute.from_json" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ElementAttribute.from_json
+<em class="property">classmethod `__from_json__(`element_attribute_as_json: str`) → TM1py.Objects.ElementAttribute.ElementAttribute
 <dl class="attribute">
-<dt id="TM1py.ElementAttribute.name">
-<code class="descname">name</code><a class="headerlink" href="#TM1py.ElementAttribute.name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## ElementAttribute.name
+__name__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.Git">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">Git</code><span class="sig-paren">(</span><em>url: str</em>, <em>deployment: str</em>, <em>force: bool</em>, <em>deployed_commit: TM1py.Objects.GitCommit.GitCommit</em>, <em>remote: TM1py.Objects.GitRemote.GitRemote</em>, <em>config: dict = None</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Git" title="Permalink to this definition">¶</a></dt>
-<dd><p>Abstraction of Git object</p>
+## Git
+<em class="property">class `<code class="descclassname">TM1py.</code>__Git__(`url: str`, `deployment: str`, `force: bool`, `deployed_commit: TM1py.Objects.GitCommit.GitCommit`, `remote: TM1py.Objects.GitRemote.GitRemote`, `config: dict = None`)
+**Abstraction of Git object**
 <dl class="attribute">
-<dt id="TM1py.Git.config">
-<code class="descname">config</code><a class="headerlink" href="#TM1py.Git.config" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Git.config
+__config__
 <dl class="attribute">
-<dt id="TM1py.Git.deployed_commit">
-<code class="descname">deployed_commit</code><a class="headerlink" href="#TM1py.Git.deployed_commit" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Git.deployed_commit
+__deployed_commit__
 <dl class="attribute">
-<dt id="TM1py.Git.deployment">
-<code class="descname">deployment</code><a class="headerlink" href="#TM1py.Git.deployment" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Git.deployment
+__deployment__
 <dl class="attribute">
-<dt id="TM1py.Git.force">
-<code class="descname">force</code><a class="headerlink" href="#TM1py.Git.force" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Git.force
+__force__
 <dl class="classmethod">
-<dt id="TM1py.Git.from_dict">
-<em class="property">classmethod </em><code class="descname">from_dict</code><span class="sig-paren">(</span><em>json_response: Dict[KT, VT]</em><span class="sig-paren">)</span> → TM1py.Objects.Git.Git<a class="headerlink" href="#TM1py.Git.from_dict" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Git.from_dict
+<em class="property">classmethod `__from_dict__(`json_response: Dict[KT, VT]`) → TM1py.Objects.Git.Git
 <dl class="attribute">
-<dt id="TM1py.Git.remote">
-<code class="descname">remote</code><a class="headerlink" href="#TM1py.Git.remote" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Git.remote
+__remote__
 <dl class="attribute">
-<dt id="TM1py.Git.url">
-<code class="descname">url</code><a class="headerlink" href="#TM1py.Git.url" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## Git.url
+__url__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.GitCommit">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">GitCommit</code><span class="sig-paren">(</span><em>commit_id: str</em>, <em>summary: str</em>, <em>author: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.GitCommit" title="Permalink to this definition">¶</a></dt>
-<dd><p>Abstraction of Git Commit</p>
+## GitCommit
+<em class="property">class `<code class="descclassname">TM1py.</code>__GitCommit__(`commit_id: str`, `summary: str`, `author: str`)
+**Abstraction of Git Commit**
 <dl class="attribute">
-<dt id="TM1py.GitCommit.author">
-<code class="descname">author</code><a class="headerlink" href="#TM1py.GitCommit.author" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## GitCommit.author
+__author__
 <dl class="attribute">
-<dt id="TM1py.GitCommit.commit_id">
-<code class="descname">commit_id</code><a class="headerlink" href="#TM1py.GitCommit.commit_id" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## GitCommit.commit_id
+__commit_id__
 <dl class="attribute">
-<dt id="TM1py.GitCommit.summary">
-<code class="descname">summary</code><a class="headerlink" href="#TM1py.GitCommit.summary" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## GitCommit.summary
+__summary__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.GitPlan">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">GitPlan</code><span class="sig-paren">(</span><em>plan_id: str</em>, <em>branch: str</em>, <em>force: bool</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.GitPlan" title="Permalink to this definition">¶</a></dt>
-<dd><p>Base GitPlan abstraction</p>
+## GitPlan
+<em class="property">class `<code class="descclassname">TM1py.</code>__GitPlan__(`plan_id: str`, `branch: str`, `force: bool`)
+**Base GitPlan abstraction**
 <dl class="attribute">
-<dt id="TM1py.GitPlan.branch">
-<code class="descname">branch</code><a class="headerlink" href="#TM1py.GitPlan.branch" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## GitPlan.branch
+__branch__
 <dl class="attribute">
-<dt id="TM1py.GitPlan.force">
-<code class="descname">force</code><a class="headerlink" href="#TM1py.GitPlan.force" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## GitPlan.force
+__force__
 <dl class="attribute">
-<dt id="TM1py.GitPlan.plan_id">
-<code class="descname">plan_id</code><a class="headerlink" href="#TM1py.GitPlan.plan_id" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## GitPlan.plan_id
+__plan_id__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.GitRemote">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">GitRemote</code><span class="sig-paren">(</span><em>connected: bool, branches: List[str], tags: List[str]</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.GitRemote" title="Permalink to this definition">¶</a></dt>
-<dd><p>Abstraction of GitRemote</p>
+## GitRemote
+<em class="property">class `<code class="descclassname">TM1py.</code>__GitRemote__(`connected: bool, branches: List[str], tags: List[str]`)
+**Abstraction of GitRemote**
 <dl class="attribute">
-<dt id="TM1py.GitRemote.branches">
-<code class="descname">branches</code><a class="headerlink" href="#TM1py.GitRemote.branches" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## GitRemote.branches
+__branches__
 <dl class="attribute">
-<dt id="TM1py.GitRemote.connected">
-<code class="descname">connected</code><a class="headerlink" href="#TM1py.GitRemote.connected" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## GitRemote.connected
+__connected__
 <dl class="attribute">
-<dt id="TM1py.GitRemote.tags">
-<code class="descname">tags</code><a class="headerlink" href="#TM1py.GitRemote.tags" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## GitRemote.tags
+__tags__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.Hierarchy">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">Hierarchy</code><span class="sig-paren">(</span><em>name: str</em>, <em>dimension_name: str</em>, <em>elements: Optional[Iterable[Element]] = None</em>, <em>element_attributes: Optional[Iterable[ElementAttribute]] = None</em>, <em>edges: Optional[Dict] = None</em>, <em>subsets: Optional[Iterable[str]] = None</em>, <em>structure: Optional[int] = None</em>, <em>default_member: Optional[str] = None</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Hierarchy" title="Permalink to this definition">¶</a></dt>
+## Hierarchy
+<em class="property">class `<code class="descclassname">TM1py.</code>__Hierarchy__(`name: str`, `dimension_name: str`, `elements: Optional[Iterable[Element]] = None`, `element_attributes: Optional[Iterable[ElementAttribute]] = None`, `edges: Optional[Dict] = None`, `subsets: Optional[Iterable[str]] = None`, `structure: Optional[int] = None`, `default_member: Optional[str] = None`)
 <dd><p>Abstraction of TM1 Hierarchy
 Requires reference to a Dimension</p>
 <p>Elements modeled as a Dictionary where key is the element name and value an instance of TM1py.Element
@@ -7206,1195 +3843,647 @@ Requires reference to a Dimension</p>
 <blockquote>
 <div>‘US’: instance of TM1py.Element,
 ‘CN’: instance of TM1py.Element,
-‘AU’: instance of TM1py.Element</div></blockquote>
+‘AU’: instance of TM1py.Element</blockquote>
 <p>}</p>
 <p>ElementAttributes of type TM1py.Objects.ElementAttribute</p>
 <p>Edges are represented as a TM1py.Utils.CaseAndSpaceInsensitiveTupleDict: 
 {</p>
 <blockquote>
 <div>(parent1, component1) : 10,
-(parent1, component2) : 30</div></blockquote>
+(parent1, component2) : 30</blockquote>
 <p>}</p>
 <p>Subsets is list of type TM1py.Subset</p>
-<dl class="method">
-<dt id="TM1py.Hierarchy.add_component">
-<code class="descname">add_component</code><span class="sig-paren">(</span><em>parent_name: str</em>, <em>component_name: str</em>, <em>weight: int</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Hierarchy.add_component" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Hierarchy.add_edge">
-<code class="descname">add_edge</code><span class="sig-paren">(</span><em>parent: str</em>, <em>component: str</em>, <em>weight: int</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Hierarchy.add_edge" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Hierarchy.add_element">
-<code class="descname">add_element</code><span class="sig-paren">(</span><em>element_name: str, element_type: Union[str, TM1py.Objects.Element.Element.Types]</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Hierarchy.add_element" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Hierarchy.add_element_attribute">
-<code class="descname">add_element_attribute</code><span class="sig-paren">(</span><em>name: str</em>, <em>attribute_type: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Hierarchy.add_element_attribute" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Hierarchy.add_component
+__add_component__(`parent_name: str`, `component_name: str`, `weight: int`)
+## Hierarchy.add_edge
+__add_edge__(`parent: str`, `component: str`, `weight: int`)
+## Hierarchy.add_element
+__add_element__(`element_name: str, element_type: Union[str, TM1py.Objects.Element.Element.Types]`)
+## Hierarchy.add_element_attribute
+__add_element_attribute__(`name: str`, `attribute_type: str`)
 <dl class="attribute">
-<dt id="TM1py.Hierarchy.balanced">
-<code class="descname">balanced</code><a class="headerlink" href="#TM1py.Hierarchy.balanced" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Hierarchy.balanced
+__balanced__
 <dl class="attribute">
-<dt id="TM1py.Hierarchy.body">
-<code class="descname">body</code><a class="headerlink" href="#TM1py.Hierarchy.body" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Hierarchy.body
+__body__
 <dl class="attribute">
-<dt id="TM1py.Hierarchy.body_as_dict">
-<code class="descname">body_as_dict</code><a class="headerlink" href="#TM1py.Hierarchy.body_as_dict" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Hierarchy.contains_element">
-<code class="descname">contains_element</code><span class="sig-paren">(</span><em>element_name: str</em><span class="sig-paren">)</span> → bool<a class="headerlink" href="#TM1py.Hierarchy.contains_element" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Hierarchy.body_as_dict
+__body_as_dict__
+## Hierarchy.contains_element
+__contains_element__(`element_name: str`) → bool
 <dl class="attribute">
-<dt id="TM1py.Hierarchy.default_member">
-<code class="descname">default_member</code><a class="headerlink" href="#TM1py.Hierarchy.default_member" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Hierarchy.default_member
+__default_member__
 <dl class="attribute">
-<dt id="TM1py.Hierarchy.dimension_name">
-<code class="descname">dimension_name</code><a class="headerlink" href="#TM1py.Hierarchy.dimension_name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Hierarchy.dimension_name
+__dimension_name__
 <dl class="attribute">
-<dt id="TM1py.Hierarchy.edges">
-<code class="descname">edges</code><a class="headerlink" href="#TM1py.Hierarchy.edges" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Hierarchy.edges
+__edges__
 <dl class="attribute">
-<dt id="TM1py.Hierarchy.element_attributes">
-<code class="descname">element_attributes</code><a class="headerlink" href="#TM1py.Hierarchy.element_attributes" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Hierarchy.element_attributes
+__element_attributes__
 <dl class="attribute">
-<dt id="TM1py.Hierarchy.elements">
-<code class="descname">elements</code><a class="headerlink" href="#TM1py.Hierarchy.elements" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Hierarchy.elements
+__elements__
 <dl class="classmethod">
-<dt id="TM1py.Hierarchy.from_dict">
-<em class="property">classmethod </em><code class="descname">from_dict</code><span class="sig-paren">(</span><em>hierarchy_as_dict: Dict[KT, VT], dimension_name: str = None</em><span class="sig-paren">)</span> → TM1py.Objects.Hierarchy.Hierarchy<a class="headerlink" href="#TM1py.Hierarchy.from_dict" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Hierarchy.get_ancestors">
-<code class="descname">get_ancestors</code><span class="sig-paren">(</span><em>element_name: str</em>, <em>recursive: bool = False</em><span class="sig-paren">)</span> → Set[TM1py.Objects.Element.Element]<a class="headerlink" href="#TM1py.Hierarchy.get_ancestors" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Hierarchy.get_descendant_edges">
-<code class="descname">get_descendant_edges</code><span class="sig-paren">(</span><em>element_name: str</em>, <em>recursive: bool = False</em><span class="sig-paren">)</span> → Dict[KT, VT]<a class="headerlink" href="#TM1py.Hierarchy.get_descendant_edges" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Hierarchy.get_descendants">
-<code class="descname">get_descendants</code><span class="sig-paren">(</span><em>element_name: str</em>, <em>recursive: bool = False</em>, <em>leaves_only=False</em><span class="sig-paren">)</span> → Set[TM1py.Objects.Element.Element]<a class="headerlink" href="#TM1py.Hierarchy.get_descendants" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Hierarchy.get_element">
-<code class="descname">get_element</code><span class="sig-paren">(</span><em>element_name: str</em><span class="sig-paren">)</span> → TM1py.Objects.Element.Element<a class="headerlink" href="#TM1py.Hierarchy.get_element" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Hierarchy.from_dict
+<em class="property">classmethod `__from_dict__(`hierarchy_as_dict: Dict[KT, VT], dimension_name: str = None`) → TM1py.Objects.Hierarchy.Hierarchy
+## Hierarchy.get_ancestors
+__get_ancestors__(`element_name: str`, `recursive: bool = False`) → Set[TM1py.Objects.Element.Element]
+## Hierarchy.get_descendant_edges
+__get_descendant_edges__(`element_name: str`, `recursive: bool = False`) → Dict[KT, VT]
+## Hierarchy.get_descendants
+__get_descendants__(`element_name: str`, `recursive: bool = False`, `leaves_only=False`) → Set[TM1py.Objects.Element.Element]
+## Hierarchy.get_element
+__get_element__(`element_name: str`) → TM1py.Objects.Element.Element
 <dl class="attribute">
-<dt id="TM1py.Hierarchy.name">
-<code class="descname">name</code><a class="headerlink" href="#TM1py.Hierarchy.name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Hierarchy.remove_all_edges">
-<code class="descname">remove_all_edges</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Hierarchy.remove_all_edges" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Hierarchy.remove_all_elements">
-<code class="descname">remove_all_elements</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Hierarchy.remove_all_elements" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Hierarchy.remove_edge">
-<code class="descname">remove_edge</code><span class="sig-paren">(</span><em>parent: str</em>, <em>component: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Hierarchy.remove_edge" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Hierarchy.remove_edges">
-<code class="descname">remove_edges</code><span class="sig-paren">(</span><em>edges: Iterable[Tuple[str, str]]</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Hierarchy.remove_edges" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Hierarchy.remove_edges_related_to_element">
-<code class="descname">remove_edges_related_to_element</code><span class="sig-paren">(</span><em>element_name: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Hierarchy.remove_edges_related_to_element" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Hierarchy.remove_element">
-<code class="descname">remove_element</code><span class="sig-paren">(</span><em>element_name: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Hierarchy.remove_element" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Hierarchy.remove_element_attribute">
-<code class="descname">remove_element_attribute</code><span class="sig-paren">(</span><em>name: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Hierarchy.remove_element_attribute" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Hierarchy.name
+__name__
+## Hierarchy.remove_all_edges
+__remove_all_edges__()
+## Hierarchy.remove_all_elements
+__remove_all_elements__()
+## Hierarchy.remove_edge
+__remove_edge__(`parent: str`, `component: str`)
+## Hierarchy.remove_edges
+__remove_edges__(`edges: Iterable[Tuple[str, str]]`)
+## Hierarchy.remove_edges_related_to_element
+__remove_edges_related_to_element__(`element_name: str`)
+## Hierarchy.remove_element
+__remove_element__(`element_name: str`)
+## Hierarchy.remove_element_attribute
+__remove_element_attribute__(`name: str`)
 <dl class="attribute">
-<dt id="TM1py.Hierarchy.subsets">
-<code class="descname">subsets</code><a class="headerlink" href="#TM1py.Hierarchy.subsets" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## Hierarchy.subsets
+__subsets__
+## Hierarchy.update_edge
+__update_edge__(`parent: str`, `component: str`, `weight: int`)
+## Hierarchy.update_element
+__update_element__(`element_name: str, element_type: Union[str, TM1py.Objects.Element.Element.Types]`)
 
-<dl class="method">
-<dt id="TM1py.Hierarchy.update_edge">
-<code class="descname">update_edge</code><span class="sig-paren">(</span><em>parent: str</em>, <em>component: str</em>, <em>weight: int</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Hierarchy.update_edge" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Hierarchy.update_element">
-<code class="descname">update_element</code><span class="sig-paren">(</span><em>element_name: str, element_type: Union[str, TM1py.Objects.Element.Element.Types]</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Hierarchy.update_element" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.MDXView">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">MDXView</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>MDX: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.MDXView" title="Permalink to this definition">¶</a></dt>
-<dd><p>Abstraction on TM1 MDX view</p>
+## MDXView
+<em class="property">class `<code class="descclassname">TM1py.</code>__MDXView__(`cube_name: str`, `view_name: str`, `MDX: str`)
+**Abstraction on TM1 MDX view**
 <p>IMPORTANT. MDXViews can’t be seen through the old TM1 clients (Archict, Perspectives). They do exist though!</p>
 <dl class="attribute">
-<dt id="TM1py.MDXView.MDX">
-<code class="descname">MDX</code><a class="headerlink" href="#TM1py.MDXView.MDX" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## MDXView.MDX
+__MDX__
 <dl class="attribute">
-<dt id="TM1py.MDXView.body">
-<code class="descname">body</code><a class="headerlink" href="#TM1py.MDXView.body" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.MDXView.construct_body">
-<code class="descname">construct_body</code><span class="sig-paren">(</span><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.MDXView.construct_body" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## MDXView.body
+__body__
+## MDXView.construct_body
+__construct_body__() → str
 <dl class="classmethod">
-<dt id="TM1py.MDXView.from_dict">
-<em class="property">classmethod </em><code class="descname">from_dict</code><span class="sig-paren">(</span><em>view_as_dict: Dict[KT, VT], cube_name: str = None</em><span class="sig-paren">)</span> → TM1py.Objects.MDXView.MDXView<a class="headerlink" href="#TM1py.MDXView.from_dict" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## MDXView.from_dict
+<em class="property">classmethod `__from_dict__(`view_as_dict: Dict[KT, VT], cube_name: str = None`) → TM1py.Objects.MDXView.MDXView
 <dl class="classmethod">
-<dt id="TM1py.MDXView.from_json">
-<em class="property">classmethod </em><code class="descname">from_json</code><span class="sig-paren">(</span><em>view_as_json: str</em>, <em>cube_name: Optional[str] = None</em><span class="sig-paren">)</span> → TM1py.Objects.MDXView.MDXView<a class="headerlink" href="#TM1py.MDXView.from_json" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## MDXView.from_json
+<em class="property">classmethod `__from_json__(`view_as_json: str`, `cube_name: Optional[str] = None`) → TM1py.Objects.MDXView.MDXView
 <dl class="attribute">
-<dt id="TM1py.MDXView.mdx">
-<code class="descname">mdx</code><a class="headerlink" href="#TM1py.MDXView.mdx" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.MDXView.substitute_title">
-<code class="descname">substitute_title</code><span class="sig-paren">(</span><em>dimension: str</em>, <em>hierarchy: str</em>, <em>element: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.MDXView.substitute_title" title="Permalink to this definition">¶</a></dt>
-<dd><p>dimension and hierarchy name are space sensitive!</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## MDXView.mdx
+__mdx__
+## MDXView.substitute_title
+__substitute_title__(`dimension: str`, `hierarchy: str`, `element: str`)
+**dimension and hierarchy name are space sensitive!**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension`||
 |`hierarchy`||
 |`element`||
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-</dd></dl>
 
-<dl class="class">
-<dt id="TM1py.NativeView">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">NativeView</code><span class="sig-paren">(</span><em>cube_name: str</em>, <em>view_name: str</em>, <em>suppress_empty_columns: Optional[bool] = False</em>, <em>suppress_empty_rows: Optional[bool] = False</em>, <em>format_string: Optional[str] = '0.#########'</em>, <em>titles: Optional[Iterable[TM1py.Objects.Axis.ViewTitleSelection]] = None</em>, <em>columns: Optional[Iterable[TM1py.Objects.Axis.ViewAxisSelection]] = None</em>, <em>rows: Optional[Iterable[TM1py.Objects.Axis.ViewAxisSelection]] = None</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.NativeView" title="Permalink to this definition">¶</a></dt>
-<dd><p>Abstraction of TM1 NativeView (classic cube view)</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Notes:</th><td class="field-body">Complete, functional and tested</td>
-</tr>
-</tbody>
-</table>
-<dl class="attribute">
-<dt id="TM1py.NativeView.MDX">
-<code class="descname">MDX</code><a class="headerlink" href="#TM1py.NativeView.MDX" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
 
-<dl class="method">
-<dt id="TM1py.NativeView.add_column">
-<code class="descname">add_column</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>subset: Union[TM1py.Objects.Subset.Subset</em>, <em>TM1py.Objects.Subset.AnonymousSubset] = None</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.NativeView.add_column" title="Permalink to this definition">¶</a></dt>
-<dd><p>Add Dimension or Subset to the column-axis</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## NativeView
+<em class="property">class `<code class="descclassname">TM1py.</code>__NativeView__(`cube_name: str`, `view_name: str`, `suppress_empty_columns: Optional[bool] = False`, `suppress_empty_rows: Optional[bool] = False`, `format_string: Optional[str] = '0.#########'`, `titles: Optional[Iterable[TM1py.Objects.Axis.ViewTitleSelection]] = None`, `columns: Optional[Iterable[TM1py.Objects.Axis.ViewAxisSelection]] = None`, `rows: Optional[Iterable[TM1py.Objects.Axis.ViewAxisSelection]] = None`)
+**Abstraction of TM1 NativeView (classic cube view)**
+## Notes:</th><td class="field-body">Complete, functional and tested<dl class="attribute">
+## NativeView.MDX
+__MDX__
+## NativeView.add_column
+__add_column__(`dimension_name: str`, `subset: Union[TM1py.Objects.Subset.Subset`, `TM1py.Objects.Subset.AnonymousSubset] = None`)
+**Add Dimension or Subset to the column-axis**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`|name of the dimension|
 |`subset`|instance of TM1py.Subset. Can be None|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.NativeView.add_row">
-<code class="descname">add_row</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>subset: TM1py.Objects.Subset.Subset = None</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.NativeView.add_row" title="Permalink to this definition">¶</a></dt>
-<dd><p>Add Dimension or Subset to the row-axis</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## NativeView.add_row
+__add_row__(`dimension_name: str`, `subset: TM1py.Objects.Subset.Subset = None`)
+**Add Dimension or Subset to the row-axis**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
 |`subset`|instance of TM1py.Subset. Can be None instead.|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.NativeView.add_title">
-<code class="descname">add_title</code><span class="sig-paren">(</span><em>dimension_name: str</em>, <em>selection: str</em>, <em>subset: Union[TM1py.Objects.Subset.Subset</em>, <em>TM1py.Objects.Subset.AnonymousSubset] = None</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.NativeView.add_title" title="Permalink to this definition">¶</a></dt>
-<dd><p>Add subset and element to the titles-axis</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## NativeView.add_title
+__add_title__(`dimension_name: str`, `selection: str`, `subset: Union[TM1py.Objects.Subset.Subset`, `TM1py.Objects.Subset.AnonymousSubset] = None`)
+**Add subset and element to the titles-axis**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`|name of the dimension.|
 |`selection`|name of an element.|
 |`subset`|instance of TM1py.Subset. Can be None instead.|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+
 
 <dl class="attribute">
-<dt id="TM1py.NativeView.as_MDX">
-<code class="descname">as_MDX</code><a class="headerlink" href="#TM1py.NativeView.as_MDX" title="Permalink to this definition">¶</a></dt>
+## NativeView.as_MDX
+__as_MDX__
 <dd><p>Build a valid MDX Query from an Existing cubeview. 
 Takes Zero suppression into account. 
 Throws an Exception when no elements are place on the columns.
 Subsets are referenced in the result-MDX through the TM1SubsetToSet Function</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body">String, the MDX Query</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
+## Returns:</th><td class="field-body">String, the MDX Query
 <dl class="attribute">
-<dt id="TM1py.NativeView.body">
-<code class="descname">body</code><a class="headerlink" href="#TM1py.NativeView.body" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## NativeView.body
+__body__
 <dl class="attribute">
-<dt id="TM1py.NativeView.columns">
-<code class="descname">columns</code><a class="headerlink" href="#TM1py.NativeView.columns" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## NativeView.columns
+__columns__
 <dl class="attribute">
-<dt id="TM1py.NativeView.format_string">
-<code class="descname">format_string</code><a class="headerlink" href="#TM1py.NativeView.format_string" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## NativeView.format_string
+__format_string__
 <dl class="classmethod">
-<dt id="TM1py.NativeView.from_dict">
-<em class="property">classmethod </em><code class="descname">from_dict</code><span class="sig-paren">(</span><em>view_as_dict: Dict[KT, VT], cube_name: str = None</em><span class="sig-paren">)</span> → TM1py.Objects.NativeView.NativeView<a class="headerlink" href="#TM1py.NativeView.from_dict" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## NativeView.from_dict
+<em class="property">classmethod `__from_dict__(`view_as_dict: Dict[KT, VT], cube_name: str = None`) → TM1py.Objects.NativeView.NativeView
 <dl class="classmethod">
-<dt id="TM1py.NativeView.from_json">
-<em class="property">classmethod </em><code class="descname">from_json</code><span class="sig-paren">(</span><em>view_as_json: str</em>, <em>cube_name: Optional[str] = None</em><span class="sig-paren">)</span> → TM1py.Objects.NativeView.NativeView<a class="headerlink" href="#TM1py.NativeView.from_json" title="Permalink to this definition">¶</a></dt>
+## NativeView.from_json
+<em class="property">classmethod `__from_json__(`view_as_json: str`, `cube_name: Optional[str] = None`) → TM1py.Objects.NativeView.NativeView
 <dd><p>Alternative constructor
-:Parameters:</p>
-<blockquote>
-<div><cite>view_as_json</cite> : string, JSON</div></blockquote>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body"><cite>View</cite> : an instance of this class</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
+## Parameters:
+<div><cite>view_as_json</cite> : string, JSON</blockquote>
+## Returns:</th><td class="field-body"><cite>View</cite> : an instance of this class
 <dl class="attribute">
-<dt id="TM1py.NativeView.mdx">
-<code class="descname">mdx</code><a class="headerlink" href="#TM1py.NativeView.mdx" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.NativeView.remove_column">
-<code class="descname">remove_column</code><span class="sig-paren">(</span><em>dimension_name: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.NativeView.remove_column" title="Permalink to this definition">¶</a></dt>
-<dd><p>remove dimension from the column axis</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## NativeView.mdx
+__mdx__
+## NativeView.remove_column
+__remove_column__(`dimension_name: str`)
+**remove dimension from the column axis**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.NativeView.remove_row">
-<code class="descname">remove_row</code><span class="sig-paren">(</span><em>dimension_name: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.NativeView.remove_row" title="Permalink to this definition">¶</a></dt>
-<dd><p>remove dimension from the row axis</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## NativeView.remove_row
+__remove_row__(`dimension_name: str`)
+**remove dimension from the row axis**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`||
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="method">
-<dt id="TM1py.NativeView.remove_title">
-<code class="descname">remove_title</code><span class="sig-paren">(</span><em>dimension_name: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.NativeView.remove_title" title="Permalink to this definition">¶</a></dt>
-<dd><p>Remove dimension from the titles-axis</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Returns:</th><td class="field-body">
+## NativeView.remove_title
+__remove_title__(`dimension_name: str`)
+**Remove dimension from the titles-axis**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`dimension_name`|name of the dimension.|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"></td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
+## Returns:</th><td class="field-body">
 <dl class="attribute">
-<dt id="TM1py.NativeView.rows">
-<code class="descname">rows</code><a class="headerlink" href="#TM1py.NativeView.rows" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.NativeView.substitute_title">
-<code class="descname">substitute_title</code><span class="sig-paren">(</span><em>dimension: str</em>, <em>element: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.NativeView.substitute_title" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## NativeView.rows
+__rows__
+## NativeView.substitute_title
+__substitute_title__(`dimension: str`, `element: str`)
 <dl class="attribute">
-<dt id="TM1py.NativeView.suppress_empty_cells">
-<code class="descname">suppress_empty_cells</code><a class="headerlink" href="#TM1py.NativeView.suppress_empty_cells" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## NativeView.suppress_empty_cells
+__suppress_empty_cells__
 <dl class="attribute">
-<dt id="TM1py.NativeView.suppress_empty_columns">
-<code class="descname">suppress_empty_columns</code><a class="headerlink" href="#TM1py.NativeView.suppress_empty_columns" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## NativeView.suppress_empty_columns
+__suppress_empty_columns__
 <dl class="attribute">
-<dt id="TM1py.NativeView.suppress_empty_rows">
-<code class="descname">suppress_empty_rows</code><a class="headerlink" href="#TM1py.NativeView.suppress_empty_rows" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## NativeView.suppress_empty_rows
+__suppress_empty_rows__
 <dl class="attribute">
-<dt id="TM1py.NativeView.titles">
-<code class="descname">titles</code><a class="headerlink" href="#TM1py.NativeView.titles" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## NativeView.titles
+__titles__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.Process">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">Process</code><span class="sig-paren">(</span><em>name: str</em>, <em>has_security_access: Optional[bool] = False</em>, <em>ui_data: str = 'CubeAction=1511x0cDataAction=1503x0cCubeLogChanges=0x0c'</em>, <em>parameters: Iterable[T_co] = None</em>, <em>variables: Iterable[T_co] = None</em>, <em>variables_ui_data: Iterable[T_co] = None</em>, <em>prolog_procedure: str = ''</em>, <em>metadata_procedure: str = ''</em>, <em>data_procedure: str = ''</em>, <em>epilog_procedure: str = ''</em>, <em>datasource_type: str = 'None'</em>, <em>datasource_ascii_decimal_separator: str = '.'</em>, <em>datasource_ascii_delimiter_char: str = ';'</em>, <em>datasource_ascii_delimiter_type: str = 'Character'</em>, <em>datasource_ascii_header_records: int = 1</em>, <em>datasource_ascii_quote_character: str = ''</em>, <em>datasource_ascii_thousand_separator: str = '</em>, <em>'</em>, <em>datasource_data_source_name_for_client: str = ''</em>, <em>datasource_data_source_name_for_server: str = ''</em>, <em>datasource_password: str = ''</em>, <em>datasource_user_name: str = ''</em>, <em>datasource_query: str = ''</em>, <em>datasource_uses_unicode: bool = True</em>, <em>datasource_view: str = ''</em>, <em>datasource_subset: str = ''</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Process" title="Permalink to this definition">¶</a></dt>
-<dd><p>Abstraction of a TM1 Process.</p>
+## Process
+<em class="property">class `<code class="descclassname">TM1py.</code>__Process__(`name: str`, `has_security_access: Optional[bool] = False`, `ui_data: str = 'CubeAction=1511x0cDataAction=1503x0cCubeLogChanges=0x0c'`, `parameters: Iterable[T_co] = None`, `variables: Iterable[T_co] = None`, `variables_ui_data: Iterable[T_co] = None`, `prolog_procedure: str = ''`, `metadata_procedure: str = ''`, `data_procedure: str = ''`, `epilog_procedure: str = ''`, `datasource_type: str = 'None'`, `datasource_ascii_decimal_separator: str = '.'`, `datasource_ascii_delimiter_char: str = ';'`, `datasource_ascii_delimiter_type: str = 'Character'`, `datasource_ascii_header_records: int = 1`, `datasource_ascii_quote_character: str = ''`, `datasource_ascii_thousand_separator: str = '`, `'`, `datasource_data_source_name_for_client: str = ''`, `datasource_data_source_name_for_server: str = ''`, `datasource_password: str = ''`, `datasource_user_name: str = ''`, `datasource_query: str = ''`, `datasource_uses_unicode: bool = True`, `datasource_view: str = ''`, `datasource_subset: str = ''`)
+**Abstraction of a TM1 Process.**
 <p>IMPORTANT. doesn’t work with Processes that were generated through the Wizard</p>
 <dl class="attribute">
-<dt id="TM1py.Process.AUTO_GENERATED_STATEMENTS">
-<code class="descname">AUTO_GENERATED_STATEMENTS</code><em class="property"> = '#****Begin: Generated Statements***\r\n#****End: Generated Statements****\r\n'</em><a class="headerlink" href="#TM1py.Process.AUTO_GENERATED_STATEMENTS" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.AUTO_GENERATED_STATEMENTS
+__AUTO_GENERATED_STATEMENTS__<em class="property"> = '#****Begin: Generated Statements***\r\n#****End: Generated Statements****\r\n'`
 <dl class="attribute">
-<dt id="TM1py.Process.BEGIN_GENERATED_STATEMENTS">
-<code class="descname">BEGIN_GENERATED_STATEMENTS</code><em class="property"> = '#****Begin: Generated Statements***'</em><a class="headerlink" href="#TM1py.Process.BEGIN_GENERATED_STATEMENTS" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.BEGIN_GENERATED_STATEMENTS
+__BEGIN_GENERATED_STATEMENTS__<em class="property"> = '#****Begin: Generated Statements***'`
 <dl class="attribute">
-<dt id="TM1py.Process.END_GENERATED_STATEMENTS">
-<code class="descname">END_GENERATED_STATEMENTS</code><em class="property"> = '#****End: Generated Statements****'</em><a class="headerlink" href="#TM1py.Process.END_GENERATED_STATEMENTS" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.END_GENERATED_STATEMENTS
+__END_GENERATED_STATEMENTS__<em class="property"> = '#****End: Generated Statements****'`
 <dl class="attribute">
-<dt id="TM1py.Process.MAX_STATEMENTS">
-<code class="descname">MAX_STATEMENTS</code><em class="property"> = 16380</em><a class="headerlink" href="#TM1py.Process.MAX_STATEMENTS" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.MAX_STATEMENTS
+__MAX_STATEMENTS__<em class="property"> = 16380`
 <dl class="staticmethod">
-<dt id="TM1py.Process.add_generated_string_to_code">
-<em class="property">static </em><code class="descname">add_generated_string_to_code</code><span class="sig-paren">(</span><em>code: str</em><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.Process.add_generated_string_to_code" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Process.add_parameter">
-<code class="descname">add_parameter</code><span class="sig-paren">(</span><em>name: str, prompt: str, value: Union[str, int, float], parameter_type: Optional[str] = None</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Process.add_parameter" title="Permalink to this definition">¶</a></dt>
-<dd><table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Parameters:
+## Process.add_generated_string_to_code
+<em class="property">static `__add_generated_string_to_code__(`code: str`) → str
+## Process.add_parameter
+__add_parameter__(`name: str, prompt: str, value: Union[str, int, float], parameter_type: Optional[str] = None`)
+<dd>## Parameters:
 |Parameter|Description|
 |---|---|
 |`name`||
 |`prompt`||
 |`value`||
 |`parameter_type`|introduced in TM1 11 REST API, therefor optional. if Not given type is derived from value|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
 
-<dl class="method">
-<dt id="TM1py.Process.add_variable">
-<code class="descname">add_variable</code><span class="sig-paren">(</span><em>name: str</em>, <em>variable_type: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Process.add_variable" title="Permalink to this definition">¶</a></dt>
-<dd><p>add variable to the process</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+
+## Process.add_variable
+__add_variable__(`name: str`, `variable_type: str`)
+**add variable to the process**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`name`|<ul>
 <li>|
-</ul>
 |
 |`variable_type`|‘String’ or ‘Numeric’|
-</ul>
-</td>
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body"><p class="first last"></p>
-</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
+## Returns: 
+
 
 <dl class="attribute">
-<dt id="TM1py.Process.body">
-<code class="descname">body</code><a class="headerlink" href="#TM1py.Process.body" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.body
+__body__
 <dl class="attribute">
-<dt id="TM1py.Process.data_procedure">
-<code class="descname">data_procedure</code><a class="headerlink" href="#TM1py.Process.data_procedure" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.data_procedure
+__data_procedure__
 <dl class="attribute">
-<dt id="TM1py.Process.datasource_ascii_decimal_separator">
-<code class="descname">datasource_ascii_decimal_separator</code><a class="headerlink" href="#TM1py.Process.datasource_ascii_decimal_separator" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.datasource_ascii_decimal_separator
+__datasource_ascii_decimal_separator__
 <dl class="attribute">
-<dt id="TM1py.Process.datasource_ascii_delimiter_char">
-<code class="descname">datasource_ascii_delimiter_char</code><a class="headerlink" href="#TM1py.Process.datasource_ascii_delimiter_char" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.datasource_ascii_delimiter_char
+__datasource_ascii_delimiter_char__
 <dl class="attribute">
-<dt id="TM1py.Process.datasource_ascii_delimiter_type">
-<code class="descname">datasource_ascii_delimiter_type</code><a class="headerlink" href="#TM1py.Process.datasource_ascii_delimiter_type" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.datasource_ascii_delimiter_type
+__datasource_ascii_delimiter_type__
 <dl class="attribute">
-<dt id="TM1py.Process.datasource_ascii_header_records">
-<code class="descname">datasource_ascii_header_records</code><a class="headerlink" href="#TM1py.Process.datasource_ascii_header_records" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.datasource_ascii_header_records
+__datasource_ascii_header_records__
 <dl class="attribute">
-<dt id="TM1py.Process.datasource_ascii_quote_character">
-<code class="descname">datasource_ascii_quote_character</code><a class="headerlink" href="#TM1py.Process.datasource_ascii_quote_character" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.datasource_ascii_quote_character
+__datasource_ascii_quote_character__
 <dl class="attribute">
-<dt id="TM1py.Process.datasource_ascii_thousand_separator">
-<code class="descname">datasource_ascii_thousand_separator</code><a class="headerlink" href="#TM1py.Process.datasource_ascii_thousand_separator" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.datasource_ascii_thousand_separator
+__datasource_ascii_thousand_separator__
 <dl class="attribute">
-<dt id="TM1py.Process.datasource_data_source_name_for_client">
-<code class="descname">datasource_data_source_name_for_client</code><a class="headerlink" href="#TM1py.Process.datasource_data_source_name_for_client" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.datasource_data_source_name_for_client
+__datasource_data_source_name_for_client__
 <dl class="attribute">
-<dt id="TM1py.Process.datasource_data_source_name_for_server">
-<code class="descname">datasource_data_source_name_for_server</code><a class="headerlink" href="#TM1py.Process.datasource_data_source_name_for_server" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.datasource_data_source_name_for_server
+__datasource_data_source_name_for_server__
 <dl class="attribute">
-<dt id="TM1py.Process.datasource_password">
-<code class="descname">datasource_password</code><a class="headerlink" href="#TM1py.Process.datasource_password" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.datasource_password
+__datasource_password__
 <dl class="attribute">
-<dt id="TM1py.Process.datasource_query">
-<code class="descname">datasource_query</code><a class="headerlink" href="#TM1py.Process.datasource_query" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.datasource_query
+__datasource_query__
 <dl class="attribute">
-<dt id="TM1py.Process.datasource_subset">
-<code class="descname">datasource_subset</code><a class="headerlink" href="#TM1py.Process.datasource_subset" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.datasource_subset
+__datasource_subset__
 <dl class="attribute">
-<dt id="TM1py.Process.datasource_type">
-<code class="descname">datasource_type</code><a class="headerlink" href="#TM1py.Process.datasource_type" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.datasource_type
+__datasource_type__
 <dl class="attribute">
-<dt id="TM1py.Process.datasource_user_name">
-<code class="descname">datasource_user_name</code><a class="headerlink" href="#TM1py.Process.datasource_user_name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.datasource_user_name
+__datasource_user_name__
 <dl class="attribute">
-<dt id="TM1py.Process.datasource_uses_unicode">
-<code class="descname">datasource_uses_unicode</code><a class="headerlink" href="#TM1py.Process.datasource_uses_unicode" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.datasource_uses_unicode
+__datasource_uses_unicode__
 <dl class="attribute">
-<dt id="TM1py.Process.datasource_view">
-<code class="descname">datasource_view</code><a class="headerlink" href="#TM1py.Process.datasource_view" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Process.drop_parameter_types">
-<code class="descname">drop_parameter_types</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Process.drop_parameter_types" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.datasource_view
+__datasource_view__
+## Process.drop_parameter_types
+__drop_parameter_types__()
 <dl class="attribute">
-<dt id="TM1py.Process.epilog_procedure">
-<code class="descname">epilog_procedure</code><a class="headerlink" href="#TM1py.Process.epilog_procedure" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.epilog_procedure
+__epilog_procedure__
 <dl class="classmethod">
-<dt id="TM1py.Process.from_dict">
-<em class="property">classmethod </em><code class="descname">from_dict</code><span class="sig-paren">(</span><em>process_as_dict: Dict[KT, VT]</em><span class="sig-paren">)</span> → TM1py.Objects.Process.Process<a class="headerlink" href="#TM1py.Process.from_dict" title="Permalink to this definition">¶</a></dt>
-<dd><table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Parameters:
+## Process.from_dict
+<em class="property">classmethod `__from_dict__(`process_as_dict: Dict[KT, VT]`) → TM1py.Objects.Process.Process
+<dd>## Parameters:
 |Parameter|Description|
 |---|---|
 |`process_as_dict`|Dictionary, process as dictionary|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">an instance of this class</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
+## Returns:</th><td class="field-body">an instance of this class
 <dl class="classmethod">
-<dt id="TM1py.Process.from_json">
-<em class="property">classmethod </em><code class="descname">from_json</code><span class="sig-paren">(</span><em>process_as_json: str</em><span class="sig-paren">)</span> → TM1py.Objects.Process.Process<a class="headerlink" href="#TM1py.Process.from_json" title="Permalink to this definition">¶</a></dt>
-<dd><table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Parameters:
+## Process.from_json
+<em class="property">classmethod `__from_json__(`process_as_json: str`) → TM1py.Objects.Process.Process
+<dd>## Parameters:
 |Parameter|Description|
 |---|---|
 |`process_as_json`|response of /api/v1/Processes(‘x’)?$expand=*|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">an instance of this class</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
+## Returns:</th><td class="field-body">an instance of this class
 <dl class="attribute">
-<dt id="TM1py.Process.has_security_access">
-<code class="descname">has_security_access</code><a class="headerlink" href="#TM1py.Process.has_security_access" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.has_security_access
+__has_security_access__
 <dl class="attribute">
-<dt id="TM1py.Process.metadata_procedure">
-<code class="descname">metadata_procedure</code><a class="headerlink" href="#TM1py.Process.metadata_procedure" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.metadata_procedure
+__metadata_procedure__
 <dl class="attribute">
-<dt id="TM1py.Process.name">
-<code class="descname">name</code><a class="headerlink" href="#TM1py.Process.name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.name
+__name__
 <dl class="attribute">
-<dt id="TM1py.Process.parameters">
-<code class="descname">parameters</code><a class="headerlink" href="#TM1py.Process.parameters" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.parameters
+__parameters__
 <dl class="attribute">
-<dt id="TM1py.Process.prolog_procedure">
-<code class="descname">prolog_procedure</code><a class="headerlink" href="#TM1py.Process.prolog_procedure" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Process.remove_parameter">
-<code class="descname">remove_parameter</code><span class="sig-paren">(</span><em>name: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Process.remove_parameter" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Process.remove_variable">
-<code class="descname">remove_variable</code><span class="sig-paren">(</span><em>name: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Process.remove_variable" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Process.prolog_procedure
+__prolog_procedure__
+## Process.remove_parameter
+__remove_parameter__(`name: str`)
+## Process.remove_variable
+__remove_variable__(`name: str`)
 <dl class="attribute">
-<dt id="TM1py.Process.variables">
-<code class="descname">variables</code><a class="headerlink" href="#TM1py.Process.variables" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## Process.variables
+__variables__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.Rules">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">Rules</code><span class="sig-paren">(</span><em>rules: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Rules" title="Permalink to this definition">¶</a></dt>
-<dd><p>Abstraction of Rules on a cube.</p>
+## Rules
+<em class="property">class `<code class="descclassname">TM1py.</code>__Rules__(`rules: str`)
+**Abstraction of Rules on a cube.**
 <dl class="docutils">
 <dt>rules_analytics</dt>
 <dd>A collection of rulestatements, where each statement is stored in uppercase without linebreaks.
 comments are not included.</dd>
 </dl>
 <dl class="attribute">
-<dt id="TM1py.Rules.KEYWORDS">
-<code class="descname">KEYWORDS</code><em class="property"> = ['SKIPCHECK', 'FEEDSTRINGS', 'UNDEFVALS', 'FEEDERS']</em><a class="headerlink" href="#TM1py.Rules.KEYWORDS" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Rules.KEYWORDS
+__KEYWORDS__<em class="property"> = ['SKIPCHECK', 'FEEDSTRINGS', 'UNDEFVALS', 'FEEDERS']`
 <dl class="attribute">
-<dt id="TM1py.Rules.feeder_statements">
-<code class="descname">feeder_statements</code><a class="headerlink" href="#TM1py.Rules.feeder_statements" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Rules.feeder_statements
+__feeder_statements__
 <dl class="attribute">
-<dt id="TM1py.Rules.feedstrings">
-<code class="descname">feedstrings</code><a class="headerlink" href="#TM1py.Rules.feedstrings" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Rules.feedstrings
+__feedstrings__
 <dl class="attribute">
-<dt id="TM1py.Rules.has_feeders">
-<code class="descname">has_feeders</code><a class="headerlink" href="#TM1py.Rules.has_feeders" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.Rules.init_analytics">
-<code class="descname">init_analytics</code><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Rules.init_analytics" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Rules.has_feeders
+__has_feeders__
+## Rules.init_analytics
+__init_analytics__()
 <dl class="attribute">
-<dt id="TM1py.Rules.rule_statements">
-<code class="descname">rule_statements</code><a class="headerlink" href="#TM1py.Rules.rule_statements" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Rules.rule_statements
+__rule_statements__
 <dl class="attribute">
-<dt id="TM1py.Rules.rules_analytics">
-<code class="descname">rules_analytics</code><a class="headerlink" href="#TM1py.Rules.rules_analytics" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Rules.rules_analytics
+__rules_analytics__
 <dl class="attribute">
-<dt id="TM1py.Rules.skipcheck">
-<code class="descname">skipcheck</code><a class="headerlink" href="#TM1py.Rules.skipcheck" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Rules.skipcheck
+__skipcheck__
 <dl class="attribute">
-<dt id="TM1py.Rules.text">
-<code class="descname">text</code><a class="headerlink" href="#TM1py.Rules.text" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Rules.text
+__text__
 <dl class="attribute">
-<dt id="TM1py.Rules.undefvals">
-<code class="descname">undefvals</code><a class="headerlink" href="#TM1py.Rules.undefvals" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## Rules.undefvals
+__undefvals__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.Sandbox">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">Sandbox</code><span class="sig-paren">(</span><em>name: str</em>, <em>include_in_sandbox_dimension: bool = True</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Sandbox" title="Permalink to this definition">¶</a></dt>
-<dd><p>Abstraction of a TM1 Sandbox</p>
+## Sandbox
+<em class="property">class `<code class="descclassname">TM1py.</code>__Sandbox__(`name: str`, `include_in_sandbox_dimension: bool = True`)
+**Abstraction of a TM1 Sandbox**
 <dl class="attribute">
-<dt id="TM1py.Sandbox.body">
-<code class="descname">body</code><a class="headerlink" href="#TM1py.Sandbox.body" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Sandbox.body
+__body__
 <dl class="classmethod">
-<dt id="TM1py.Sandbox.from_dict">
-<em class="property">classmethod </em><code class="descname">from_dict</code><span class="sig-paren">(</span><em>sandbox_as_dict: Dict[KT, VT]</em><span class="sig-paren">)</span> → TM1py.Objects.Sandbox.Sandbox<a class="headerlink" href="#TM1py.Sandbox.from_dict" title="Permalink to this definition">¶</a></dt>
-<dd><p>Alternative constructor</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Sandbox.from_dict
+<em class="property">classmethod `__from_dict__(`sandbox_as_dict: Dict[KT, VT]`) → TM1py.Objects.Sandbox.Sandbox
+**Alternative constructor**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`sandbox_as_dict`|user as dict|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">an instance of this class</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
+## Returns:</th><td class="field-body">an instance of this class
 <dl class="classmethod">
-<dt id="TM1py.Sandbox.from_json">
-<em class="property">classmethod </em><code class="descname">from_json</code><span class="sig-paren">(</span><em>sandbox_as_json: str</em><span class="sig-paren">)</span> → TM1py.Objects.Sandbox.Sandbox<a class="headerlink" href="#TM1py.Sandbox.from_json" title="Permalink to this definition">¶</a></dt>
-<dd><p>Alternative constructor</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Sandbox.from_json
+<em class="property">classmethod `__from_json__(`sandbox_as_json: str`) → TM1py.Objects.Sandbox.Sandbox
+**Alternative constructor**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`sandbox_as_json`|user as JSON string|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">sandbox, an instance of this class</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
+## Returns:</th><td class="field-body">sandbox, an instance of this class
 <dl class="attribute">
-<dt id="TM1py.Sandbox.include_in_sandbox_dimension">
-<code class="descname">include_in_sandbox_dimension</code><a class="headerlink" href="#TM1py.Sandbox.include_in_sandbox_dimension" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Sandbox.include_in_sandbox_dimension
+__include_in_sandbox_dimension__
 <dl class="attribute">
-<dt id="TM1py.Sandbox.name">
-<code class="descname">name</code><a class="headerlink" href="#TM1py.Sandbox.name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## Sandbox.name
+__name__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.Server">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">Server</code><span class="sig-paren">(</span><em>server_as_dict: Dict[KT, VT]</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Server" title="Permalink to this definition">¶</a></dt>
-<dd><p>Abstraction of the TM1 Server</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## Server
+<em class="property">class `<code class="descclassname">TM1py.</code>__Server__(`server_as_dict: Dict[KT, VT]`)
+**Abstraction of the TM1 Server**
 ## Notes:</th><td class="field-body">contains the information you get from <a class="reference external" href="http://localhost:5895/api/v1/Servers">http://localhost:5895/api/v1/Servers</a>
-no methods so far</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.Subset">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">Subset</code><span class="sig-paren">(</span><em>subset_name: str</em>, <em>dimension_name: str</em>, <em>hierarchy_name: str = None</em>, <em>alias: str = None</em>, <em>expression: str = None</em>, <em>elements: Iterable[str] = None</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Subset" title="Permalink to this definition">¶</a></dt>
-<dd><p>Abstraction of the TM1 Subset (dynamic and static)</p>
-<dl class="method">
-<dt id="TM1py.Subset.add_elements">
-<code class="descname">add_elements</code><span class="sig-paren">(</span><em>elements: Iterable[str]</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Subset.add_elements" title="Permalink to this definition">¶</a></dt>
+no methods so far
+## Subset
+<em class="property">class `<code class="descclassname">TM1py.</code>__Subset__(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = None`, `alias: str = None`, `expression: str = None`, `elements: Iterable[str] = None`)
+**Abstraction of the TM1 Subset (dynamic and static)**
+## Subset.add_elements
+__add_elements__(`elements: Iterable[str]`)
 <dd><p>add Elements to static subsets
-:Parameters:</p>
-<blockquote>
-<div><cite>elements</cite> : list of element names</div></blockquote>
-</dd></dl>
+## Parameters:
+<div><cite>elements</cite> : list of element names</blockquote>
 
 <dl class="attribute">
-<dt id="TM1py.Subset.alias">
-<code class="descname">alias</code><a class="headerlink" href="#TM1py.Subset.alias" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## Subset.alias
+__alias__
+<dl class="attribute">
+## Subset.body
+__body__
+**same logic here as in TM1 : when subset has expression its dynamic, otherwise static**
 
 <dl class="attribute">
-<dt id="TM1py.Subset.body">
-<code class="descname">body</code><a class="headerlink" href="#TM1py.Subset.body" title="Permalink to this definition">¶</a></dt>
-<dd><p>same logic here as in TM1 : when subset has expression its dynamic, otherwise static</p>
-</dd></dl>
+## Subset.body_as_dict
+__body_as_dict__
+**same logic here as in TM1 : when subset has expression its dynamic, otherwise static**
 
 <dl class="attribute">
-<dt id="TM1py.Subset.body_as_dict">
-<code class="descname">body_as_dict</code><a class="headerlink" href="#TM1py.Subset.body_as_dict" title="Permalink to this definition">¶</a></dt>
-<dd><p>same logic here as in TM1 : when subset has expression its dynamic, otherwise static</p>
-</dd></dl>
-
+## Subset.dimension_name
+__dimension_name__
 <dl class="attribute">
-<dt id="TM1py.Subset.dimension_name">
-<code class="descname">dimension_name</code><a class="headerlink" href="#TM1py.Subset.dimension_name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Subset.elements
+__elements__
 <dl class="attribute">
-<dt id="TM1py.Subset.elements">
-<code class="descname">elements</code><a class="headerlink" href="#TM1py.Subset.elements" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="attribute">
-<dt id="TM1py.Subset.expression">
-<code class="descname">expression</code><a class="headerlink" href="#TM1py.Subset.expression" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Subset.expression
+__expression__
 <dl class="classmethod">
-<dt id="TM1py.Subset.from_dict">
-<em class="property">classmethod </em><code class="descname">from_dict</code><span class="sig-paren">(</span><em>subset_as_dict: Dict[KT, VT]</em><span class="sig-paren">)</span> → TM1py.Objects.Subset.Subset<a class="headerlink" href="#TM1py.Subset.from_dict" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Subset.from_dict
+<em class="property">classmethod `__from_dict__(`subset_as_dict: Dict[KT, VT]`) → TM1py.Objects.Subset.Subset
 <dl class="classmethod">
-<dt id="TM1py.Subset.from_json">
-<em class="property">classmethod </em><code class="descname">from_json</code><span class="sig-paren">(</span><em>subset_as_json: str</em><span class="sig-paren">)</span> → TM1py.Objects.Subset.Subset<a class="headerlink" href="#TM1py.Subset.from_json" title="Permalink to this definition">¶</a></dt>
+## Subset.from_json
+<em class="property">classmethod `__from_json__(`subset_as_json: str`) → TM1py.Objects.Subset.Subset
 <dd><p>Alternative constructor
-:Parameters:</p>
-<blockquote>
+## Parameters:
 <div><dl class="docutils">
-<dt><cite>subset_as_json</cite> <span class="classifier-delimiter">:</span> <span class="classifier">string, JSON</span></dt>
+<dt><cite>subset_as_json</cite> <span class="classifier-delimiter">: <span class="classifier">string, JSON</dt>
 <dd>representation of Subset as specified in CSDL</dd>
 </dl>
-</div></blockquote>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
-## Returns:</th><td class="field-body"><cite>Subset</cite> : an instance of this class</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
+</blockquote>
+## Returns:</th><td class="field-body"><cite>Subset</cite> : an instance of this class
 <dl class="attribute">
-<dt id="TM1py.Subset.hierarchy_name">
-<code class="descname">hierarchy_name</code><a class="headerlink" href="#TM1py.Subset.hierarchy_name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Subset.hierarchy_name
+__hierarchy_name__
 <dl class="attribute">
-<dt id="TM1py.Subset.is_dynamic">
-<code class="descname">is_dynamic</code><a class="headerlink" href="#TM1py.Subset.is_dynamic" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Subset.is_dynamic
+__is_dynamic__
 <dl class="attribute">
-<dt id="TM1py.Subset.is_static">
-<code class="descname">is_static</code><a class="headerlink" href="#TM1py.Subset.is_static" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Subset.is_static
+__is_static__
 <dl class="attribute">
-<dt id="TM1py.Subset.name">
-<code class="descname">name</code><a class="headerlink" href="#TM1py.Subset.name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Subset.name
+__name__
 <dl class="attribute">
-<dt id="TM1py.Subset.type">
-<code class="descname">type</code><a class="headerlink" href="#TM1py.Subset.type" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## Subset.type
+__type__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.User">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">User</code><span class="sig-paren">(</span><em>name: str, groups: Iterable[str], friendly_name: Optional[str] = None, password: Optional[str] = None, user_type: Union[TM1py.Objects.User.UserType, str] = None, enabled: bool = None</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.User" title="Permalink to this definition">¶</a></dt>
-<dd><p>Abstraction of a TM1 User</p>
-<dl class="method">
-<dt id="TM1py.User.add_group">
-<code class="descname">add_group</code><span class="sig-paren">(</span><em>group_name: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.User.add_group" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## User
+<em class="property">class `<code class="descclassname">TM1py.</code>__User__(`name: str, groups: Iterable[str], friendly_name: Optional[str] = None, password: Optional[str] = None, user_type: Union[TM1py.Objects.User.UserType, str] = None, enabled: bool = None`)
+**Abstraction of a TM1 User**
+## User.add_group
+__add_group__(`group_name: str`)
 <dl class="attribute">
-<dt id="TM1py.User.body">
-<code class="descname">body</code><a class="headerlink" href="#TM1py.User.body" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.User.construct_body">
-<code class="descname">construct_body</code><span class="sig-paren">(</span><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.User.construct_body" title="Permalink to this definition">¶</a></dt>
+## User.body
+__body__
+## User.construct_body
+__construct_body__() → str
 <dd><p>construct body (json) from the class attributes
 :return: String, TM1 JSON representation of a user</p>
-</dd></dl>
 
 <dl class="attribute">
-<dt id="TM1py.User.enabled">
-<code class="descname">enabled</code><a class="headerlink" href="#TM1py.User.enabled" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## User.enabled
+__enabled__
 <dl class="attribute">
-<dt id="TM1py.User.friendly_name">
-<code class="descname">friendly_name</code><a class="headerlink" href="#TM1py.User.friendly_name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## User.friendly_name
+__friendly_name__
 <dl class="classmethod">
-<dt id="TM1py.User.from_dict">
-<em class="property">classmethod </em><code class="descname">from_dict</code><span class="sig-paren">(</span><em>user_as_dict: Dict[KT, VT]</em><span class="sig-paren">)</span> → TM1py.Objects.User.User<a class="headerlink" href="#TM1py.User.from_dict" title="Permalink to this definition">¶</a></dt>
-<dd><p>Alternative constructor</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## User.from_dict
+<em class="property">classmethod `__from_dict__(`user_as_dict: Dict[KT, VT]`) → TM1py.Objects.User.User
+**Alternative constructor**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`user_as_dict`|user as dict|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">user, an instance of this class</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
+## Returns:</th><td class="field-body">user, an instance of this class
 <dl class="classmethod">
-<dt id="TM1py.User.from_json">
-<em class="property">classmethod </em><code class="descname">from_json</code><span class="sig-paren">(</span><em>user_as_json: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.User.from_json" title="Permalink to this definition">¶</a></dt>
-<dd><p>Alternative constructor</p>
-<table class="docutils field-list" frame="void" rules="none">
-<colgroup><col class="field-name">
-<col class="field-body">
-</colgroup><tbody valign="top">
+## User.from_json
+<em class="property">classmethod `__from_json__(`user_as_json: str`)
+**Alternative constructor**
 ## Parameters:
 |Parameter|Description|
 |---|---|
 |`user_as_json`|user as JSON string|
-</tr>
-<tr class="field-even field"><th class="field-name">Returns:</th><td class="field-body">user, an instance of this class</td>
-</tr>
-</tbody>
-</table>
-</dd></dl>
-
+## Returns:</th><td class="field-body">user, an instance of this class
 <dl class="attribute">
-<dt id="TM1py.User.groups">
-<code class="descname">groups</code><a class="headerlink" href="#TM1py.User.groups" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## User.groups
+__groups__
 <dl class="attribute">
-<dt id="TM1py.User.is_admin">
-<code class="descname">is_admin</code><a class="headerlink" href="#TM1py.User.is_admin" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## User.is_admin
+__is_admin__
 <dl class="attribute">
-<dt id="TM1py.User.name">
-<code class="descname">name</code><a class="headerlink" href="#TM1py.User.name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## User.name
+__name__
 <dl class="attribute">
-<dt id="TM1py.User.password">
-<code class="descname">password</code><a class="headerlink" href="#TM1py.User.password" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="method">
-<dt id="TM1py.User.remove_group">
-<code class="descname">remove_group</code><span class="sig-paren">(</span><em>group_name: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.User.remove_group" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## User.password
+__password__
+## User.remove_group
+__remove_group__(`group_name: str`)
 <dl class="attribute">
-<dt id="TM1py.User.user_type">
-<code class="descname">user_type</code><a class="headerlink" href="#TM1py.User.user_type" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## User.user_type
+__user_type__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.View">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">View</code><span class="sig-paren">(</span><em>cube: str</em>, <em>name: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.View" title="Permalink to this definition">¶</a></dt>
+## View
+<em class="property">class `<code class="descclassname">TM1py.</code>__View__(`cube: str`, `name: str`)
 <dd><p>Abstraction of TM1 View
 serves as a parentclass for TM1py.Objects.MDXView and TM1py.Objects.NativeView</p>
-<dl class="method">
-<dt id="TM1py.View.body">
-<code class="descname">body</code><span class="sig-paren">(</span><span class="sig-paren">)</span> → str<a class="headerlink" href="#TM1py.View.body" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## View.body
+__body__() → str
 <dl class="attribute">
-<dt id="TM1py.View.cube">
-<code class="descname">cube</code><a class="headerlink" href="#TM1py.View.cube" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## View.cube
+__cube__
 <dl class="attribute">
-<dt id="TM1py.View.mdx">
-<code class="descname">mdx</code><a class="headerlink" href="#TM1py.View.mdx" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## View.mdx
+__mdx__
 <dl class="attribute">
-<dt id="TM1py.View.name">
-<code class="descname">name</code><a class="headerlink" href="#TM1py.View.name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## View.name
+__name__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.ViewAxisSelection">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">ViewAxisSelection</code><span class="sig-paren">(</span><em>dimension_name: str, subset: Union[TM1py.Objects.Subset.Subset, TM1py.Objects.Subset.AnonymousSubset]</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ViewAxisSelection" title="Permalink to this definition">¶</a></dt>
-<dd><p>Describes what is selected in a dimension on an axis. Can be a Registered Subset or an Anonymous Subset</p>
+## ViewAxisSelection
+<em class="property">class `<code class="descclassname">TM1py.</code>__ViewAxisSelection__(`dimension_name: str, subset: Union[TM1py.Objects.Subset.Subset, TM1py.Objects.Subset.AnonymousSubset]`)
+**Describes what is selected in a dimension on an axis. Can be a Registered Subset or an Anonymous Subset**
 <dl class="attribute">
-<dt id="TM1py.ViewAxisSelection.body">
-<code class="descname">body</code><a class="headerlink" href="#TM1py.ViewAxisSelection.body" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ViewAxisSelection.body
+__body__
 <dl class="attribute">
-<dt id="TM1py.ViewAxisSelection.body_as_dict">
-<code class="descname">body_as_dict</code><a class="headerlink" href="#TM1py.ViewAxisSelection.body_as_dict" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ViewAxisSelection.body_as_dict
+__body_as_dict__
 <dl class="attribute">
-<dt id="TM1py.ViewAxisSelection.dimension_name">
-<code class="descname">dimension_name</code><a class="headerlink" href="#TM1py.ViewAxisSelection.dimension_name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ViewAxisSelection.dimension_name
+__dimension_name__
 <dl class="attribute">
-<dt id="TM1py.ViewAxisSelection.hierarchy_name">
-<code class="descname">hierarchy_name</code><a class="headerlink" href="#TM1py.ViewAxisSelection.hierarchy_name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ViewAxisSelection.hierarchy_name
+__hierarchy_name__
 <dl class="attribute">
-<dt id="TM1py.ViewAxisSelection.subset">
-<code class="descname">subset</code><a class="headerlink" href="#TM1py.ViewAxisSelection.subset" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## ViewAxisSelection.subset
+__subset__
 
-</dd></dl>
-
-<dl class="class">
-<dt id="TM1py.ViewTitleSelection">
-<em class="property">class </em><code class="descclassname">TM1py.</code><code class="descname">ViewTitleSelection</code><span class="sig-paren">(</span><em>dimension_name: str, subset: Union[TM1py.Objects.Subset.AnonymousSubset, TM1py.Objects.Subset.Subset], selected: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.ViewTitleSelection" title="Permalink to this definition">¶</a></dt>
+## ViewTitleSelection
+<em class="property">class `<code class="descclassname">TM1py.</code>__ViewTitleSelection__(`dimension_name: str, subset: Union[TM1py.Objects.Subset.AnonymousSubset, TM1py.Objects.Subset.Subset], selected: str`)
 <dd><p>Describes what is selected in a dimension on the view title.
 Can be a Registered Subset or an Anonymous Subset</p>
 <dl class="attribute">
-<dt id="TM1py.ViewTitleSelection.body">
-<code class="descname">body</code><a class="headerlink" href="#TM1py.ViewTitleSelection.body" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ViewTitleSelection.body
+__body__
 <dl class="attribute">
-<dt id="TM1py.ViewTitleSelection.dimension_name">
-<code class="descname">dimension_name</code><a class="headerlink" href="#TM1py.ViewTitleSelection.dimension_name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ViewTitleSelection.dimension_name
+__dimension_name__
 <dl class="attribute">
-<dt id="TM1py.ViewTitleSelection.hierarchy_name">
-<code class="descname">hierarchy_name</code><a class="headerlink" href="#TM1py.ViewTitleSelection.hierarchy_name" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ViewTitleSelection.hierarchy_name
+__hierarchy_name__
 <dl class="attribute">
-<dt id="TM1py.ViewTitleSelection.selected">
-<code class="descname">selected</code><a class="headerlink" href="#TM1py.ViewTitleSelection.selected" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## ViewTitleSelection.selected
+__selected__
 <dl class="attribute">
-<dt id="TM1py.ViewTitleSelection.subset">
-<code class="descname">subset</code><a class="headerlink" href="#TM1py.ViewTitleSelection.subset" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## ViewTitleSelection.subset
+__subset__
 
-</dd></dl>
 
-</div>
 <div class="section" id="exceptions">
-<h2>Exceptions<a class="headerlink" href="#exceptions" title="Permalink to this headline">¶</a></h2>
-<dl class="class">
-<dt id="TM1py.Exceptions.Exceptions.TM1pyTimeout">
-<em class="property">class </em><code class="descclassname">TM1py.Exceptions.Exceptions.</code><code class="descname">TM1pyTimeout</code><span class="sig-paren">(</span><em>method: str</em>, <em>url: str</em>, <em>timeout: float</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Exceptions.Exceptions.TM1pyTimeout" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="class">
-<dt id="TM1py.Exceptions.Exceptions.TM1pyVersionException">
-<em class="property">class </em><code class="descclassname">TM1py.Exceptions.Exceptions.</code><code class="descname">TM1pyVersionException</code><span class="sig-paren">(</span><em>function: str</em>, <em>required_version</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Exceptions.Exceptions.TM1pyVersionException" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="class">
-<dt id="TM1py.Exceptions.Exceptions.TM1pyNotAdminException">
-<em class="property">class </em><code class="descclassname">TM1py.Exceptions.Exceptions.</code><code class="descname">TM1pyNotAdminException</code><span class="sig-paren">(</span><em>function: str</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Exceptions.Exceptions.TM1pyNotAdminException" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="class">
-<dt id="TM1py.Exceptions.Exceptions.TM1pyRestException">
-<em class="property">class </em><code class="descclassname">TM1py.Exceptions.Exceptions.</code><code class="descname">TM1pyRestException</code><span class="sig-paren">(</span><em>response: str, status_code: int, reason: str, headers: Mapping[KT, VT_co]</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Exceptions.Exceptions.TM1pyRestException" title="Permalink to this definition">¶</a></dt>
-<dd><p>Exception for failing REST operations</p>
+## Exceptions
+## Exceptions.Exceptions.TM1pyTimeout
+<em class="property">class `<code class="descclassname">TM1py.Exceptions.Exceptions.</code>__TM1pyTimeout__(`method: str`, `url: str`, `timeout: float`)
+## Exceptions.Exceptions.TM1pyVersionException
+<em class="property">class `<code class="descclassname">TM1py.Exceptions.Exceptions.</code>__TM1pyVersionException__(`function: str`, `required_version`)
+## Exceptions.Exceptions.TM1pyNotAdminException
+<em class="property">class `<code class="descclassname">TM1py.Exceptions.Exceptions.</code>__TM1pyNotAdminException__(`function: str`)
+## Exceptions.Exceptions.TM1pyRestException
+<em class="property">class `<code class="descclassname">TM1py.Exceptions.Exceptions.</code>__TM1pyRestException__(`response: str, status_code: int, reason: str, headers: Mapping[KT, VT_co]`)
+**Exception for failing REST operations**
 <dl class="attribute">
-<dt id="TM1py.Exceptions.Exceptions.TM1pyRestException.headers">
-<code class="descname">headers</code><a class="headerlink" href="#TM1py.Exceptions.Exceptions.TM1pyRestException.headers" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Exceptions.Exceptions.TM1pyRestException.headers
+__headers__
 <dl class="attribute">
-<dt id="TM1py.Exceptions.Exceptions.TM1pyRestException.reason">
-<code class="descname">reason</code><a class="headerlink" href="#TM1py.Exceptions.Exceptions.TM1pyRestException.reason" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Exceptions.Exceptions.TM1pyRestException.reason
+__reason__
 <dl class="attribute">
-<dt id="TM1py.Exceptions.Exceptions.TM1pyRestException.response">
-<code class="descname">response</code><a class="headerlink" href="#TM1py.Exceptions.Exceptions.TM1pyRestException.response" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
+## Exceptions.Exceptions.TM1pyRestException.response
+__response__
 <dl class="attribute">
-<dt id="TM1py.Exceptions.Exceptions.TM1pyRestException.status_code">
-<code class="descname">status_code</code><a class="headerlink" href="#TM1py.Exceptions.Exceptions.TM1pyRestException.status_code" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
+## Exceptions.Exceptions.TM1pyRestException.status_code
+__status_code__
 
-</dd></dl>
+## Exceptions.Exceptions.TM1pyException
+<em class="property">class `<code class="descclassname">TM1py.Exceptions.Exceptions.</code>__TM1pyException__(`message`)
+**The default exception for TM1py**
 
-<dl class="class">
-<dt id="TM1py.Exceptions.Exceptions.TM1pyException">
-<em class="property">class </em><code class="descclassname">TM1py.Exceptions.Exceptions.</code><code class="descname">TM1pyException</code><span class="sig-paren">(</span><em>message</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Exceptions.Exceptions.TM1pyException" title="Permalink to this definition">¶</a></dt>
-<dd><p>The default exception for TM1py</p>
-</dd></dl>
+## Exceptions.Exceptions.TM1pyWriteFailureException
+<em class="property">class `<code class="descclassname">TM1py.Exceptions.Exceptions.</code>__TM1pyWriteFailureException__(`statuses: List[str], error_log_files: List[str]`)
+## Exceptions.Exceptions.TM1pyWritePartialFailureException
+<em class="property">class `<code class="descclassname">TM1py.Exceptions.Exceptions.</code>__TM1pyWritePartialFailureException__(`statuses: List[str], error_log_files: List[str], attempts: int`)
 
-<dl class="class">
-<dt id="TM1py.Exceptions.Exceptions.TM1pyWriteFailureException">
-<em class="property">class </em><code class="descclassname">TM1py.Exceptions.Exceptions.</code><code class="descname">TM1pyWriteFailureException</code><span class="sig-paren">(</span><em>statuses: List[str], error_log_files: List[str]</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Exceptions.Exceptions.TM1pyWriteFailureException" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-<dl class="class">
-<dt id="TM1py.Exceptions.Exceptions.TM1pyWritePartialFailureException">
-<em class="property">class </em><code class="descclassname">TM1py.Exceptions.Exceptions.</code><code class="descname">TM1pyWritePartialFailureException</code><span class="sig-paren">(</span><em>statuses: List[str], error_log_files: List[str], attempts: int</em><span class="sig-paren">)</span><a class="headerlink" href="#TM1py.Exceptions.Exceptions.TM1pyWritePartialFailureException" title="Permalink to this definition">¶</a></dt>
-<dd></dd></dl>
-
-</div>
-</div>
