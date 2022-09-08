@@ -1,7 +1,8 @@
 # Сервисы TM1
 [`AnnotationService`](AnnotationService)  
 [`ApplicationService`](ApplicationService)  
-[`CellService`](CellService)  
+## CellService  
+[`.cells.write`](.cells.write)  
 [`ChoreService`](ChoreService)  
 [`CubeService`](CubeService)  
 [`DimensionService`](DimensionService)  
