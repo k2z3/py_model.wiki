@@ -2263,7 +2263,7 @@ class TM1py.GitService(`rest: TM1py.Services.RestService.RestService`)
 
 **Service to interact with GIT**
 ## GitService.COMMON_PARAMETERS
-COMMON_PARAMETERS = {'author': 'Author', 'branch': 'Branch', 'config': 'Config', 'email': 'Email', 'force': 'Force', 'message': 'Message', 'new_branch': 'NewBranch', 'passphrase': 'Passphrase', 'password': 'Password', 'private_key': 'PrivateKey', 'public_key': 'PublicKey', 'username': 'Username'}`
+COMMON_PARAMETERS = {'author': 'Author', 'branch': 'Branch', 'config': 'Config', 'email': 'Email', 'force': 'Force', 'message': 'Message', 'new_branch': 'NewBranch', 'passphrase': 'Passphrase', 'password': 'Password', 'private_key': 'PrivateKey', 'public_key': 'PublicKey', 'username': 'Username'}
 
 ## GitService.git_execute_plan
 git_execute_plan(`plan_id: str`, `**kwargs`) → requests.models.Response
@@ -2367,7 +2367,7 @@ class TM1py.HierarchyService(`rest: TM1py.Services.RestService.RestService`)
 
 **Service to handle Object Updates for TM1 Hierarchies**
 ## HierarchyService.EDGES_WORKAROUND_VERSIONS
-EDGES_WORKAROUND_VERSIONS = ('11.0.002', '11.0.003', '11.1.000')`
+EDGES_WORKAROUND_VERSIONS = ('11.0.002', '11.0.003', '11.1.000')
 
 ## HierarchyService.add_edges
 add_edges(`dimension_name: str, hierarchy_name: str = None, edges: Dict[Tuple[str, str], int] = None, **kwargs`) → requests.models.Response
@@ -2932,7 +2932,7 @@ GET(`url: str`, `data: Union[str`, `bytes] = ''`, `headers: Dict[KT`, `VT] = Non
 Returns: response object  
 
 ## RestService.HEADERS
-HEADERS = {'Accept': 'application/json;odata.metadata=none,text/plain', 'Connection': 'keep-alive', 'Content-Type': 'application/json; odata.streaming=true; charset=utf-8', 'TM1-SessionContext': 'TM1py', 'User-Agent': 'TM1py'}`
+HEADERS = {'Accept': 'application/json;odata.metadata=none,text/plain', 'Connection': 'keep-alive', 'Content-Type': 'application/json; odata.streaming=true; charset=utf-8', 'TM1-SessionContext': 'TM1py', 'User-Agent': 'TM1py'}
 
 ## RestService.PATCH
 PATCH(`url: str, data: Union[str, bytes], headers: Dict[KT, VT] = None, timeout: float = None, **kwargs`)
@@ -2999,7 +2999,7 @@ cancel_async_operation(`async_id: str`, `**kwargs`)
 cancel_running_operation()
 
 ## RestService.disable_http_warnings
-static `disable_http_warnings()
+static disable_http_warnings()
 
 ## RestService.get_http_header
 get_http_header(`key: str`) → str
@@ -3828,10 +3828,10 @@ class TM1py.Chore(`name: str, start_time: TM1py.Objects.ChoreStartTime.ChoreStar
 
 **Abstraction of TM1 Chore**
 ## Chore.MULTIPLE_COMMIT
-MULTIPLE_COMMIT = 'MultipleCommit'`
+MULTIPLE_COMMIT = 'MultipleCommit'
 
 ## Chore.SINGLE_COMMIT
-SINGLE_COMMIT = 'SingleCommit'`
+SINGLE_COMMIT = 'SingleCommit'
 
 ## Chore.activate
 activate()
@@ -4070,20 +4070,20 @@ class TM1py.Element(`name, element_type: Union[TM1py.Objects.Element.Element.Typ
 
 **Abstraction of TM1 Element**
 ## Element.ELEMENT_ATTRIBUTES_PREFIX
-ELEMENT_ATTRIBUTES_PREFIX = '}ElementAttributes_'`
+ELEMENT_ATTRIBUTES_PREFIX = '}ElementAttributes_'
 
 ## Element.Types
 class Types
 
 **An enumeration.**
 ## Element.Types.CONSOLIDATED
-CONSOLIDATED = 3`
+CONSOLIDATED = 3
 
 ## Element.Types.NUMERIC
-NUMERIC = 1`
+NUMERIC = 1
 
 ## Element.Types.STRING
-STRING = 2`
+STRING = 2
 
 
 ## Element.body
@@ -4120,13 +4120,13 @@ class Types
 
 **An enumeration.**
 ## ElementAttribute.Types.ALIAS
-ALIAS = 3`
+ALIAS = 3
 
 ## ElementAttribute.Types.NUMERIC
-NUMERIC = 1`
+NUMERIC = 1
 
 ## ElementAttribute.Types.STRING
-STRING = 2`
+STRING = 2
 
 
 ## ElementAttribute.attribute_type
@@ -4487,16 +4487,16 @@ class TM1py.Process(`name: str`, `has_security_access: Optional[bool] = False`, 
 **Abstraction of a TM1 Process.**
 IMPORTANT. doesn’t work with Processes that were generated through the Wizard  
 ## Process.AUTO_GENERATED_STATEMENTS
-AUTO_GENERATED_STATEMENTS = '#****Begin: Generated Statements***\r\n#****End: Generated Statements****\r\n'`
+AUTO_GENERATED_STATEMENTS = '#****Begin: Generated Statements***\r\n#****End: Generated Statements****\r\n'
 
 ## Process.BEGIN_GENERATED_STATEMENTS
-BEGIN_GENERATED_STATEMENTS = '#****Begin: Generated Statements***'`
+BEGIN_GENERATED_STATEMENTS = '#****Begin: Generated Statements***'
 
 ## Process.END_GENERATED_STATEMENTS
-END_GENERATED_STATEMENTS = '#****End: Generated Statements****'`
+END_GENERATED_STATEMENTS = '#****End: Generated Statements****'
 
 ## Process.MAX_STATEMENTS
-MAX_STATEMENTS = 16380`
+MAX_STATEMENTS = 16380
 
 ## Process.add_generated_string_to_code
 static `add_generated_string_to_code(`code: str`) → str
@@ -4634,7 +4634,7 @@ class TM1py.Rules(`rules: str`)
 rules_analytics
 A collection of rulestatements, where each statement is stored in uppercase without linebreaks.
 comments are not included.## Rules.KEYWORDS
-KEYWORDS = ['SKIPCHECK', 'FEEDSTRINGS', 'UNDEFVALS', 'FEEDERS']`
+KEYWORDS = ['SKIPCHECK', 'FEEDSTRINGS', 'UNDEFVALS', 'FEEDERS']
 
 ## Rules.feeder_statements
 feeder_statements
