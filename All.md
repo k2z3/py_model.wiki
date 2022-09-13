@@ -389,7 +389,7 @@ execute_mdx_dataframe(`mdx: str`, `top: int = None`, `skip: int = None`, `skip_z
 
 **Optimized for performance. Get Pandas DataFrame from MDX Query.**
 Takes all arguments from the pandas.read_csv method:
-<a class="reference external" href="https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html">https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html</a>  
+[https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html)  
 |Parameter|Description|
 |---|---|
 |`mdx`|Valid MDX Query|
@@ -665,7 +665,7 @@ execute_view_dataframe(`cube_name: str`, `view_name: str`, `private: bool = Fals
 Context dimensions are omitted in the resulting Dataframe !
 Cells with Zero/null are omitted !  
 Takes all arguments from the pandas.read_csv method:
-<a class="reference external" href="https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html">https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html</a>  
+[https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html](https://pandas.pydata.org/pandas-docs/stable/reference/api/pandas.read_csv.html)  
 |Parameter|Description|
 |---|---|
 |`cube_name`|String, name of the cube|
@@ -2502,7 +2502,8 @@ update(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`) → List[requ
 1. Update Hierarchy
 2. Update Element-Attributes  
 Function caters for Bug with Edge Creation:
-<a class="reference external" href="https://www.ibm.com/developerworks/community/forums/html/topic?id=75f2b99e-6961-4c71-9364-1d5e1e083eff">https://www.ibm.com/developerworks/community/forums/html/topic?id=75f2b99e-6961-4c71-9364-1d5e1e083eff</a>  
+[https://www.ibm.com/developerworks/community/forums/html/topic?id=75f2b99e-6961-4c71-9364-1d5e1e083eff](https://www.ibm.com/developerworks/community/forums/html/topic?id=75f2b99e-6961-4c71-9364-1d5e1e083eff)  
+
 |Parameter|Description|
 |---|---|
 |`hierarchy`|instance of TM1py.Hierarchy|
@@ -2720,6 +2721,7 @@ Only suited for Deb and one-off uses, don’t incorporate into dataframe lambda 
 |---|---|
 |`formula`|a valid tm1 variable formula (no double quotes, no equals sign, semicolon optional)
 Returns: string result from formula
+
 ## ProcessService.execute
 execute(`process_name: str`, `parameters: Dict[KT`, `VT] = None`, `timeout: float = None`, `cancel_at_timeout: bool = False`, `**kwargs`) → requests.models.Response
 
@@ -2889,20 +2891,17 @@ class TM1py.RestService(`**kwargs`)
 
 **Low level communication with TM1 instance through HTTP.**
 Allows to execute HTTP Methods  
-
-|GET|
-|POST|
-|PATCH|
-|DELETE|
-
+- GET  
+- POST  
+- PATCH  
+- DELETE  
 
 Takes Care of
-
-|Encodings|
-|TM1 User-Login|
-|HTTP Headers|
-|HTTP Session Management|
-|Response Handling|
+- Encodings  
+- TM1 User-Login  
+- HTTP Headers  
+- HTTP Session Management  
+- Response Handling  
 Based on requests module  
 
 ## RestService.DELETE
@@ -3654,7 +3653,8 @@ exists(`cube_name: str`, `view_name: str`, `private: bool = None`, `**kwargs`)
 |`cube_name`|string, name of the cube|
 |`view_name`|string, name of the view|
 |`private`|boolean, if None: check for private and public|
-:return boolean tuple  
+Returns:  
+boolean tuple  
 
 ## ViewService.get
 get(`cube_name: str`, `view_name: str`, `private: bool = False`, `**kwargs`) → TM1py.Objects.View.View
@@ -3744,15 +3744,16 @@ Returns:
 
 
 
-
 ## TM1 Objects
 ## Annotation
 class TM1py.Annotation(`comment_value: str, object_name: str, dimensional_context: Iterable[str], comment_type: str = 'ANNOTATION', annotation_id: str = None, text: str = '', creator: str = None, created: str = None, last_updated_by: str = None, last_updated: str = None`)
 
 **Abtraction of TM1 Annotation**
+
 ## Notes:
-|Class complete, functional and tested.|
-|doesn’t cover Attachments though|
+- Class complete, functional and tested.  
+- doesn’t cover Attachments though  
+
 ## Annotation.body
 body
 
@@ -3793,6 +3794,7 @@ last_updated_by
 move(`dimension_order: Iterable[str], dimension: str, target_element: str, source_element: str = None`)
 
 **Move annotation on given dimension from source_element to target_element**
+
 |Parameter|Description|
 |---|---|
 |`dimension_order`|List, order of the dimensions in the cube|
@@ -3802,13 +3804,11 @@ move(`dimension_order: Iterable[str], dimension: str, target_element: str, sourc
 
 Returns:  
 
-
 ## Annotation.object_name
 object_name
 
 ## Annotation.text
 text
-
 
 ## Application
 class TM1py.Application(`path: str, name: str, application_type: Union[TM1py.Objects.Application.ApplicationTypes, str]`)
@@ -3821,7 +3821,6 @@ body
 
 ## Application.body_as_dict
 body_as_dict
-
 
 ## Chore
 class TM1py.Chore(`name: str, start_time: TM1py.Objects.ChoreStartTime.ChoreStartTime, dst_sensitivity: bool, active: bool, execution_mode: str, frequency: TM1py.Objects.ChoreFrequency.ChoreFrequency, tasks: Iterable[TM1py.Objects.ChoreTask.ChoreTask]`)
@@ -3884,6 +3883,7 @@ from_json(`chore_as_json: str`) → TM1py.Objects.Chore.Chore
 |`chore_as_json`|string, JSON. Response of /api/v1/Chores(‘x’)/Tasks?$expand=*|
 
 Returns: Chore, an instance of this class
+
 ## Chore.name
 name
 
@@ -3896,11 +3896,11 @@ start_time
 ## Chore.tasks
 tasks
 
-
 ## ChoreFrequency
 class TM1py.ChoreFrequency(`days: Union[str, int], hours: Union[str, int], minutes: Union[str, int], seconds: Union[str, int]`)
 
 **Utility class to handle time representation fore Chore Frequency**
+
 ## ChoreFrequency.days
 days
 
@@ -3919,11 +3919,11 @@ minutes
 ## ChoreFrequency.seconds
 seconds
 
-
 ## ChoreStartTime
 class TM1py.ChoreStartTime(`year: int`, `month: int`, `day: int`, `hour: int`, `minute: int`, `second: int`, `tz: str = None`)
 
 **Utility class to handle time representation for Chore Start Time**
+
 ## ChoreStartTime.add
 add(`days: int = 0`, `hours: int = 0`, `minutes: int = 0`, `seconds: int = 0`)
 
@@ -3942,18 +3942,17 @@ start_time_string
 ## ChoreStartTime.subtract
 subtract(`days: int = 0`, `hours: int = 0`, `minutes: int = 0`, `seconds: int = 0`)
 
-
 ## ChoreTask
 class TM1py.ChoreTask(`step: int, process_name: str, parameters: List[Dict[str, str]]`)
 
 **Abstraction of a Chore Task**
-A Chore task always conistst of
-- The step integer ID: it’s order in the execution plan.  
+A Chore task always conists of
+|Parameter|Description|
+|---|---|
+|step|integer ID: it’s order in the execution plan. 1 to n, where n is the last Process in the Chore
+|process_name|The name of the process to execute|
+|parameters|The parameters for the process|
 
-1 to n, where n is the last Process in the Chore
-
-|The name of the process to execute|
-|The parameters for the process|
 ## ChoreTask.body
 body
 
@@ -4222,19 +4221,23 @@ class TM1py.Hierarchy(`name: str`, `dimension_name: str`, `elements: Optional[It
 **Abstraction of TM1 Hierarchy**
 Requires reference to a Dimension  
 Elements modeled as a Dictionary where key is the element name and value an instance of TM1py.Element
+```
 {  
 
 ‘US’: instance of TM1py.Element,
 ‘CN’: instance of TM1py.Element,
 ‘AU’: instance of TM1py.Element
 }  
+```
 ElementAttributes of type TM1py.Objects.ElementAttribute  
 Edges are represented as a TM1py.Utils.CaseAndSpaceInsensitiveTupleDict: 
+```
 {  
 
 (parent1, component1) : 10,
 (parent1, component2) : 30
 }  
+```
 Subsets is list of type TM1py.Subset  
 ## Hierarchy.add_component
 add_component(`parent_name: str`, `component_name: str`, `weight: int`)
@@ -4520,9 +4523,7 @@ add_variable(`name: str`, `variable_type: str`)
 **add variable to the process**
 |Parameter|Description|
 |---|---|
-|`name`|
-||
-|
+|`name`||
 |`variable_type`|‘String’ or ‘Numeric’|
 
 Returns:  
@@ -4701,7 +4702,7 @@ class TM1py.Server(`server_as_dict: Dict[KT, VT]`)
 
 **Abstraction of the TM1 Server**
 ## Notes:
-contains the information you get from <a class="reference external" href="http://localhost:5895/api/v1/Servers">http://localhost:5895/api/v1/Servers</a>
+contains the information you get from [http://localhost:5895/api/v1/Servers](http://localhost:5895/api/v1/Servers)
 no methods so far
 ## Subset
 class TM1py.Subset(`subset_name: str`, `dimension_name: str`, `hierarchy_name: str = None`, `alias: str = None`, `expression: str = None`, `elements: Iterable[str] = None`)
@@ -4881,6 +4882,7 @@ selected
 
 ## ViewTitleSelection.subset
 subset
+
 
 
 
