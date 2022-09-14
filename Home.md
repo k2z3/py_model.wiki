@@ -717,6 +717,7 @@ ViewTitleSelection.dimension_name
 ViewTitleSelection.hierarchy_name  
 ViewTitleSelection.selected  
 ViewTitleSelection.subset  
+# [Exceptions](Exceptions)  
 Exceptions.Exceptions.TM1pyTimeout  
 Exceptions.Exceptions.TM1pyVersionException  
 Exceptions.Exceptions.TM1pyNotAdminException  
