@@ -51,7 +51,7 @@ PATCH(`url: str, data: Union[str, bytes], headers: Dict[KT, VT] = None, timeout:
 **PATCH request against the TM1 instance**
 |Parameter|Description|
 |---|---|
-|`url: String, for instance `|/api/v1/Dimensions(‘plan_business_unit’)|
+|`url`|String, for instance `|/api/v1/Dimensions(‘plan_business_unit’)`|
 |`data`|the payload|
 |`headers`|custom headers|
 |`timeout`|Number of seconds that the client will wait to receive the first byte.|
