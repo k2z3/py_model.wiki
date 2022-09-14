@@ -210,7 +210,7 @@ ElementService.hierarchy_exists
 ElementService.remove_edge  
 ElementService.update  
   
-# GitService  
+# [GitService](GitService)  
 GitService.COMMON_PARAMETERS  
 GitService.git_execute_plan  
 GitService.git_get_plans  
@@ -223,7 +223,7 @@ GitService.tm1project_delete
 GitService.tm1project_get  
 GitService.tm1project_put  
   
-# HierarchyService  
+# [HierarchyService](HierarchyService)  
 HierarchyService.EDGES_WORKAROUND_VERSIONS  
 HierarchyService.add_edges  
 HierarchyService.add_element_attributes  
@@ -243,7 +243,7 @@ HierarchyService.update_default_member
 HierarchyService.update_element_attributes  
 HierarchyService.update_or_create  
   
-# MonitoringService  
+# [MonitoringService](MonitoringService)  
 MonitoringService.cancel_all_running_threads  
 MonitoringService.cancel_thread  
 MonitoringService.close_all_sessions  
@@ -258,12 +258,12 @@ MonitoringService.get_sessions
 MonitoringService.get_threads  
 MonitoringService.user_is_active  
   
-# PowerBiService  
+# [PowerBiService](PowerBiService)  
 PowerBiService.execute_mdx  
 PowerBiService.execute_view  
 PowerBiService.get_member_properties  
   
-# ProcessService  
+# [ProcessService](ProcessService)  
 ProcessService.compile  
 ProcessService.compile_process  
 ProcessService.create  
@@ -295,7 +295,7 @@ ProcessService.search_string_in_name
 ProcessService.update  
 ProcessService.update_or_create  
   
-# RestService  
+# [RestService](RestService)  
 RestService.DELETE  
 RestService.GET  
 RestService.HEADERS  
@@ -325,7 +325,7 @@ RestService.verify_response
 RestService.version  
 RestService.wait_time_generator  
   
-# SandboxService  
+# [SandboxService](SandboxService)  
 SandboxService.create  
 SandboxService.delete  
 SandboxService.exists  
@@ -337,7 +337,7 @@ SandboxService.publish
 SandboxService.reset  
 SandboxService.update  
   
-# SecurityService  
+# [SecurityService](SecurityService)  
 SecurityService.add_user_to_groups  
 SecurityService.create_group  
 SecurityService.create_user  
@@ -362,7 +362,7 @@ SecurityService.update_user
 SecurityService.update_user_password  
 SecurityService.user_exists  
   
-# ServerService  
+# [ServerService](ServerService)  
 ServerService.activate_audit_log  
 ServerService.deactivate_audit_log  
 ServerService.execute_audit_log_delta_request  
@@ -389,7 +389,7 @@ ServerService.update_static_configuration
 ServerService.utc_localize_time  
 ServerService.write_to_message_log  
   
-# SubsetService  
+# [SubsetService](SubsetService)  
 SubsetService.create  
 SubsetService.delete  
 SubsetService.delete_elements_from_static_subset  
@@ -401,7 +401,7 @@ SubsetService.make_static
 SubsetService.update  
 SubsetService.update_or_create  
   
-# TM1Service  
+# [TM1Service](TM1Service)  
 TM1Service.connection  
 TM1Service.logout  
 TM1Service.re_authenticate  
@@ -410,7 +410,7 @@ TM1Service.save_to_file
 TM1Service.version  
 TM1Service.whoami  
   
-# ViewService  
+# [ViewService](ViewService)  
 ViewService.create  
 ViewService.delete  
 ViewService.exists  
@@ -423,7 +423,7 @@ ViewService.search_subset_in_native_views
 ViewService.update  
 ViewService.update_or_create  
   
-# Annotation  
+# [Annotation](Annotation)  
 Annotation.body  
 Annotation.body_as_dict  
 Annotation.comment_value  
@@ -437,12 +437,12 @@ Annotation.last_updated_by
 Annotation.move  
 Annotation.object_name  
 Annotation.text  
-# Application  
+# [Application](Application)  
 Application.application_id  
 Application.body  
 Application.body_as_dict  
   
-# Chore  
+# [Chore](Chore)  
 Chore.MULTIPLE_COMMIT  
 Chore.SINGLE_COMMIT  
 Chore.activate  
@@ -462,14 +462,14 @@ Chore.reschedule
 Chore.start_time  
 Chore.tasks  
   
-# ChoreFrequency  
+# [ChoreFrequency](ChoreFrequency)  
 ChoreFrequency.days  
 ChoreFrequency.frequency_string  
 ChoreFrequency.from_string  
 ChoreFrequency.hours  
 ChoreFrequency.minutes  
 ChoreFrequency.seconds  
-# ChoreStartTime  
+# [ChoreStartTime](ChoreStartTime)  
 ChoreStartTime.add  
 ChoreStartTime.datetime  
 ChoreStartTime.from_string  
@@ -477,7 +477,7 @@ ChoreStartTime.set_time
 ChoreStartTime.start_time_string  
 ChoreStartTime.subtract  
   
-# ChoreTask  
+# [ChoreTask](ChoreTask)  
 ChoreTask.body  
 ChoreTask.body_as_dict  
 ChoreTask.from_dict  
@@ -485,7 +485,7 @@ ChoreTask.parameters
 ChoreTask.process_name  
 ChoreTask.step  
   
-# Cube  
+# [Cube](Cube)  
 Cube.body  
 Cube.dimensions  
 Cube.feedstrings  
@@ -497,7 +497,7 @@ Cube.rules
 Cube.skipcheck  
 Cube.undefvals  
   
-# Dimension  
+# [Dimension](Dimension)  
 Dimension.add_hierarchy  
 Dimension.body  
 Dimension.body_as_dict  
@@ -511,7 +511,8 @@ Dimension.hierarchy_names
 Dimension.name  
 Dimension.remove_hierarchy  
 Dimension.unique_name  
-# Element  
+
+# [Element](Element)  
 Element.ELEMENT_ATTRIBUTES_PREFIX  
 Element.Types  
 Element.Types.CONSOLIDATED  
@@ -525,7 +526,7 @@ Element.from_dict
 Element.index  
 Element.name  
 Element.unique_name  
-# ElementAttribute  
+# [ElementAttribute](ElementAttribute)  
 ElementAttribute.Types  
 ElementAttribute.Types.ALIAS  
 ElementAttribute.Types.NUMERIC  
@@ -536,7 +537,7 @@ ElementAttribute.body_as_dict
 ElementAttribute.from_dict  
 ElementAttribute.from_json  
 ElementAttribute.name  
-# Git  
+# [Git](Git)  
 Git.config  
 Git.deployed_commit  
 Git.deployment  
@@ -544,19 +545,19 @@ Git.force
 Git.from_dict  
 Git.remote  
 Git.url  
-# GitCommit  
+# [GitCommit](GitCommit)  
 GitCommit.author  
 GitCommit.commit_id  
 GitCommit.summary  
-# GitPlan  
+# [GitPlan](GitPlan)  
 GitPlan.branch  
 GitPlan.force  
 GitPlan.plan_id  
-# GitRemote  
+# [GitRemote](GitRemote)  
 GitRemote.branches  
 GitRemote.connected  
 GitRemote.tags  
-# Hierarchy  
+# [Hierarchy](Hierarchy)  
 Hierarchy.add_component  
 Hierarchy.add_edge  
 Hierarchy.add_element  
@@ -586,7 +587,7 @@ Hierarchy.remove_element_attribute
 Hierarchy.subsets  
 Hierarchy.update_edge  
 Hierarchy.update_element  
-# MDXView  
+# [MDXView](MDXView)  
 MDXView.MDX  
 MDXView.body  
 MDXView.construct_body  
@@ -594,7 +595,7 @@ MDXView.from_dict
 MDXView.from_json  
 MDXView.mdx  
 MDXView.substitute_title  
-# NativeView  
+# [NativeView](NativeView)  
 NativeView.MDX  
 NativeView.add_column  
 NativeView.add_row  
@@ -615,7 +616,7 @@ NativeView.suppress_empty_cells
 NativeView.suppress_empty_columns  
 NativeView.suppress_empty_rows  
 NativeView.titles  
-# Process  
+# [Process](Process)  
 Process.AUTO_GENERATED_STATEMENTS  
 Process.BEGIN_GENERATED_STATEMENTS  
 Process.END_GENERATED_STATEMENTS  
@@ -652,7 +653,7 @@ Process.prolog_procedure
 Process.remove_parameter  
 Process.remove_variable  
 Process.variables  
-# Rules  
+# [Rules](Rules)  
 Rules.KEYWORDS  
 Rules.feeder_statements  
 Rules.feedstrings  
@@ -663,14 +664,14 @@ Rules.rules_analytics
 Rules.skipcheck  
 Rules.text  
 Rules.undefvals  
-# Sandbox  
+# [Sandbox](Sandbox)  
 Sandbox.body  
 Sandbox.from_dict  
 Sandbox.from_json  
 Sandbox.include_in_sandbox_dimension  
 Sandbox.name  
-# Server  
-# Subset  
+# [Server](Server)  
+# [Subset](Subset)  
 Subset.add_elements  
 Subset.alias  
 Subset.body  
@@ -685,7 +686,7 @@ Subset.is_dynamic
 Subset.is_static  
 Subset.name  
 Subset.type  
-# User  
+# [User](User)  
 User.add_group  
 User.body  
 User.construct_body  
@@ -699,18 +700,18 @@ User.name
 User.password  
 User.remove_group  
 User.user_type  
-# View  
+# [View](View)  
 View.body  
 View.cube  
 View.mdx  
 View.name  
-# ViewAxisSelection  
+# [ViewAxisSelection](ViewAxisSelection)  
 ViewAxisSelection.body  
 ViewAxisSelection.body_as_dict  
 ViewAxisSelection.dimension_name  
 ViewAxisSelection.hierarchy_name  
 ViewAxisSelection.subset  
-# ViewTitleSelection  
+# [ViewTitleSelection](ViewTitleSelection)  
 ViewTitleSelection.body  
 ViewTitleSelection.dimension_name  
 ViewTitleSelection.hierarchy_name  
@@ -733,7 +734,7 @@ Exceptions.Exceptions.TM1pyWritePartialFailureException
 # Сервисы TM1
 [`AnnotationService`](AnnotationService)  
 [`ApplicationService`](ApplicationService)  
-## CellService  
+## [CellService](CellService)  
 [`.cells.write`](.cells.write)  
 [`ChoreService`](ChoreService)  
 [`CubeService`](CubeService)  
