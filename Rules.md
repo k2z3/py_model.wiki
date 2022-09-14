@@ -3,9 +3,11 @@ class TM1py.Rules(`rules: str`)
 
 **Abstraction of Rules on a cube.**
 
-rules_analytics
+## rules_analytics
 A collection of rulestatements, where each statement is stored in uppercase without linebreaks.
-comments are not included.## Rules.KEYWORDS
+comments are not included.
+
+## Rules.KEYWORDS
 KEYWORDS = ['SKIPCHECK', 'FEEDSTRINGS', 'UNDEFVALS', 'FEEDERS']
 
 ## Rules.feeder_statements
