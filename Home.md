@@ -1,13 +1,12 @@
-  
-# AnnotationService  
+# [AnnotationService](AnnotationService)  
 AnnotationService.create  
 AnnotationService.create_many  
 AnnotationService.delete  
 AnnotationService.get  
 AnnotationService.get_all  
 AnnotationService.update  
-  
-# ApplicationService  
+
+# [ApplicationService](ApplicationService)  
 ApplicationService.create  
 ApplicationService.create_document_from_file  
 ApplicationService.delete  
