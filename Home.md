@@ -18,7 +18,7 @@ ApplicationService.update
 ApplicationService.update_document_from_file  
 ApplicationService.update_or_create_document_from_file  
   
-# CellService  
+# [CellService](CellService)  
 CellService.activate_transactionlog  
 CellService.begin_changeset  
 CellService.check_cell_feeders  
@@ -98,7 +98,7 @@ CellService.write_value
 CellService.write_values  
 CellService.write_values_through_cellset  
   
-# ChoreService  
+# [ChoreService](ChoreService)  
 ChoreService.activate  
 ChoreService.create  
 ChoreService.deactivate  
@@ -115,7 +115,7 @@ ChoreService.update
 ChoreService.update_or_create  
 ChoreService.zfill_two  
   
-# CubeService  
+# [CubeService](CubeService)  
 CubeService.check_rules  
 CubeService.create  
 CubeService.delete  
@@ -144,7 +144,7 @@ CubeService.update
 CubeService.update_or_create  
 CubeService.update_storage_dimension_order  
   
-# DimensionService  
+# [DimensionService](DimensionService)  
 DimensionService.create  
 DimensionService.create_element_attributes_through_ti  
 DimensionService.delete  
@@ -156,7 +156,7 @@ DimensionService.get_number_of_dimensions
 DimensionService.update  
 DimensionService.update_or_create  
   
-# ElementService  
+# [ElementService](ElementService)  
 ElementService.add_edges  
 ElementService.add_element_attributes  
 ElementService.add_elements  
