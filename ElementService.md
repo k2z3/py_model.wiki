@@ -93,26 +93,19 @@ and ‘TM1DrillDownMember’ for users without admin permissions
 element_is_parent(`dimension_name: str`, `hierarchy_name: str`, `parent_name: str`, `element_name: str`) → bool
 
 **Element is Parent**
-:Note, unlike the related function in TM1 (ELISPAR or ElementIsParent), this function will return False
-:if an invalid element is passed;
-:but will raise an exception if an invalid dimension, or hierarchy is passed  
+Note, unlike the related function in TM1 (ELISPAR or ElementIsParent), this function will return False if an invalid element is passed, but will raise an exception if an invalid dimension, or hierarchy is passed  
 
 ## ElementService.execute_set_mdx
 execute_set_mdx(`mdx: str`, `top_records: Optional[int] = None`, `member_properties: Optional[Iterable[str]] = ('Name'`, `'Weight')`, `parent_properties: Optional[Iterable[str]] = ('Name'`, `'UniqueName')`, `element_properties: Optional[Iterable[str]] = ('Type'`, `'Level')`, `**kwargs`) → List[T]
 
-**:method to execute an MDX statement against a dimension**
+**Method to execute an MDX statement against a dimension**
 |Parameter|Description|
 |---|---|
 |`mdx`|valid dimension mdx statement|
-|`top_records: number of records to return, default`|all elements no limit|
-|`member_properties`|list of member properties (e.g., Name, UniqueName, Type, Weight, Attributes/Color)|
-to return, will always return the Name property
-|`parent_properties`|list of parent properties (e.g., Name, UniqueName, Type, Weight, Attributes/Color)  |
-to return, can be None or empty
-|Parameter|Description|
-|---|---|
-|`element_properties`|list of element properties (e.g., Name, UniqueName, Type, Level, Index,|
-Attributes/Color) to return, can be empty
+|`top_records`|number of records to return, default all elements no limit|
+|`member_properties`|list of member properties (e.g., Name, UniqueName, Type, Weight, Attributes/Color) to return, will always return the Name property|
+|`parent_properties`|list of parent properties (e.g., Name, UniqueName, Type, Weight, Attributes/Color) to return, can be None or empty|
+|`element_properties`|list of element properties (e.g., Name, UniqueName, Type, Level, Index, Attributes/Color) to return, can be empty|
 Returns: dictionary of members, unique names, weights, types, and parents  
 
 ## ElementService.exists
@@ -302,7 +295,6 @@ get_leaves_under_consolidation(`dimension_name: str`, `hierarchy_name: str`, `co
 
 Returns:  
 
-
 ## ElementService.get_level_names
 get_level_names(`dimension_name: str`, `hierarchy_name: str`, `descending: bool = True`, `**kwargs`) → List[str]
 
@@ -379,3 +371,4 @@ Returns:
 
 ## ElementService.update
 update(`dimension_name: str`, `hierarchy_name: str`, `element: TM1py.Objects.Element.Element`, `**kwargs`) → requests.models.Response
+
