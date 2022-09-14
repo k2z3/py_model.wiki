@@ -58,10 +58,8 @@ git_push(`message: str`, `author: str`, `email: str`, `branch: str = None`, `new
 |`message`|Commit message|
 |`author`|Name of commit author|
 |`email`|Email of commit author|
-|`branch`|The branch which last commit will be used as parent commit for new branch.|
-Must be empty if GIT repo is empty
-|`new_branch`|If specified, creates a new branch and pushes the commit onto it. If not specified,|
-pushes to the branch specified in “Branch”
+|`branch`|The branch which last commit will be used as parent commit for new branch. Must be empty if GIT repo is empty|
+|`new_branch`|If specified, creates a new branch and pushes the commit onto it. If not specified, pushes to the branch specified in “Branch”|
 |`force`|A flag passed in for evaluating preconditions|
 |`username`|GIT username|
 |`password`|GIT password|
@@ -80,7 +78,7 @@ git_status(`username: str = None`, `password: str = None`, `public_key: str = No
 |`password`|GIT password|
 |`public_key`|SSH public key, available from PAA V2.0.9.4|
 |`private_key`|SSH private key, available from PAA V2.0.9.4|
-|`passphrase`|Passphrase for decrypting private key, if set  |
+|`passphrase`|Passphrase for decrypting private key, if set|
 
 ## GitService.git_uninit
 git_uninit(`force: bool = False`, `**kwargs`)
@@ -100,4 +98,3 @@ tm1project_get() → TM1py.Objects.GitProject.TM1Project
 
 ## GitService.tm1project_put
 tm1project_put(`tm1_project: TM1py.Objects.GitProject.TM1Project`) → requests.models.Response
-
