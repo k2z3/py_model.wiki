@@ -1082,7 +1082,7 @@ Spreading through spreading shortcuts is not supported!
 |`use_ti`|Use unbound process to write. Requires admin permissions. causes massive performance improvement.|
 |`use_changeset`|Enable ChangesetID: True or False|
 |`precision`|max precision when writhing through unbound process. Necessary when dealing with large numbers to avoid “number too long” TI syntax error.|
-|`skip_non_updateable skip cells that are not updateable (e.g. rule derived or consolidated)`||
+|`skip_non_updateable`|skip cells that are not updateable (e.g. rule derived or consolidated)|
 |`measure_dimension_elements`|dictionary of measure elements and their types to improve performance when use_ti is True. When all written values are numeric you can pass a default dict with default key ‘Numeric’|
 
 Returns: changeset or None  
@@ -1125,7 +1125,7 @@ Column names are not relevant.
 |`use_ti`||
 |`use_changeset: Enable ChangesetID`|True or False|
 |`precision`|max precision when writhing through unbound process.Necessary when dealing with large numbers to avoid “number too long” TI syntax error.|
-|`skip_non_updateable skip cells that are not updateable (e.g. rule derived or consolidated)`||
+|`skip_non_updateable`|skip cells that are not updateable (e.g. rule derived or consolidated)|
 |`measure_dimension_elements`|dictionary of measure elements and their types to improve performance when use_ti is True. When all written values are numeric you can pass a default dict with default key ‘Numeric’|
 |sum_numeric_duplicates|Aggregate numerical values for duplicated intersections|
 
@@ -1167,7 +1167,7 @@ write_through_unbound_process(`cube_name: str, cellset_as_dict: Dict[KT, VT], in
 |`increment`|increment or update cell values|
 |`sandbox_name`|str|
 |`precision`|max precision when writhing through unbound process.|
-|`skip_non_updateable skip cells that are not updateable (e.g. rule derived or consolidated)`||
+|`skip_non_updateable`|skip cells that are not updateable (e.g. rule derived or consolidated)|
 |`measure_dimension_elements`|pass dictionary of measure elements and their types to improve performance. When all written values are numeric you can pass a defaultdict with default key: ‘Numeric’|
 |`is_attribute_cube bool or None`||
 |`kwargs`||
