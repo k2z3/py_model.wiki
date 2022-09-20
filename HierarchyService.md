@@ -1,110 +1,179 @@
-## Hierarchy
-class TM1py.Hierarchy(`name: str`, `dimension_name: str`, `elements: Optional[Iterable[Element]] = None`, `element_attributes: Optional[Iterable[ElementAttribute]] = None`, `edges: Optional[Dict] = None`, `subsets: Optional[Iterable[str]] = None`, `structure: Optional[int] = None`, `default_member: Optional[str] = None`)
+## HierarchyService
+class TM1py.HierarchyService(`rest: TM1py.Services.RestService.RestService`)
 
-**Abstraction of TM1 Hierarchy**
-Requires reference to a Dimension  
-Elements modeled as a Dictionary where key is the element name and value an instance of TM1py.Element
-```
-{  
+**Service to handle Object Updates for TM1 Hierarchies**
+## HierarchyService.EDGES_WORKAROUND_VERSIONS
+EDGES_WORKAROUND_VERSIONS = ('11.0.002', '11.0.003', '11.1.000')
 
-‘US’: instance of TM1py.Element,
-‘CN’: instance of TM1py.Element,
-‘AU’: instance of TM1py.Element
-}  
-```
-ElementAttributes of type TM1py.Objects.ElementAttribute  
-Edges are represented as a TM1py.Utils.CaseAndSpaceInsensitiveTupleDict: 
-```
-{  
+## HierarchyService.add_edges
+add_edges(`dimension_name: str, hierarchy_name: str = None, edges: Dict[Tuple[str, str], int] = None, **kwargs`) → requests.models.Response
 
-(parent1, component1) : 10,
-(parent1, component2) : 30
-}  
-```
-Subsets is list of type TM1py.Subset  
-## Hierarchy.add_component
-add_component(`parent_name: str`, `component_name: str`, `weight: int`)
+**Add Edges to hierarchy. Fails if one edge already exists.**
+|Parameter|Description|
+|---|---|
+|`dimension_name`||
+|`hierarchy_name`||
+|`edges`||
 
-## Hierarchy.add_edge
-add_edge(`parent: str`, `component: str`, `weight: int`)
+Returns:  
 
-## Hierarchy.add_element
-add_element(`element_name: str, element_type: Union[str, TM1py.Objects.Element.Element.Types]`)
 
-## Hierarchy.add_element_attribute
-add_element_attribute(`name: str`, `attribute_type: str`)
+## HierarchyService.add_element_attributes
+add_element_attributes(`dimension_name: str, hierarchy_name: str, element_attributes: List[TM1py.Objects.ElementAttribute.ElementAttribute], **kwargs`)
 
-## Hierarchy.balanced
-balanced
+**Add element attributes to hierarchy. Fails if one element attribute already exists.**
+|Parameter|Description|
+|---|---|
+|`dimension_name`||
+|`hierarchy_name`||
+|`element_attributes`||
 
-## Hierarchy.body
-body
+Returns:  
 
-## Hierarchy.body_as_dict
-body_as_dict
 
-## Hierarchy.contains_element
-contains_element(`element_name: str`) → bool
+## HierarchyService.add_elements
+add_elements(`dimension_name: str, hierarchy_name: str, elements: List[TM1py.Objects.Element.Element], **kwargs`)
 
-## Hierarchy.default_member
-default_member
+**Add elements to hierarchy. Fails if one element already exists.**
+|Parameter|Description|
+|---|---|
+|`dimension_name`||
+|`hierarchy_name`||
+|`elements`||
 
-## Hierarchy.dimension_name
-dimension_name
+Returns:  
 
-## Hierarchy.edges
-edges
 
-## Hierarchy.element_attributes
-element_attributes
+## HierarchyService.create
+create(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`)
 
-## Hierarchy.elements
-elements
+**Create a hierarchy in an existing dimension**
+|Parameter|Description|
+|---|---|
+|`hierarchy`||
 
-## Hierarchy.from_dict
-from_dict(`hierarchy_as_dict: Dict[KT, VT], dimension_name: str = None`) → TM1py.Objects.Hierarchy.Hierarchy
+Returns: 
+## HierarchyService.delete
+delete(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → requests.models.Response
 
-## Hierarchy.get_ancestors
-get_ancestors(`element_name: str`, `recursive: bool = False`) → Set[TM1py.Objects.Element.Element]
+## HierarchyService.exists
+exists(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → bool
 
-## Hierarchy.get_descendant_edges
-get_descendant_edges(`element_name: str`, `recursive: bool = False`) → Dict[KT, VT]
+|Parameter|Description|
+|---|---|
+|`dimension_name`||
+|`hierarchy_name`||
 
-## Hierarchy.get_descendants
-get_descendants(`element_name: str`, `recursive: bool = False`, `leaves_only=False`) → Set[TM1py.Objects.Element.Element]
+Returns:  
 
-## Hierarchy.get_element
-get_element(`element_name: str`) → TM1py.Objects.Element.Element
 
-## Hierarchy.name
-name
+## HierarchyService.get
+get(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → TM1py.Objects.Hierarchy.Hierarchy
 
-## Hierarchy.remove_all_edges
-remove_all_edges()
+**get hierarchy**
+|Parameter|Description|
+|---|---|
+|`dimension_name`|name of the dimension|
+|`hierarchy_name`|name of the hierarchy|
 
-## Hierarchy.remove_all_elements
-remove_all_elements()
+Returns:  
 
-## Hierarchy.remove_edge
-remove_edge(`parent: str`, `component: str`)
 
-## Hierarchy.remove_edges
-remove_edges(`edges: Iterable[Tuple[str, str]]`)
+## HierarchyService.get_all_names
+get_all_names(`dimension_name: str`, `**kwargs`) → List[str]
 
-## Hierarchy.remove_edges_related_to_element
-remove_edges_related_to_element(`element_name: str`)
+**get all names of existing Hierarchies in a dimension**
+|Parameter|Description|
+|---|---|
+|`dimension_name`||
 
-## Hierarchy.remove_element
-remove_element(`element_name: str`)
+Returns: 
+## HierarchyService.get_default_member
+get_default_member(`dimension_name: str`, `hierarchy_name: str = None`, `**kwargs`) → Optional[str]
 
-## Hierarchy.remove_element_attribute
-remove_element_attribute(`name: str`)
+**Get the defined default_member for a Hierarchy.**
+Will return the element with index 1, if default member is not specified explicitly in }HierarchyProperty Cube  
+|Parameter|Description|
+|---|---|
+|`dimension_name`||
+|`hierarchy_name`||
 
-## Hierarchy.subsets
-subsets
+Returns:  
+String, name of Member
 
-## Hierarchy.update_edge
-update_edge(`parent: str`, `component: str`, `weight: int`)
+## HierarchyService.get_hierarchy_summary
+get_hierarchy_summary(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`) → Dict[str, int]
 
-## Hierarchy.update_element
-update_element(`element_name: str, element_type: Union[str, TM1py.Objects.Element.Element.Types]`)
+## HierarchyService.is_balanced
+is_balanced(`dimension_name: str`, `hierarchy_name: str`, `**kwargs`)
+
+**Check if hierarchy is balanced**
+|Parameter|Description|
+|---|---|
+|`dimension_name`||
+|`hierarchy_name`||
+
+Returns:  
+
+
+## HierarchyService.remove_all_edges
+remove_all_edges(`dimension_name: str`, `hierarchy_name: str = None`, `**kwargs`) → requests.models.Response
+
+## HierarchyService.remove_edges_under_consolidation
+remove_edges_under_consolidation(`dimension_name: str`, `hierarchy_name: str`, `consolidation_element: str`, `**kwargs`) → List[requests.models.Response]
+
+|Parameter|Description|
+|---|---|
+|`dimension_name`|Name of the dimension|
+|`hierarchy_name`|Name of the hierarchy|
+|`consolidation_element`|Name of the Consolidated element|
+
+Returns:  
+response
+
+## HierarchyService.update
+update(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`) → List[requests.models.Response]
+
+**update a hierarchy. It’s a two step process: **
+1. Update Hierarchy
+2. Update Element-Attributes  
+Function caters for Bug with Edge Creation:
+[https://www.ibm.com/developerworks/community/forums/html/topic?id=75f2b99e-6961-4c71-9364-1d5e1e083eff](https://www.ibm.com/developerworks/community/forums/html/topic?id=75f2b99e-6961-4c71-9364-1d5e1e083eff)  
+
+|Parameter|Description|
+|---|---|
+|`hierarchy`|instance of TM1py.Hierarchy|
+
+Returns: list of responses
+## HierarchyService.update_default_member
+update_default_member(`dimension_name: str`, `hierarchy_name: str = None`, `member_name: str = ''`, `**kwargs`) → requests.models.Response
+
+**Update the default member of a hierarchy.**
+Currently implemented through TI, since TM1 API does not supports default member updates yet.  
+|Parameter|Description|
+|---|---|
+|`dimension_name`||
+|`hierarchy_name`||
+|`member_name`||
+
+Returns:  
+
+
+## HierarchyService.update_element_attributes
+update_element_attributes(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`)
+
+**Update the elementattributes of a hierarchy**
+|Parameter|Description|
+|---|---|
+|`hierarchy`|Instance of TM1py.Hierarchy|
+
+Returns: 
+## HierarchyService.update_or_create
+update_or_create(`hierarchy: TM1py.Objects.Hierarchy.Hierarchy`, `**kwargs`)
+
+**update if exists else create**
+|Parameter|Description|
+|---|---|
+|`Hierarchy`||
+
+Returns: 

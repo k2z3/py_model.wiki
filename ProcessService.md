@@ -1,141 +1,248 @@
-## Process
-class TM1py.Process(`name: str`, `has_security_access: Optional[bool] = False`, `ui_data: str = 'CubeAction=1511x0cDataAction=1503x0cCubeLogChanges=0x0c'`, `parameters: Iterable[T_co] = None`, `variables: Iterable[T_co] = None`, `variables_ui_data: Iterable[T_co] = None`, `prolog_procedure: str = ''`, `metadata_procedure: str = ''`, `data_procedure: str = ''`, `epilog_procedure: str = ''`, `datasource_type: str = 'None'`, `datasource_ascii_decimal_separator: str = '.'`, `datasource_ascii_delimiter_char: str = ';'`, `datasource_ascii_delimiter_type: str = 'Character'`, `datasource_ascii_header_records: int = 1`, `datasource_ascii_quote_character: str = ''`, `datasource_ascii_thousand_separator: str = '`, `'`, `datasource_data_source_name_for_client: str = ''`, `datasource_data_source_name_for_server: str = ''`, `datasource_password: str = ''`, `datasource_user_name: str = ''`, `datasource_query: str = ''`, `datasource_uses_unicode: bool = True`, `datasource_view: str = ''`, `datasource_subset: str = ''`)
+## ProcessService
+class TM1py.ProcessService(`rest: TM1py.Services.RestService.RestService`)
 
-**Abstraction of a TM1 Process.**
-IMPORTANT. doesn’t work with Processes that were generated through the Wizard  
-## Process.AUTO_GENERATED_STATEMENTS
-AUTO_GENERATED_STATEMENTS = '#****Begin: Generated Statements***\r\n#****End: Generated Statements****\r\n'
+**Service to handle Object Updates for TI Processes**
+## ProcessService.compile
+compile(`name: str`, `**kwargs`) → List[T]
 
-## Process.BEGIN_GENERATED_STATEMENTS
-BEGIN_GENERATED_STATEMENTS = '#****Begin: Generated Statements***'
-
-## Process.END_GENERATED_STATEMENTS
-END_GENERATED_STATEMENTS = '#****End: Generated Statements****'
-
-## Process.MAX_STATEMENTS
-MAX_STATEMENTS = 16380
-
-## Process.add_generated_string_to_code
-static `add_generated_string_to_code(`code: str`) → str
-
-## Process.add_parameter
-add_parameter(`name: str, prompt: str, value: Union[str, int, float], parameter_type: Optional[str] = None`)
-
+**Compile a Process. Return List of Syntax errors.**
 |Parameter|Description|
 |---|---|
 |`name`||
-|`prompt`||
-|`value`||
-|`parameter_type`|introduced in TM1 11 REST API, therefor optional. if Not given type is derived from value|
+
+Returns: 
+## ProcessService.compile_process
+compile_process(`process: TM1py.Objects.Process.Process`, `**kwargs`) → List[T]
+
+**Compile a Process. Return List of Syntax errors.**
+|Parameter|Description|
+|---|---|
+|`process`||
+
+Returns: 
+## ProcessService.create
+create(`process: TM1py.Objects.Process.Process`, `**kwargs`) → requests.models.Response
+
+**Create a new process on TM1 Server**
+|Parameter|Description|
+|---|---|
+|`process`|Instance of TM1py.Process class|
+
+Returns: Response
+## ProcessService.debug_add_breakpoint
+debug_add_breakpoint(`debug_id: str`, `break_point: TM1py.Objects.ProcessDebugBreakpoint.ProcessDebugBreakpoint`, `**kwargs`) → requests.models.Response
+
+## ProcessService.debug_continue
+debug_continue(`debug_id: str`, `**kwargs`) → Dict[KT, VT]
+
+## ProcessService.debug_get_breakpoints
+debug_get_breakpoints(`debug_id: str`, `**kwargs`) → List[T]
+
+## ProcessService.debug_get_variable_values
+debug_get_variable_values(`debug_id: str`, `**kwargs`) → Dict[KT, VT]
+
+## ProcessService.debug_process
+debug_process(`process_name: str`, `timeout: float = None`, `**kwargs`) → Dict[KT, VT]
+
+## ProcessService.debug_remove_breakpoint
+debug_remove_breakpoint(`debug_id: str`, `breakpoint_id: int`, `**kwargs`) → requests.models.Response
+
+## ProcessService.debug_step_out
+debug_step_out(`debug_id: str`, `**kwargs`) → Dict[KT, VT]
+
+**Resumes execution and runs until next breakpoint or current process has finished.**
+
+## ProcessService.debug_step_over
+debug_step_over(`debug_id: str`, `**kwargs`) → Dict[KT, VT]
+
+## ProcessService.debug_update_breakpoint
+debug_update_breakpoint(`debug_id: str`, `break_point: TM1py.Objects.ProcessDebugBreakpoint.ProcessDebugBreakpoint`, `**kwargs`) → requests.models.Response
+
+## ProcessService.delete
+delete(`name: str`, `**kwargs`) → requests.models.Response
+
+**Delete a process in TM1**
+|Parameter|Description|
+|---|---|
+|`name`||
+
+Returns: Response
+## ProcessService.evaluate_boolean_ti_expression
+evaluate_boolean_ti_expression(`formula: str`)
+
+## ProcessService.evaluate_ti_expression
+evaluate_ti_expression(`formula: str`, `**kwargs`) → str
+
+
+This function is same functionality as hitting “Evaluate” within variable formula editor in TI
+Function creates temporary TI and then starts a debug session on that TI
+EnableTIDebugging=T must be present in .cfg file
+Only suited for Deb and one-off uses, don’t incorporate into dataframe lambda function
+|Parameter|Description|
+|---|---|
+|`formula`|a valid tm1 variable formula (no double quotes, no equals sign, semicolon optional)
+Returns: string result from formula
+
+## ProcessService.execute
+execute(`process_name: str`, `parameters: Dict[KT`, `VT] = None`, `timeout: float = None`, `cancel_at_timeout: bool = False`, `**kwargs`) → requests.models.Response
+
+**Ask TM1 Server to execute a process. Call with parameter names as keyword arguments:**
+tm1.processes.execute(“Bedrock.Server.Wait”, pLegalEntity=”UK01”)  
+|Parameter|Description|
+|---|---|
+|`process_name`||
+|`parameters`|Deprecated! dictionary, e.g. {“Parameters”: [ { “Name”: “pLegalEntity”, “Value”: “UK01” }] }|
+|`timeout`|Number of seconds that the client will wait to receive the first byte.|
+|`cancel_at_timeout`|Abort operation in TM1 when timeout is reached|
 
 Returns:  
 
 
-## Process.add_variable
-add_variable(`name: str`, `variable_type: str`)
+## ProcessService.execute_process_with_return
+execute_process_with_return(`process: TM1py.Objects.Process.Process`, `timeout: float = None`, `cancel_at_timeout: bool = False`, `**kwargs`) → Tuple[bool, str, str]
 
-**add variable to the process**
+**Run unbound TI code directly.**
+|Parameter|Description|
+|---|---|
+|`process`|a TI Process Object|
+|`timeout`|Number of seconds that the client will wait to receive the first byte.|
+|`cancel_at_timeout`|Abort operation in TM1 when timeout is reached|
+|`kwargs`|dictionary of process parameters and values|
+
+Returns:  
+success (boolean), status (String), error_log_file (String)
+
+## ProcessService.execute_ti_code
+execute_ti_code(`lines_prolog: Iterable[str], lines_epilog: Iterable[str] = None, **kwargs`) → requests.models.Response
+
+**Execute lines of code on the TM1 Server**
+|Parameter|Description|
+|---|---|
+|`lines_prolog`|list - where each element is a valid statement of TI code.|
+|`lines_epilog`|list - where each element is a valid statement of TI code.|
+
+## ProcessService.execute_with_return
+execute_with_return(`process_name: str`, `timeout: float = None`, `cancel_at_timeout: bool = False`, `**kwargs`) → Tuple[bool, str, str]
+
+**Ask TM1 Server to execute a process.**
+pass process parameters as keyword arguments to this function. E.g:  
+
+self.tm1.processes.execute_with_return(
+process_name=”Bedrock.Server.Wait”,
+pWaitSec=2)
+|Parameter|Description|
+|---|---|
+|`process_name`|name of the TI process|
+|`timeout`|Number of seconds that the client will wait to receive the first byte.|
+|`cancel_at_timeout`|Abort operation in TM1 when timeout is reached|
+|`kwargs`|dictionary of process parameters and values|
+
+Returns:  
+success (boolean), status (String), error_log_file (String)
+
+## ProcessService.exists
+exists(`name: str`, `**kwargs`) → bool
+
+**Check if Process exists.**
 |Parameter|Description|
 |---|---|
 |`name`||
-|`variable_type`|‘String’ or ‘Numeric’|
+
+Returns: 
+## ProcessService.get
+get(`name_process: str`, `**kwargs`) → TM1py.Objects.Process.Process
+
+**Get a process from TM1 Server**
+|Parameter|Description|
+|---|---|
+|`name_process`||
+
+Returns: Instance of the TM1py.Process
+## ProcessService.get_all
+get_all(`skip_control_processes: bool = False`, `**kwargs`) → List[TM1py.Objects.Process.Process]
+
+**Get a processes from TM1 Server**
+|Parameter|Description|
+|---|---|
+|`skip_control_processes`|bool, True to exclude processes that begin with “}” or “{”|
+
+Returns: List, instances of the TM1py.Process
+## ProcessService.get_all_names
+get_all_names(`skip_control_processes: bool = False`, `**kwargs`) → List[str]
+
+**Get List with all process names from TM1 Server**
+|Parameter|Description|
+|---|---|
+|`skip_control_processes`|bool, True to exclude processes that begin with “}” or “{”|
+
+Returns: List of Strings
+## ProcessService.get_error_log_file_content
+get_error_log_file_content(`file_name: str`, `**kwargs`) → str
+
+**Get content of error log file (e.g. TM1ProcessError_20180926213819_65708356_979b248b-232e622c6.log)**
+|Parameter|Description|
+|---|---|
+|`file_name`|name of the error log file in the TM1 log directory|
+
+Returns: String, content of the file
+## ProcessService.get_last_message_from_processerrorlog
+get_last_message_from_processerrorlog(`process_name: str`, `**kwargs`) → str
+
+**Get the latest ProcessErrorLog from a process entity**
+|Parameter|Description|
+|---|---|
+|`process_name`|name of the process|
+
+Returns: String - the errorlog, e.g.:  “Error: Data procedure line (9): Invalid key: Dimension Name: “Product”, Element Name (Key): “ProductA””  
+
+## ProcessService.get_processerrorlogs
+get_processerrorlogs(`process_name: str`, `**kwargs`) → List[T]
+
+**Get all ProcessErrorLog entries for a process**
+|Parameter|Description|
+|---|---|
+|`process_name`|name of the process|
+
+Returns: list - Collection of ProcessErrorLogs
+## ProcessService.search_string_in_code
+search_string_in_code(`search_string: str`, `skip_control_processes: bool = False`, `**kwargs`) → List[str]
+
+**Ask TM1 Server for list of process names that contain string anywhere in code tabs: Prolog,Metadata,Data,Epilog**
+will not search DataSource, Parameters, Variables, or Attributes  
+|Parameter|Description|
+|---|---|
+|`search_string`|case insensitive string to search for|
+|`skip_control_processes`|bool, True to exclude processes that begin with “}” or “{”|
 
 Returns:  
+List of strings
 
+## ProcessService.search_string_in_name
+search_string_in_name(`name_startswith: str = None`, `name_contains: Iterable[T_co] = None`, `name_contains_operator: str = 'and'`, `skip_control_processes: bool = False`, `**kwargs`) → List[str]
 
-## Process.body
-body
-
-## Process.data_procedure
-data_procedure
-
-## Process.datasource_ascii_decimal_separator
-datasource_ascii_decimal_separator
-
-## Process.datasource_ascii_delimiter_char
-datasource_ascii_delimiter_char
-
-## Process.datasource_ascii_delimiter_type
-datasource_ascii_delimiter_type
-
-## Process.datasource_ascii_header_records
-datasource_ascii_header_records
-
-## Process.datasource_ascii_quote_character
-datasource_ascii_quote_character
-
-## Process.datasource_ascii_thousand_separator
-datasource_ascii_thousand_separator
-
-## Process.datasource_data_source_name_for_client
-datasource_data_source_name_for_client
-
-## Process.datasource_data_source_name_for_server
-datasource_data_source_name_for_server
-
-## Process.datasource_password
-datasource_password
-
-## Process.datasource_query
-datasource_query
-
-## Process.datasource_subset
-datasource_subset
-
-## Process.datasource_type
-datasource_type
-
-## Process.datasource_user_name
-datasource_user_name
-
-## Process.datasource_uses_unicode
-datasource_uses_unicode
-
-## Process.datasource_view
-datasource_view
-
-## Process.drop_parameter_types
-drop_parameter_types()
-
-## Process.epilog_procedure
-epilog_procedure
-
-## Process.from_dict
-from_dict(`process_as_dict: Dict[KT, VT]`) → TM1py.Objects.Process.Process
-
+**Ask TM1 Server for list of process names that contain or start with string**
 |Parameter|Description|
 |---|---|
-|`process_as_dict`|Dictionary, process as dictionary|
+|`name_startswith`|str, process name begins with (case insensitive)|
+|`name_contains`|iterable, found anywhere in name (case insensitive)|
+|`name_contains_operator`|‘and’ or ‘or’|
+|`skip_control_processes`|bool, True to exclude processes that begin with “}” or “{”|
 
-Returns: an instance of this class
-## Process.from_json
-from_json(`process_as_json: str`) → TM1py.Objects.Process.Process
+## ProcessService.update
+update(`process: TM1py.Objects.Process.Process`, `**kwargs`) → requests.models.Response
 
+**Update an existing Process on TM1 Server**
 |Parameter|Description|
 |---|---|
-|`process_as_json`|response of /api/v1/Processes(‘x’)?$expand=*|
+|`process`|Instance of TM1py.Process class|
 
-Returns: an instance of this class
-## Process.has_security_access
-has_security_access
+Returns: Response
+## ProcessService.update_or_create
+update_or_create(`process: TM1py.Objects.Process.Process`, `**kwargs`) → requests.models.Response
 
-## Process.metadata_procedure
-metadata_procedure
+**Update or Create a Process on TM1 Server**
+|Parameter|Description|
+|---|---|
+|`process`|Instance of TM1py.Process class|
 
-## Process.name
-name
-
-## Process.parameters
-parameters
-
-## Process.prolog_procedure
-prolog_procedure
-
-## Process.remove_parameter
-remove_parameter(`name: str`)
-
-## Process.remove_variable
-remove_variable(`name: str`)
-
-## Process.variables
-variables
+Returns: Response
