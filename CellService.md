@@ -1004,16 +1004,7 @@ trace_cell_calculation(`cube_name: str, elements: Union[Iterable[T_co], str], di
 |`elements`|string “Hierarchy1::Element1 &amp;&amp; Hierarchy2::Element4, Element9, Element2”|
 |`dimensions`|optional. Dimension names in their natural order. Will speed up the execution!|
 |`sandbox_name`|str|
-|`depth`|optional. Depth of the component trace that will be returned. Deeper traces take longer|
-
-
-
-- Dimensions are not specified! They are derived from the position.  
-- The , separates the element-selections  
-- If more than one hierarchy is selected per dimension &amp;&amp; splits the elementselections  
-- If no Hierarchy is specified. Default Hierarchy will be addressed  
-or
-Iterable [Element1, Element2, Element3]
+|`depth`|optional. Depth of the component trace that will be returned. Deeper traces take longer. Dimensions are not specified! They are derived from the position. The , separates the element-selections. If more than one hierarchy is selected per dimension &amp;&amp; splits the elementselections. If no Hierarchy is specified, default Hierarchy will be addressed or Iterable [Element1, Element2, Element3]|
 
 Returns: trace json string  
 
