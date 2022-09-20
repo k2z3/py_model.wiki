@@ -1008,10 +1008,10 @@ trace_cell_calculation(`cube_name: str, elements: Union[Iterable[T_co], str], di
 
 
 
-|Dimensions are not specified! They are derived from the position.|
-|The , separates the element-selections|
-|If more than one hierarchy is selected per dimension &amp;&amp; splits the elementselections|
-|If no Hierarchy is specified. Default Hierarchy will be addressed|
+- Dimensions are not specified! They are derived from the position.  
+- The , separates the element-selections  
+- If more than one hierarchy is selected per dimension &amp;&amp; splits the elementselections  
+- If no Hierarchy is specified. Default Hierarchy will be addressed  
 or
 Iterable [Element1, Element2, Element3]
 
@@ -1024,16 +1024,14 @@ trace_cell_feeders(`cube_name: str, elements: Union[Iterable[T_co], str], dimens
 |Parameter|Description|
 |---|---|
 |`cube_name`|name of the target cube|
-|`elements`||
+|`elements`|string “Hierarchy1::Element1 &amp;&amp; Hierarchy2::Element4, Element9, Element2”
 
-string “Hierarchy1::Element1 &amp;&amp; Hierarchy2::Element4, Element9, Element2”
-
-|Dimensions are not specified! They are derived from the position.|
-|The , separates the element-selections|
-|If more than one hierarchy is selected per dimension &amp;&amp; splits the elementselections|
-|If no Hierarchy is specified. Default Hierarchy will be addressed|
+- Dimensions are not specified! They are derived from the position.  
+- The , separates the element-selections  
+- If more than one hierarchy is selected per dimension &amp;&amp; splits the elementselections  
+- If no Hierarchy is specified. Default Hierarchy will be addressed  
 or
-Iterable [Element1, Element2, Element3]
+Iterable [Element1, Element2, Element3]|
 |`dimensions`|optional. Dimension names in their natural order. Will speed up the execution!|
 |`sandbox_name`|str|
 
