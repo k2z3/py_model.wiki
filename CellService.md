@@ -485,6 +485,7 @@ Takes all arguments from the pandas.read_csv method:
 |`skip_rule_derived_cells`|skip rule derived cells in cellset|
 |`sandbox_name`|str|
 |`use_iterative_json`|use iterative json parsing to reduce memory consumption significantly.Comes at a cost of 3-5% performance.|
+
 Returns: Pandas Dataframe  
 
 ## CellService.execute_view_dataframe_pivot
@@ -959,7 +960,7 @@ get_value(`cube_name: str`, `element_string: str`, `dimensions: List[str] = None
 |Parameter|Description|
 |---|---|
 |`cube_name`|Name of the cube|
-|`element_string`|“Hierarchy1::Element1 &amp;&amp; Hierarchy2::Element4, Element9, Element2”
+|`element_string`|“Hierarchy1::Element1 &amp;&amp; Hierarchy2::Element4, Element9, Element2”|
 |`dimensions`|List of dimension names in correct order|
 |`sandbox_name`|str|
 
@@ -1080,12 +1081,10 @@ Spreading through spreading shortcuts is not supported!
 |`sandbox_name`|str|
 |`use_ti`|Use unbound process to write. Requires admin permissions. causes massive performance improvement.|
 |`use_changeset`|Enable ChangesetID: True or False|
-|`precision`|max precision when writhing through unbound process.|
-Necessary when dealing with large numbers to avoid “number too long” TI syntax error.
+|`precision`|max precision when writhing through unbound process. Necessary when dealing with large numbers to avoid “number too long” TI syntax error.|
 |`skip_non_updateable skip cells that are not updateable (e.g. rule derived or consolidated)`||
-|`measure_dimension_elements`|dictionary of measure elements and their types to improve|
-performance when use_ti is True.
-When all written values are numeric you can pass a default dict with default key ‘Numeric’
+|`measure_dimension_elements`|dictionary of measure elements and their types to improve performance when use_ti is True. When all written values are numeric you can pass a default dict with default key ‘Numeric’|
+
 Returns: changeset or None  
 
 ## CellService.write_async
@@ -1103,10 +1102,8 @@ write_async(`cube_name: str, cells: Dict[KT, VT], slice_size: int, max_workers: 
 |`deactivate_transaction_log`||
 |`reactivate_transaction_log`||
 |`sandbox_name`||
-|`precision`|max precision when writhing through unbound process.|
-Necessary to decrease when dealing with large numbers to avoid “number too long” TI syntax error.
-|`measure_dimension_elements`|dictionary of measure elements and their types to improve|
-performance when use_ti is True.
+|`precision`|max precision when writhing through unbound process. Necessary to decrease when dealing with large numbers to avoid “number too long” TI syntax error.|
+|`measure_dimension_elements`|dictionary of measure elements and their types to improve performance when use_ti is True.|
 |`kwargs`||
 Returns:  
 
@@ -1127,13 +1124,11 @@ Column names are not relevant.
 |`sandbox_name`||
 |`use_ti`||
 |`use_changeset: Enable ChangesetID`|True or False|
-|`precision`|max precision when writhing through unbound process.|
-Necessary when dealing with large numbers to avoid “number too long” TI syntax error.
+|`precision`|max precision when writhing through unbound process.Necessary when dealing with large numbers to avoid “number too long” TI syntax error.|
 |`skip_non_updateable skip cells that are not updateable (e.g. rule derived or consolidated)`||
-|`measure_dimension_elements`|dictionary of measure elements and their types to improve|
-performance when use_ti is True.
-When all written values are numeric you can pass a default dict with default key ‘Numeric’
-:sum_numeric_duplicates: Aggregate numerical values for duplicated intersections
+|`measure_dimension_elements`|dictionary of measure elements and their types to improve performance when use_ti is True. When all written values are numeric you can pass a default dict with default key ‘Numeric’|
+|sum_numeric_duplicates|Aggregate numerical values for duplicated intersections|
+
 Returns: changeset or None  
 
 ## CellService.write_dataframe_async
@@ -1155,6 +1150,7 @@ Column names are not relevant.
 |`sandbox_name`|name of the sandbox or None|
 |`deactivate_transaction_log`||
 |`reactivate_transaction_log`||
+
 Returns: the Future’s result or raise exception.  
 
 ## CellService.write_through_cellset
@@ -1172,10 +1168,10 @@ write_through_unbound_process(`cube_name: str, cellset_as_dict: Dict[KT, VT], in
 |`sandbox_name`|str|
 |`precision`|max precision when writhing through unbound process.|
 |`skip_non_updateable skip cells that are not updateable (e.g. rule derived or consolidated)`||
-|`measure_dimension_elements`|pass dictionary of measure elements and their types to improve performance|
-When all written values are numeric you can pass a defaultdict with default key: ‘Numeric’
+|`measure_dimension_elements`|pass dictionary of measure elements and their types to improve performance. When all written values are numeric you can pass a defaultdict with default key: ‘Numeric’|
 |`is_attribute_cube bool or None`||
 |`kwargs`||
+
 Returns: Success: bool, Messages: list, ChangeSet: None  
 
 ## CellService.write_value
@@ -1215,6 +1211,7 @@ write_values_through_cellset(`mdx: str, values: Iterable[T_co], increment: bool 
 
 **Significantly faster than write_values function**
 Cellset gets created according to MDX Expression. For instance:
+```
 [[61, 29 ,13],
 [42, 54, 15],
 [17, 28, 81]]  
@@ -1228,6 +1225,7 @@ would lead to:
 [[91, 85 ,72],
 [68, 51, 42],
 [35, 28, 11]]  
+```
 When writing large datasets into TM1 Cubes it can be convenient to call this function asynchronously.  
 |Parameter|Description|
 |---|---|
