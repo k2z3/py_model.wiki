@@ -29,7 +29,7 @@
 [`CellService.delete_cellset`](CellService#cellservicedelete_cellset)  
 [`CellService.drop_non_updateable_cells`](CellService#cellservicedrop_non_updateable_cells)  
 [`CellService.end_changeset`](CellService#cellserviceend_changeset)  
-[`CellService.execute_mdx`](CellService#cellserviceexecute_mdx)  
+:point_right:[`CellService.execute_mdx`](CellService#cellserviceexecute_mdx)  
 [`CellService.execute_mdx_cellcount`](CellService#cellserviceexecute_mdx_cellcount)  
 [`CellService.execute_mdx_csv`](CellService#cellserviceexecute_mdx_csv)  
 [`CellService.execute_mdx_dataframe`](CellService#cellserviceexecute_mdx_dataframe)  
