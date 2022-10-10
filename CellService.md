@@ -156,6 +156,21 @@ execute_mdx(`mdx: str`, `cell_properties: List[str] = None`, `top: int = None`, 
 Returns:  
 content in sweet concise structure.
 
+Example:
+```
+import configparser
+from TM1py.Services import TM1Service
+
+# Parameters for connection
+config = configparser.ConfigParser()
+config.read(r"C:\Project\python\config.ini")
+test = TM1Service(**config["testz"])
+vsMDX = 'SELECT {[RA{Rows].[RA{Rows].MEMBERS} ON 0, {[RA{Columns].[RA{Columns].MEMBERS} ON 1 FROM [RA{00.01.Test]'
+print(test.cells.execute_mdx(vsMDX,top=10,element_unique_names=False, skip_cell_properties=True,use_compact_json=True))
+
+{('1', '1'): '1', ('1', '2'): '2', ('1', '3'): '3', ('1', '4'): '4', ('1', '5'): '', ('1', '6'): '', ('1', '7'): '', ('1', '8'): '', ('1', '9'): '', ('1', '10'): ''}
+```
+
 ## CellService.execute_mdx_cellcount
 execute_mdx_cellcount(`mdx: str`, `sandbox_name: str = None`, `**kwargs`) → int
 
