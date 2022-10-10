@@ -58,6 +58,17 @@ get_all_names(`skip_control_dims: bool = False`, `**kwargs`) → List[str]
 
 **Ask TM1 Server for list of all dimension names**
 Returns: List of Strings
+
+Example:
+```
+import configparser
+from TM1py.Services import TM1Service
+config = configparser.ConfigParser()
+config.read(r"C:\Project\python\config.ini")
+test = TM1Service(**config["testz"])
+print(test.dimensions.get_all_names(skip_control_dims=True)[:10])
+
+```
 ## DimensionService.get_number_of_dimensions
 get_number_of_dimensions(`skip_control_dims: bool = False`, `**kwargs`) → int
 
