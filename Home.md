@@ -146,7 +146,7 @@
 [`DimensionService.execute_mdx`](DimensionService#dimensionserviceexecute_mdx)  
 [`DimensionService.exists`](DimensionService#dimensionserviceexists)  
 [`DimensionService.get`](DimensionService#dimensionserviceget)  
-[`DimensionService.get_all_names`](DimensionService#dimensionserviceget_all_names)  
+:point_right:[`DimensionService.get_all_names`](DimensionService#dimensionserviceget_all_names)  
 [`DimensionService.get_number_of_dimensions`](DimensionService#dimensionserviceget_number_of_dimensions)  
 [`DimensionService.update`](DimensionService#dimensionserviceupdate)  
 [`DimensionService.update_or_create`](DimensionService#dimensionserviceupdate_or_create)  
